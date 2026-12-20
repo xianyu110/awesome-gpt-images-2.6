@@ -491,19 +491,13 @@ def update_readme(db):
         SEC_START,
         "## 自动同步案例库（多上游 GitHub 仓库）",
         "",
-        "> 由 GitHub Actions 每日从上表多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。",
+        "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。",
         "",
         "**当前合计 %d 条案例**（%s 更新）" % (db["count"], db["updated_at"]),
         "",
-        "| 来源 | 许可 | 案例数 |",
-        "|---|---|---:|",
+        "同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。",
+        SEC_END,
     ]
-    smap = {s["id"]: s for s in db["sources"]}
-    for sid, c in sorted(db["source_counts"].items(), key=lambda x: -(x[1]["full"] + x[1]["link-only"])):
-        s = smap.get(sid, {})
-        block.append("| [%s](https://github.com/%s) | %s | %d |" %
-                     (sid, s.get("repo", ""), s.get("license", ""), c["full"] + c["link-only"]))
-    block += ["", "同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。", SEC_END]
     section = "\n".join(block)
 
     try:

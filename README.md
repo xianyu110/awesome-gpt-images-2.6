@@ -22,17 +22,9 @@
 <!-- SYNC:START -->
 ## 自动同步案例库（多上游 GitHub 仓库）
 
-> 由 GitHub Actions 每日从上表多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 **当前合计 432 条案例**（2026-12-20 更新）
-
-| 来源 | 许可 | 案例数 |
-|---|---|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 |
-| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 |
-| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 |
-| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 |
-| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 1 |
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
