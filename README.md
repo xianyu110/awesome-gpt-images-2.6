@@ -19,6 +19,24 @@
 
 ---
 
+<!-- SYNC:START -->
+## 自动同步案例库（多上游 GitHub 仓库）
+
+> 由 GitHub Actions 每日从上表多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+**当前合计 432 条案例**（2026-12-20 更新）
+
+| 来源 | 许可 | 案例数 |
+|---|---|---:|
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 |
+| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 |
+| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 |
+| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 |
+| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 1 |
+
+同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
+<!-- SYNC:END -->
+
 ## 简介
 
 OpenAI 于 2026 年 11 月 4 日推出 **Images 2.6**。官方称相对上一代，图像生成速度约 **提升 50%**；在 ChatGPT / Codex 全订阅档位可用，API 侧提供两档模型：
@@ -3291,21 +3309,3 @@ Enhance this iPhone photo with ChatGPT so it looks like a professional photograp
 教程与仓库编排代码采用 [MIT](LICENSE)。第三方图片与提示词保留原权利。
 
 ---
-
-<!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
-
-> 由 GitHub Actions 每日从上表多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
-
-**当前合计 432 条案例**（2026-12-20 更新）
-
-| 来源 | 许可 | 案例数 |
-|---|---|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 |
-| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 |
-| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 |
-| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 |
-| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 1 |
-
-同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
-<!-- SYNC:END -->

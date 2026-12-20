@@ -453,20 +453,12 @@ def write_index(db):
         "> 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。",
         "> 共 **%d** 条案例，最后同步：**%s**。结构化数据见 `data/cases.json`。" % (db["count"], db["updated_at"]),
         "",
-        "## 来源统计",
+        "## 案例目录",
         "",
-        "| 来源仓库 | 许可 | 完整提示词 | 仅链接 |",
-        "|---|---|---:|---:|",
     ]
-    smap = {s["id"]: s for s in db["sources"]}
-    for sid, c in sorted(db["source_counts"].items(), key=lambda x: -(x[1]["full"] + x[1]["link-only"])):
-        s = smap.get(sid, {})
-        lines.append("| [%s](https://github.com/%s) | %s | %d | %d |" %
-                     (sid, s.get("repo", ""), s.get("license", ""), c["full"], c["link-only"]))
     by_cat = {}
     for c in db["cases"]:
         by_cat.setdefault(c["category"], []).append(c)
-    lines += ["", "## 案例目录", ""]
     for cat in sorted(by_cat):
         lines.append("### %s（%d）" % (cat, len(by_cat[cat])))
         lines.append("")
@@ -482,6 +474,13 @@ def write_index(db):
                 bits.append(" · 仅链接")
             lines.append("".join(bits))
         lines.append("")
+    lines += ["## 来源统计", "", "| 来源仓库 | 许可 | 完整提示词 | 仅链接 |", "|---|---|---:|---:|"]
+    smap = {s["id"]: s for s in db["sources"]}
+    for sid, c in sorted(db["source_counts"].items(), key=lambda x: -(x[1]["full"] + x[1]["link-only"])):
+        s = smap.get(sid, {})
+        lines.append("| [%s](https://github.com/%s) | %s | %d | %d |" %
+                     (sid, s.get("repo", ""), s.get("license", ""), c["full"], c["link-only"]))
+    lines.append("")
     with open(INDEX, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

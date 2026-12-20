@@ -3,16 +3,6 @@
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
 > 共 **432** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
 
-## 来源统计
-
-| 来源仓库 | 许可 | 完整提示词 | 仅链接 |
-|---|---|---:|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 | 0 |
-| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
-| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
-| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |
-| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 0 | 1 |
-
 ## 案例目录
 
 ### 3D / 插画（2）
@@ -476,3 +466,13 @@
 - [耳机幻化的蓝紫光鲸](https://x.com/DeepBlueX0/status/2118527529208455403) — DeepBlueX0 · 来源 `raphael`
 - [凌晨闪光灯下的眼镜土豆（双模型对比）](https://x.com/argofowl/status/2130490555352432713) — argofowl · 来源 `raphael`
 - [展柜前的紫衣角色与内心独白](https://x.com/DeepBlueX0/status/2122248306084761860) — DeepBlueX0 · 来源 `raphael`
+
+## 来源统计
+
+| 来源仓库 | 许可 | 完整提示词 | 仅链接 |
+|---|---|---:|---:|
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 | 0 |
+| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
+| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
+| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |
+| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 0 | 1 |
