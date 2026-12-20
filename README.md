@@ -3,6 +3,11 @@
 > 非官方精选合集：介绍 OpenAI **Images 2.6** / **GPT Image 2.6**（Flare & Sunburst）的模型特性、接入方式与可复现案例画廊。  
 > 图例与提示词均整理自 OpenAI 官方公告与开发者文档；仓库内图片为文档示例的镜像缓存，版权归原作者/OpenAI 所有，仅作学习索引。
 
+
+<!-- SEO:NORCANVAS:START -->
+> 🖼️ **在线试用**：本仓库的 GPT Image 2.6 提示词可在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 按模型浏览，或[直接打开图像工作台](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-gpt-images-2-6)。
+<!-- SEO:NORCANVAS:END -->
+
 ![Images 2.6](images/images-2-6-social.png)
 
 | 项目 | 内容 |
