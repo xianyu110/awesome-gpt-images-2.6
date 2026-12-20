@@ -25,11 +25,105 @@
 ---
 
 <!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
+## 自动同步案例库（gpt-image-2.6 (Flare / Sunburst)）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
 
-**当前合计 432 条案例**（2026-12-20 更新）
+**当前合计 432 条案例**（2026-12-20 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+### 📚 案例速览（打开即看）
+
+### 3D / 插画（2）
+
+- [Paper-cut championship scene: complexity comparison](https://developers.openai.com/api/docs/guides/image-prompting#compare-complexity) — 来源 `raphael`
+- [Transfer a pixel-art style](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) — 来源 `raphael`
+
+### GIF / 动画（87）
+
+- [Pelican riding a bicycle](https://x.com/SSHCodes/status/2118127375481504100) — 来源 `raphael`
+- Arcade claw victory — 来源 `raphael`
+- [维港夜景阳台自拍（Seedream 5.5）](https://x.com/VibeEverything/status/2120470049672826952) — VibeEverything · 来源 `raphael`
+- [Six Miss Malfoid mood sticker loops](https://x.com/Mayz1169/status/2118355858208010412) — 来源 `raphael`
+- Observatory through four skies — 来源 `raphael`
+- [Tanjiro pixel-art water-slash loop](https://x.com/Mayz1169/status/2118245929505669260) — 来源 `raphael`
+- Moon jelly aquarium — 来源 `raphael`
+- Pixel courier ride cycle — 来源 `raphael`
+
+### SVG / 图标（6）
+
+- [90 年代闪光灯卧室肖像](https://x.com/AIwithSarah_/status/2118202866448077182) — AIwithSarah_ · 来源 `raphael`
+- [四个艰难年代的黑白线描字标](https://x.com/Gdgtify/status/2130985880764743781) — Gdgtify · 来源 `raphael`
+- [Living-room markup edit](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) — 来源 `raphael`
+- [剧场里的紫电千手法相](https://x.com/DeepBlueX0/status/2129721800850374918) — DeepBlueX0 · 来源 `raphael`
+- [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) — 来源 `raphael`
+- [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) — 来源 `raphael`
+
+### 人像 / 摄影（47）
+
+- [Reference-led courtyard photo board](https://x.com/ai_artworkgen/status/2118235673727500369) — 来源 `raphael`
+- [花窗兔影与古装女子纸雕](https://x.com/DeepBlueX0/status/2130633603172434104) — DeepBlueX0 · 来源 `raphael`
+- [千禧年闪光灯人像三联照](https://x.com/MissDelulu9/status/2128425217190150557) — MissDelulu9 · 来源 `raphael`
+- [卧室超广角俯拍自拍](https://x.com/johnAGI168/status/2118247837683044650) — johnAGI168 · 来源 `raphael`
+- [红毛帽男士姜饼糖霜肖像](https://x.com/Goodmanprotocol/status/2125200470910402892) — Goodmanprotocol · 来源 `raphael`
+- [四款电子产品的黑白工程图解](https://x.com/EvoLinkAi/status/2118961650279571840) — EvoLinkAi · 来源 `raphael`
+- [Replace chairs in an interior](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) — 来源 `raphael`
+- [紫发少女的日系街拍](https://x.com/johnAGI168/status/2126235596284694645) — johnAGI168 · 来源 `raphael`
+
+### 信息图 / UI（2）
+
+- [Coffee-machine process diagram](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) — 来源 `raphael`
+- [Translate an infographic into Spanish](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) — 来源 `raphael`
+
+### 其他案例（34）
+
+- [Robot pouring coffee](https://x.com/sousoccer6/status/2118210705585537226) — 来源 `raphael`
+- Two friends in a record-store listening booth · independent generation — 来源 `raphael`
+- Ferry at blue hour · independent generation — 来源 `raphael`
+- Paper-cut forest cabin · independent generation — 来源 `raphael`
+- [Birthday cake without extra slogan cards](https://x.com/DesignArena/status/2118124381155303918) — 来源 `raphael`
+- Desk plant workday stickers — 来源 `raphael`
+- Snowy mountain greenhouse · independent generation — 来源 `raphael`
+- [Sunburst courtyard comparison](https://x.com/ai_artworkgen/status/2118235678328893803) — 来源 `raphael`
+
+### 海报 / 排版（202）
+
+- [千禧年卧室闪光灯三联照](https://x.com/john_my07/status/2129223165868167490) — john_my07 · 来源 `raphael`
+- [红伞蘑菇的云朵倒影](https://x.com/Just_sharon7/status/2124744066021925290) — Just_sharon7 · 来源 `raphael`
+- [日光下的泳池边人像](https://x.com/sammgrowth/status/2130212662076424472) — sammgrowth · 来源 `raphael`
+- [红眼短发动漫角色三视图](https://x.com/youci290897/status/2118931015490314403) — youci290897 · 来源 `raphael`
+- [木纹底紫发女子绕线肖像](https://x.com/DeepBlueX0/status/2127419437469008153) — DeepBlueX0 · 来源 `raphael`
+- [Roadside shampoo billboard](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) — 来源 `raphael`
+- [粉色花束撕纸拼贴](https://x.com/Goodmanprotocol/status/2122624949466923407) — Goodmanprotocol · 来源 `raphael`
+- [冰瀑旁的白蕾丝礼服肖像](https://x.com/Goodmanprotocol/status/2126681800462459224) — Goodmanprotocol · 来源 `raphael`
+
+### 电商 / 产品（6）
+
+- [暗光中的黑曜石装甲肖像](https://x.com/ZondarkAI/status/2130381504899666001) — ZondarkAI · 来源 `raphael`
+- [复古像素风的空教堂](https://x.com/javilopen/status/2130974831050891358) — javilopen · 来源 `raphael`
+- [丛林遗迹考古现场的像素插画](https://x.com/javilopen/status/2130978833486499879) — javilopen · 来源 `raphael`
+- [镜面房间里的破碎蓝椅（双模型对比）](https://x.com/argofowl/status/2130490559324442892) — argofowl · 来源 `raphael`
+- [土耳其老茶馆的斟茶瞬间](https://x.com/ozansihay/status/2130335900798222386) — ozansihay · 来源 `raphael`
+- [复古像素风冒险游戏场景](https://x.com/javilopen/status/2130805762167644368) — javilopen · 来源 `raphael`
+
+### 编辑 / 局部修改（4）
+
+- [Rabbit storybook day-to-dusk edit](https://x.com/DesignArena/status/2118124387639693686) — 来源 `raphael`
+- [Knight scene and clothing edit sequence](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) — 来源 `raphael`
+- [Transparent product cutout](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) — 来源 `raphael`
+- [马蹄莲的彩色 X 光](https://x.com/DeepBlueX0/status/2119956797301923945) — DeepBlueX0 · 来源 `raphael`
+
+### 角色 / 一致性（42）
+
+- [Anime character controlling a floating orb](https://x.com/MiraMusic_AI/status/2118513591490163168) — 来源 `raphael`
+- [橡木桌上的黄铜镜与土豆（双模型对比）](https://x.com/argofowl/status/2130490547102212158) — argofowl · 来源 `raphael`
+- [落地窗旁的晚餐准备](https://x.com/_a5_s_/status/2118282184821784645) — _a5_s_ · 来源 `raphael`
+- [水乡石桥边的汉服少女](https://x.com/DeepBlueX0/status/2123634083821744311) — DeepBlueX0 · 来源 `raphael`
+- [悬浮饮料的池畔吧台](https://x.com/DeepBlueX0/status/2130130226726547661) — DeepBlueX0 · 来源 `raphael`
+- [北方小城早餐摊（双模型对比）](https://x.com/xxuln1/status/2130486265703465150) — xxuln1 · 来源 `raphael`
+- [土耳其咖啡杯的俯拍静物](https://x.com/ozansihay/status/2130340076517261519) — ozansihay · 来源 `raphael`
+- [唐风襦裙江南相册（1）](https://x.com/DeepBlueX0/status/2126659047206322406) — DeepBlueX0 · 来源 `raphael`
+
+> 以上为案例速览（每类最多 8 条）。完整 **432** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
