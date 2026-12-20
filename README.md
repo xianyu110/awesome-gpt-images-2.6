@@ -27,103 +27,1022 @@
 <!-- SYNC:START -->
 ## 自动同步案例库（gpt-image-2.6 (Flare / Sunburst)）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
 **当前合计 432 条案例**（2026-12-20 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-### 📚 案例速览（打开即看）
+### 🖼️ 图文案例速览（打开即看）
 
-### 3D / 插画（2）
+### 海报 / 排版（176）
 
-- [Paper-cut championship scene: complexity comparison](https://developers.openai.com/api/docs/guides/image-prompting#compare-complexity) — 来源 `raphael`
-- [Transfer a pixel-art style](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) — 来源 `raphael`
+**[ 千禧年卧室闪光灯三联照 ](https://x.com/john_my07/status/2129223165868167490)** · @john_my07 · 来源 `raphael`
 
-### GIF / 动画（87）
+<img src="https://awesome.raphael.app/materials/97e7e654-1f4a-4369-852e-fdc42c602edb.jpg" width="240" alt="千禧年卧室闪光灯三联照" />
 
-- [Pelican riding a bicycle](https://x.com/SSHCodes/status/2118127375481504100) — 来源 `raphael`
-- Arcade claw victory — 来源 `raphael`
-- [维港夜景阳台自拍（Seedream 5.5）](https://x.com/VibeEverything/status/2120470049672826952) — VibeEverything · 来源 `raphael`
-- [Six Miss Malfoid mood sticker loops](https://x.com/Mayz1169/status/2118355858208010412) — 来源 `raphael`
-- Observatory through four skies — 来源 `raphael`
-- [Tanjiro pixel-art water-slash loop](https://x.com/Mayz1169/status/2118245929505669260) — 来源 `raphael`
-- Moon jelly aquarium — 来源 `raphael`
-- Pixel courier ride cycle — 来源 `raphael`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-### SVG / 图标（6）
+```text
+Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired editorial photo collage featuring an original, stunning adult woman with naturally beautiful facial features, expressive eyes, softly defined lips, and long, voluminous, glossy hair. Give her a distinctive, consistent appearance across all three photographs.
 
-- [90 年代闪光灯卧室肖像](https://x.com/AIwithSarah_/status/2118202866448077182) — AIwithSarah_ · 来源 `raphael`
-- [四个艰难年代的黑白线描字标](https://x.com/Gdgtify/status/2130985880764743781) — Gdgtify · 来源 `raphael`
-- [Living-room markup edit](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) — 来源 `raphael`
-- [剧场里的紫电千手法相](https://x.com/DeepBlueX0/status/2129721800850374918) — DeepBlueX0 · 来源 `raphael`
-- [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) — 来源 `raphael`
-- [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) — 来源 `raphael`
+TOP PANEL — THE CONFIDENT CLOSE-UP:
+An intense close-up portrait with her face slightly tilted, chin raised, and eyes looking directly into the lens. One hand rests casually against her cheek while her fingers playfully touch her hair. Slightly parted glossy lips, confident gaze, and a subtle mischievous smile. Loose strands of hair fall naturally across her forehead.
 
-### 人像 / 摄影（47）
+MIDDLE PANEL — THE BOLD GLAMOUR SHOT:
+A striking waist-up photograph. She stands with one shoulder closer to the camera, one hand resting on her waist and the other lifting her hair behind her head. Her body is angled confidently while she looks over her shoulder with a captivating expression. Long hair cascades down her back. A stylish, fitted black off-shoulder top with elegant low-rise denim creates an authentic early-2000s fashion aesthetic.
 
-- [Reference-led courtyard photo board](https://x.com/ai_artworkgen/status/2118235673727500369) — 来源 `raphael`
-- [花窗兔影与古装女子纸雕](https://x.com/DeepBlueX0/status/2130633603172434104) — DeepBlueX0 · 来源 `raphael`
-- [千禧年闪光灯人像三联照](https://x.com/MissDelulu9/status/2128425217190150557) — MissDelulu9 · 来源 `raphael`
-- [卧室超广角俯拍自拍](https://x.com/johnAGI168/status/2118247837683044650) — johnAGI168 · 来源 `raphael`
-- [红毛帽男士姜饼糖霜肖像](https://x.com/Goodmanprotocol/status/2125200470910402892) — Goodmanprotocol · 来源 `raphael`
-- [四款电子产品的黑白工程图解](https://x.com/EvoLinkAi/status/2118961650279571840) — EvoLinkAi · 来源 `raphael`
-- [Replace chairs in an interior](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) — 来源 `raphael`
-- [紫发少女的日系街拍](https://x.com/johnAGI168/status/2126235596284694645) — johnAGI168 · 来源 `raphael`
+BOTTOM PANEL — THE PLAYFUL EDITORIAL:
+A spontaneous close-up captured from a slightly low camera angle. She leans toward the lens with her head tilted, gently biting her lower lip, one hand running through her hair. Her eyes have a relaxed, dreamy yet confident expression. A few strands partially cover her face, creating an effortlessly candid composition.
 
-### 信息图 / UI（2）
+AESTHETIC & PHOTOGRAPHY:
+Authentic early-2000s Y2K digital-camera photography, direct harsh camera flash, luminous skin highlights, subtle overexposure, natural shadows, realistic skin pores, delicate imperfections, detailed individual hair strands, glossy lips, soft neutral bedroom backdrop, vintage digital grain, spontaneous framing, and nostalgic early-2000s celebrity photo-dump energy.
 
-- [Coffee-machine process diagram](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) — 来源 `raphael`
-- [Translate an infographic into Spanish](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) — 来源 `raphael`
+IMPORTANT CONSISTENCY:
+All three panels must feature the exact same original woman, with identical facial structure, eye shape, nose, lips, skin tone, hairstyle, and natural body proportions. Each photograph should have a distinctly different pose, camera angle, and expression while feeling like part of one glamorous photoshoot.
 
-### 其他案例（34）
+No text, no borders between panels, no watermark, no artificial beauty filters, no plastic skin, no facial distortions, no duplicate features, no inconsistent appearance, and no excessive blur.
+```
 
-- [Robot pouring coffee](https://x.com/sousoccer6/status/2118210705585537226) — 来源 `raphael`
-- Two friends in a record-store listening booth · independent generation — 来源 `raphael`
-- Ferry at blue hour · independent generation — 来源 `raphael`
-- Paper-cut forest cabin · independent generation — 来源 `raphael`
-- [Birthday cake without extra slogan cards](https://x.com/DesignArena/status/2118124381155303918) — 来源 `raphael`
-- Desk plant workday stickers — 来源 `raphael`
-- Snowy mountain greenhouse · independent generation — 来源 `raphael`
-- [Sunburst courtyard comparison](https://x.com/ai_artworkgen/status/2118235678328893803) — 来源 `raphael`
+</details>
 
-### 海报 / 排版（202）
+---
 
-- [千禧年卧室闪光灯三联照](https://x.com/john_my07/status/2129223165868167490) — john_my07 · 来源 `raphael`
-- [红伞蘑菇的云朵倒影](https://x.com/Just_sharon7/status/2124744066021925290) — Just_sharon7 · 来源 `raphael`
-- [日光下的泳池边人像](https://x.com/sammgrowth/status/2130212662076424472) — sammgrowth · 来源 `raphael`
-- [红眼短发动漫角色三视图](https://x.com/youci290897/status/2118931015490314403) — youci290897 · 来源 `raphael`
-- [木纹底紫发女子绕线肖像](https://x.com/DeepBlueX0/status/2127419437469008153) — DeepBlueX0 · 来源 `raphael`
-- [Roadside shampoo billboard](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) — 来源 `raphael`
-- [粉色花束撕纸拼贴](https://x.com/Goodmanprotocol/status/2122624949466923407) — Goodmanprotocol · 来源 `raphael`
-- [冰瀑旁的白蕾丝礼服肖像](https://x.com/Goodmanprotocol/status/2126681800462459224) — Goodmanprotocol · 来源 `raphael`
+**[ 红伞蘑菇的云朵倒影 ](https://x.com/Just_sharon7/status/2124744066021925290)** · @Just_sharon7 · 来源 `raphael`
 
-### 电商 / 产品（6）
+<img src="https://awesome.raphael.app/materials/c892086a-b27a-46aa-b7b7-b5facb0a7fb7.jpg" width="240" alt="红伞蘑菇的云朵倒影" />
 
-- [暗光中的黑曜石装甲肖像](https://x.com/ZondarkAI/status/2130381504899666001) — ZondarkAI · 来源 `raphael`
-- [复古像素风的空教堂](https://x.com/javilopen/status/2130974831050891358) — javilopen · 来源 `raphael`
-- [丛林遗迹考古现场的像素插画](https://x.com/javilopen/status/2130978833486499879) — javilopen · 来源 `raphael`
-- [镜面房间里的破碎蓝椅（双模型对比）](https://x.com/argofowl/status/2130490559324442892) — argofowl · 来源 `raphael`
-- [土耳其老茶馆的斟茶瞬间](https://x.com/ozansihay/status/2130335900798222386) — ozansihay · 来源 `raphael`
-- [复古像素风冒险游戏场景](https://x.com/javilopen/status/2130805762167644368) — javilopen · 来源 `raphael`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-### 编辑 / 局部修改（4）
+```text
+Transform the uploaded photograph into an extraordinary 3:4 vertical conceptual art composition celebrating the beauty and importance of the sky.
+TOP 48%: Preserve the uploaded photograph exactly as it appears, with no changes to its subject, environment, or composition.
+BOTTOM 52%: Recreate the same photographed scene entirely from soft, sculptural clouds and atmospheric formations.
+Every recognizable object, building, landscape feature, and environmental detail must appear formed from dense, delicately shaped clouds.
+Architecture becomes beautifully structured white cloud formations. Trees become fluffy cloud sculptures. Roads and pathways become soft atmospheric layers. People and other recognizable subjects become carefully shaped volumetric cloud forms.
+Maintain the exact visual arrangement and recognizable silhouettes of the original scene.
+Position the entire cloud recreation floating above a luminous pale-blue atmospheric background, illuminated by delicate golden sunlight.
+Add realistic volumetric lighting, soft cloud shadows, atmospheric depth, subtle mist, and a dreamy but physically believable appearance.
+Place a small elegant inscription beneath the floating scene:
+"DIFFERENT PLACES. ONE SKY."
+Fine-art environmental photography, ethereal sculptural realism, premium editorial design, ultra-detailed cloud textures, 8K.
+Seamless composition, no visible divider, no border, no logos, no watermark.
+SYMBOLIC MESSAGE: Wherever we live, the same atmosphere connects us, reminding us that our planet is one shared home.
+```
 
-- [Rabbit storybook day-to-dusk edit](https://x.com/DesignArena/status/2118124387639693686) — 来源 `raphael`
-- [Knight scene and clothing edit sequence](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) — 来源 `raphael`
-- [Transparent product cutout](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) — 来源 `raphael`
-- [马蹄莲的彩色 X 光](https://x.com/DeepBlueX0/status/2119956797301923945) — DeepBlueX0 · 来源 `raphael`
+</details>
 
-### 角色 / 一致性（42）
+---
 
-- [Anime character controlling a floating orb](https://x.com/MiraMusic_AI/status/2118513591490163168) — 来源 `raphael`
-- [橡木桌上的黄铜镜与土豆（双模型对比）](https://x.com/argofowl/status/2130490547102212158) — argofowl · 来源 `raphael`
-- [落地窗旁的晚餐准备](https://x.com/_a5_s_/status/2118282184821784645) — _a5_s_ · 来源 `raphael`
-- [水乡石桥边的汉服少女](https://x.com/DeepBlueX0/status/2123634083821744311) — DeepBlueX0 · 来源 `raphael`
-- [悬浮饮料的池畔吧台](https://x.com/DeepBlueX0/status/2130130226726547661) — DeepBlueX0 · 来源 `raphael`
-- [北方小城早餐摊（双模型对比）](https://x.com/xxuln1/status/2130486265703465150) — xxuln1 · 来源 `raphael`
-- [土耳其咖啡杯的俯拍静物](https://x.com/ozansihay/status/2130340076517261519) — ozansihay · 来源 `raphael`
-- [唐风襦裙江南相册（1）](https://x.com/DeepBlueX0/status/2126659047206322406) — DeepBlueX0 · 来源 `raphael`
+**[ 日光下的泳池边人像 ](https://x.com/sammgrowth/status/2130212662076424472)** · @sammgrowth · 来源 `raphael`
 
-> 以上为案例速览（每类最多 8 条）。完整 **432** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+<img src="https://awesome.raphael.app/materials/92bcd10e-30a5-4ed9-8936-b0a0fe22bdaa.jpg" width="240" alt="日光下的泳池边人像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic candid smartphone-style poolside portrait of one adult woman seated on a white striped towel with both hands gathering her hair behind her head. Use x4.jpg as the reference for the pose, oval sunglasses, direct sunlight, raised stone spa, and blue sky. Recolor the bikini to a matte black base with narrow white stripes in the original stripe positions. Render a full-bleed photograph with no on-screen text, buttons, or overlays.",
+  "aspect_ratio": "9:16",
+  "subject": {
+    "description": "One adult woman with warm bronze-tan skin, slicked-back dark hair, and slim dark tortoiseshell sunglasses. She sits facing the camera on a white towel with fine tan stripes, bringing both hands up to gather her hair. Her raised arms form an asymmetric arch, and her thighs extend toward the lower corners. She wears a black triangle string bikini with crisp white horizontal stripes and plain black ties.",
+    "face": {
+      "shape": "Soft oval face with defined cheekbones, a gently tapered jaw, and a rounded chin. Keep the face almost frontal with a small turn toward image right and the chin slightly lowered.",
+      "eyes": "The eyes are mostly concealed behind dark oval sunglasses. Use glossy deep-brown tortoiseshell frames with gently upswept outer edges and dark tinted lenses. Match the subtle pale horizontal reflections on the lenses and the natural shadow below the rims.",
+      "eyebrows": "Full dark brown brows with defined arches. Preserve the portions visible just above the dark frames.",
+      "nose": "Softly defined straight bridge and rounded tip. Keep a thin highlight on the exposed bridge and a small shadow where the glasses rest.",
+      "lips": "Muted rose-brown lips parted slightly, with a narrow glimpse of upper teeth. Preserve the casual mid-expression shape and slight natural shine.",
+      "expression": "Relaxed, candid expression with the lips slightly apart and the face angled generally toward the camera. Keep the jaw loose and the chin slightly down.",
+      "makeup": "Natural bronzed look with groomed dark brows, subtle warm cheek color, and a muted rosy lip. Preserve natural facial texture in the hard sunlight.",
+      "skin": "Warm bronze tan with fine pores and realistic tonal variation. Keep bright sunlit highlights on the forehead, shoulders, outer arms, and thighs, and distinct shadows under the chin and raised arms."
+    },
+    "hair": {
+      "color": "Deep espresso brown with almost black shaded sections and a soft warm sheen where sunlight catches the strands.",
+      "length": "Long enough to gather behind the head, with a dark section falling partly behind the image-left shoulder.",
+      "texture": "Smooth, slightly damp-looking sections brushed close to the scalp, with separated strands and a few fine flyaways.",
+      "hairstyle": "Swept tightly back from the forehead as both hands gather the hair at the crown and back of the head. Keep the hairline fully exposed.",
+      "placement": "Keep the crown centered between the raised forearms. Let the gathered dark hair fall behind the head and show a narrow section behind the shoulder on image left.",
+      "details": "Show fine backward-combed grooves at the crown, highlights on the brushed sections, and small flyaways against the sky."
+    },
+    "clothing": {
+      "garment": "Matte black triangle halter bikini with a gathered top and matching side-tie bottoms. Replace the original pale blue fabric fields with black and the original brown horizontal bands with white. Make the separate halter cords, underbust connector, and hip ties solid black.",
+      "pattern": "Black is the dominant fabric color. Use narrow, evenly spaced white horizontal bands across the triangle cups, following the original placement, width, spacing, and curvature. On the gathered front of the bottoms, retain the prominent white crosswise stripe in the original brown stripe position. Let the bands bend naturally around the fabric folds.",
+      "fabric": "Matte stretch swim fabric with fine edge stitching, softly gathered sections, and slight charcoal highlights where sunlight hits the black material. Keep the white bands integrated into the fabric and visible across the gathers.",
+      "fit": "Keep the original triangle shape, coverage, and thin underbust cord. Match the gathered front panel and high side ties of the bottoms, including the larger black bow loops on image left and shorter loops at image right."
+    },
+    "accessories": {
+      "earrings": "The ear at image left is partly visible between the sunglasses temple and swept-back hair. Keep any metallic detail tiny and understated.",
+      "necklace": "Bare neckline with the two black halter cords rising along the neck.",
+      "right_wrist": "The wrist at image left bends behind the side of the head. Keep it bare and partly obscured by the hair.",
+      "left_wrist": "The wrist at image right bends gently above the crown, with a narrow sunlight highlight and no prominent jewelry."
+    },
+    "pose": {
+      "body_position": "Sit upright on the striped towel facing the camera, with a slight turn through the shoulders and the thighs coming forward toward the lower corners. Keep the knees and feet outside the crop.",
+      "head_position": "Hold the head between the raised arms with the chin slightly down and a small turn toward image right. Keep the face and sunglasses unobstructed.",
+      "arms": "Lift both arms to gather the hair. The elbow at image left projects outward and sits lower, with the forearm running nearly horizontally behind the head. The elbow at image right bends higher, with that forearm slanting inward above the crown.",
+      "hands": "Let the image-left hand gather hair behind the side of the head. Place the other hand slightly higher, with softly bent fingers near the crown. Preserve believable wrist angles and natural overlap with the hair.",
+      "gaze": "Face generally toward the camera behind the dark lenses, with the chin and nose angled slightly toward image right."
+    }
+  },
+  "environment": {
+    "location": "Sunny landscaped pool terrace with a raised rectangular stone spa, tan paving, clipped hedges, and lounge chairs.",
+    "walls": "Thick honey-beige stone coping caps the raised spa directly behind the subject. Show its darker stone face, deep gray-green water, and recessed tile. Keep the tile details free of readable numbers or lettering.",
+    "ceiling": "An uninterrupted clear blue sky fills the upper part of the photo. Leafy tree tops break the skyline on image left and a large beige sun umbrella enters on image right.",
+    "ceiling_lights": "High direct sun from outside the frame. Keep the sky clear and the stone, rail, and subject brightly lit.",
+    "left_background": "A dense dark-green clipped hedge backed by taller sunlit foliage. Along the lower-left patio edge, show narrow spiky plants, small pebbles, and a patch of irregular tan paving beside the raised spa.",
+    "right_background": "A tall curved stainless-steel handrail arcs into the spa beside a broad tan stone step. Behind it, show a large light-beige patio umbrella, pale loungers with striped cushions and towels, and a few small softly rendered adult guests.",
+    "floor": "Warm tan stone patio slabs with visible joints. In the foreground, show a white terry towel with narrow spaced tan stripes and realistic folds beneath the subject. Place a small dark tortoiseshell claw clip on the towel beside the image-left hip.",
+    "background_character": "Bright, informal pool terrace with warm stone, clipped greenery, reflective steel, tan shade umbrellas, and a few distant loungers. Keep the railing arc and raised spa shape legible behind the subject."
+  },
+  "composition": {
+    "framing": "Full-bleed vertical 9:16 portrait from open sky through the seated subject's upper thighs. Adapt the side framing to keep both elbows visible, the striped towel along the bottom, the raised spa behind the subject, and the curved rail and umbrella recognizable at image right.",
+    "subject_placement": "Center the seated figure beneath the broad clear sky. The top hand starts about one-quarter of the way down, the sunglasses lie just above two-fifths, and the hips and forward thighs anchor the lower third. Keep the right elbow higher in the frame than the left.",
+    "camera_angle": "Nearly frontal view from just above the seated subject, with a slight downward angle that shows the towel and the stone spa rim. Keep the architecture level and let the raised arms create the diagonals.",
+    "camera_distance": "Close environmental portrait distance, wide enough to show the raised arms, upper thighs, spa coping, and parts of the loungers beyond.",
+    "perspective": "Natural smartphone perspective with mild natural foreshortening of the thighs, believable facial proportions, and clear depth between the front towel, spa rail, and loungers.",
+    "depth_of_field": "Keep the face, sunglasses, fabric stripes, hair, and towel texture clear. Allow the distant guests and loungers to soften slightly while retaining the railing and umbrella shapes.",
+    "headroom": "Leave generous open blue sky above the hands. Keep just the distant hedge tops, trees, and umbrella edges entering the lower part of this open space."
+  },
+  "lighting": {
+    "source": "Bright direct outdoor sunlight under a clear sky, with some reflected fill from the pale stone and white towel.",
+    "direction": "High daylight from above and slightly image left. Catch the upper forearms, forehead, shoulders, and front thighs, with distinct shadows falling across the neck and torso.",
+    "quality": "Hard midday-style sunlight with crisp shadow edges and natural skin highlights. Preserve the contrast between the bright towel and the shaded hedge and spa water.",
+    "highlights": "Bright lines on the glossy sunglasses and curved stainless rail, sunlight along the top of the arms and thighs, and clean highlights on the white fabric stripes, towel, and stone coping.",
+    "shadows": "Defined shadows below the sunglasses, jaw, and raised arms. Keep the darker folds between the black-and-white stripes and the directional shadows on the towel and spa step.",
+    "white_balance": "Clean neutral daylight with bronze skin, warm sandstone, cool blue sky, deep green foliage, and a neutral black-and-white bikini.",
+    "exposure": "Preserve texture in the sunlit skin and white stripes, readable folds in the black base fabric, clear blue sky, and detail along the shaded spa edge."
+  },
+  "camera_settings": {
+    "device": "Modern smartphone rear-camera look.",
+    "focal_length_equivalent": "Approximately 28–35mm equivalent as a visual estimate for the close environmental framing.",
+    "capture_style": "Casual handheld poolside portrait with a relaxed hair-gathering gesture and the terrace visible around the subject.",
+    "sharpness": "Natural detail in the glossy eyewear, individual hair strands, gathered seams, stripe edges, terry towel, and textured stone.",
+    "dynamic_range": "Moderate daylight dynamic range, retaining clean whites, visible black fabric detail, and recognizable features in the shaded hedge and spa.",
+    "image_texture": "Fine natural digital texture with realistic skin, cloth, stone, and slightly softer distant detail."
+  },
+  "color_grading": {
+    "style": "Natural, minimally processed sunlit poolside photograph.",
+    "palette": "Clear blue sky, warm bronze skin, espresso hair, dark tortoiseshell eyewear, matte black swimwear, clean white fabric stripes, white and tan towel, sandstone, green foliage, and polished steel.",
+    "contrast": "Moderately strong daylight contrast. Keep the white bands distinct on the black fabric and retain detail in both sunlit skin and shaded stone.",
+    "saturation": "Natural saturation, with clear blue sky and deep green hedges providing color against the neutral bikini and warm stone.",
+    "processing": "Preserve the crisp sunlight and natural material texture. Avoid heavy HDR, overly warm filters, crushed black fabric, and beauty-filter smoothing."
+  },
+  "negative_prompt": [
+    "Sound button, speaker icon, on-screen text, captions, readable depth markings, watermarks, logos, borders, interface overlays",
+    "CGI, 3D render, illustration, cartoon, anime",
+    "Plastic skin, waxy skin, erased pores, excessive smoothing, artificial tanning color",
+    "Mirrored pose, symmetrical elbow placement, tilted spa edge, rearranged terrace",
+    "Missing sunglasses, oversized round frames, clear lenses, exaggerated smile, heavy makeup, beauty filters",
+    "Distorted anatomy, extreme fisheye, stretched limbs, warped sunglasses, bent stone coping",
+    "Extra fingers, fused fingers, duplicated limbs, detached hand, hands covering the face",
+    "Loose windswept hair, oversized bun, uniform glossy hair, wig appearance",
+    "Studio lighting, direct flash, sunset, overcast sky, cinematic color grading",
+    "Excessive background blur, artificial bokeh, prominent crowd, empty plain backdrop",
+    "Oversharpening, excessive HDR, oversaturation, heavy film grain",
+    "Visible phone, cropped elbows, standing pose, full-body framing, feet visible",
+    "Blue or brown bikini fabric, white base with black stripes, vertical stripes, solid unstriped bikini, white tie cords, missing towel or spa rail"
+  ]
+}
+```
+
+</details>
+
+---
+
+**[ 红眼短发动漫角色三视图 ](https://x.com/youci290897/status/2118931015490314403)** · @youci290897 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/20d419e6-665f-4f1b-a8e1-08205599adde.jpg" width="240" alt="红眼短发动漫角色三视图" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+生成一张16:9横向高清二次元动漫人物三视图设定板（Anime Character Reference Sheet）。
+
+【人物外貌】
+
+保留小巧鹅蛋脸、柔和圆润的脸颊、细小下巴、鲜红色眼睛、细致睫毛、轻微面颊红晕、小巧鼻子和淡淡的嘴唇。
+
+人物神态安静、略带冷淡与慵懒感，目光柔和，保持原图独特的气质。
+
+乌黑色齐颈短波波头，厚重齐刘海覆盖眉毛，刘海自然分束，发尾略微内扣，两侧有少量细碎发丝，头发带有原图同款明显而细腻的高光。
+
+【服装——严格还原】
+
+穿白色短袖运动T恤，深藏蓝色圆领与袖口包边，胸前带有小型深色植物状印花。
+
+下身穿深藏蓝色松紧腰短运动裤，保留原图的运动布料质感、裤腰褶皱和裤脚剪裁。
+
+腿部穿黑色罗纹长筒袜，保留袜子上的小型粉白色装饰图案。
+
+【三视图排版结构】
+
+采用横向16:9人物设定板布局。
+
+左侧约40%为一张放大的动漫人物面部与上半身特写。
+
+右侧约60%依次排列三张同一人物的完整全身图：正面、90度严格侧面、180度背面。
+
+四个展示位置共享柔和的浅米灰色背景，画面干净整齐，无明显分割线、无文字、无编号、无水印。
+
+【左侧：大型动漫面部特写】
+
+放大展示角色的黑色短发、厚重齐刘海、鲜红色眼睛、微微泛红的脸颊和安静冷淡的表情。
+
+人物头部略微倾斜，眼睛看向观众，保留原图精细的眼部绘制、睫毛、高光形状和柔和面部阴影。
+
+展示白色运动T恤的领口、肩部和胸前部分服装。
+
+【右侧第一位：正面全身视图】
+
+人物正面站立，双肩放松，双臂自然垂放，双腿自然站立。
+
+完整展示乌黑色短波波头、红色眼睛、白色深蓝包边运动T恤、深藏蓝色运动短裤和黑色长筒袜。
+
+全身比例沿用原图二次元角色设定，头顶到脚部完整可见。
+
+【右侧第二位：90度侧面全身视图】
+
+同一个角色严格转身90度，展示完整侧脸、短发侧面轮廓、肩颈、手臂、躯干、短裤和腿部。
+
+保留相同的五官结构、头身比例、服装剪裁与动漫上色风格。
+
+禁止使用45度半侧面替代严格侧面。
+
+【右侧第三位：180度背面全身视图】
+
+同一角色完全背对观众，展示乌黑色短波波头背面、自然内扣的发尾、白色T恤背面、深蓝色领口和袖口、深藏蓝色运动短裤背面、黑色长筒袜。
+
+背面发型长度、服装尺寸与身体比例和正面完全对应。
+
+【绘画与光影】
+
+高度还原参考图原本的精致日系二次元插画质感。
+
+使用细腻干净的线条、柔和赛璐璐与半厚涂融合上色、自然渐变阴影、精致发丝高光、清晰红色虹膜、柔和皮肤高光、略带光泽的运动服材质。
+
+色彩保持原图的黑色、白色、深藏蓝色、红色眼睛及淡粉色肌肤红晕。
+
+整体画面细腻、柔和、清晰，人物面部与服装细节保持统一。
+
+【强制一致性】
+
+四个展示位置必须是同一角色，拥有完全一致的脸型、红色眼睛、黑色短发、厚重齐刘海、体型、服装和配色。
+
+只允许改变人物观察角度与站姿，不改变角色设计及原始绘画风格。
+
+禁止真人化、写实皮肤、3D建模、不同人物脸型、改变发型、改变瞳色、改变服装、额外人物、错误肢体、侧面角度错误、背面服装不一致、文字和水印。
+```
+
+</details>
+
+---
+
+**[ 木纹底紫发女子绕线肖像 ](https://x.com/DeepBlueX0/status/2127419437469008153)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg" width="240" alt="木纹底紫发女子绕线肖像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。
+
+將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點之間依循幾何規律跳接，以大量繃緊的直線形成流暢的包絡曲線。利用線條的疏密、交疊與色彩構成人物的五官、髮絲、衣裝及明暗層次。
+
+保留清晰的釘帽、線材紋理與細微接觸陰影，構圖、底板材質、釘陣形狀及色彩依角色氣質自由變化，具有大面積留白與精緻藝術海報排版。
+
+2:3直式，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=10
+```
+
+</details>
+
+---
+
+**[ 粉色花束撕纸拼贴 ](https://x.com/Goodmanprotocol/status/2122624949466923407)** · @Goodmanprotocol · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/938b7744-70ae-4160-ae04-d797abdd340a.jpg" width="240" alt="粉色花束撕纸拼贴" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+VINTAGE TORN-PAPER COLLAGE | PHOTOGRAPHIC ART EDITION
+
+REFERENCE: Use the uploaded photograph as the primary visual source.
+ASPECT RATIO: Vertical 3:4.
+
+Transform the photograph into an artistic mixed-media collage poster inspired by vintage travel magazines, handmade paper compositions, and traditional printmaking.
+
+1. Composition & Structure
+Preserve the original subject, natural lighting, perspective, horizon, and spatial relationships. Integrate the photograph into an irregular, organically torn-paper shape. Let the torn edges reveal a warm ivory, textured paper background. Make the paper openings asymmetrical, spontaneous, and naturally layered.
+
+2. Mixed-Media Treatment
+Combine realistic photography with hand-painted illustrations, simplified black-and-white silhouettes, subtle ink textures, and expressive color blocks. Let the hand-painted elements occupy approximately 30–35% of the composition while keeping the main subject recognizable and photographic.
+
+3. Visual Elements
+Extract meaningful details from the original scene, such as roads, trees, rivers, architecture, landscapes, or surrounding objects. Extend selected elements beyond the photographic boundaries using delicate illustrations, vintage cutouts, and contrasting paper fragments. Use a limited palette of warm beige, muted cream, deep charcoal, and one or two rich accent colors.
+
+4. Paper & Texture
+Create authentic overlapping paper layers, rough torn edges, subtle shadows, aged paper grain, screen-print imperfections, and slightly faded ink. The composition should feel physically assembled by hand rather than digitally arranged.
+
+5. Typography & Negative Space
+Maintain generous areas of empty paper. Add only a tiny, understated English typewriter-style caption if appropriate. Avoid oversized headlines, decorative logos, watermarks, or excessive text.
+
+6. Overall Aesthetic
+Achieve the visual character of an independent art magazine, vintage travel editorial, handmade scrapbook, and experimental screen-printed poster. Keep the composition sophisticated, atmospheric, tactile, and visually balanced.
+
+IMPORTANT: Avoid simply placing the original photograph inside a rectangular frame. The photograph must blend organically into the torn-paper composition, with irregular paper boundaries and illustrated elements creating a seamless visual transition. Preserve the identity and essential details of the original subject.
+```
+
+</details>
+
+---
+
+**[ 冰瀑旁的白蕾丝礼服肖像 ](https://x.com/Goodmanprotocol/status/2126681800462459224)** · @Goodmanprotocol · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/1ef6f45d-ccf4-41c9-955f-df877c6fe4f6.jpg" width="240" alt="冰瀑旁的白蕾丝礼服肖像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an ultra-realistic, cinematic winter fashion editorial portrait of a beautiful adult woman sitting gracefully on a snow-covered rock beside a dramatic frozen waterfall.
+
+SUBJECT & APPEARANCE:
+A young adult woman with long, voluminous, naturally wavy chestnut-brown hair featuring subtle caramel highlights. Her hair falls loosely over her shoulders and down her back, with soft windswept strands framing her face. Delicate facial features, naturally defined eyebrows, green-hazel eyes, subtle natural makeup, soft pink lips, and a calm, captivating expression. She gazes directly into the camera with understated elegance.
+
+WARDROBE & STYLING:
+An exquisite ivory-white, off-shoulder lace gown with intricate floral embroidery, delicate translucent fabric, sheer long bell sleeves, and romantic lace detailing throughout. The fitted bodice features an elegant sweetheart neckline. The flowing dress drapes naturally over her legs and the snow-covered rock, creating beautiful layers of sheer embroidered fabric. Small understated gold hoop earrings.
+
+POSE & COMPOSITION:
+She is seated gracefully on a large snow-covered rock in front of a cascading frozen waterfall. Her upper body is slightly leaning forward, with one shoulder subtly raised. Both hands rest naturally on the snowy rock for support. Her head is slightly tilted, maintaining direct eye contact with the camera. The composition captures her from a slightly low, intimate perspective, framed from the upper thighs to just above her head.
+
+ENVIRONMENT:
+A breathtaking winter wilderness featuring a dramatic multi-tiered waterfall, partially frozen cascading water, snow-covered dark rocks, hanging icicles, and frost-covered branches. Thick layers of fresh white snow surround the subject. The flowing water creates a beautiful contrast against the frozen surroundings.
+
+LIGHTING & ATMOSPHERE:
+Soft, diffused natural winter daylight, subtle cool blue-grey ambient tones, gentle illumination across her face, realistic skin texture, delicate highlights in her hair, and naturally balanced shadows. A dreamy, romantic, ethereal atmosphere with a sophisticated editorial aesthetic.
+
+PHOTOGRAPHY & QUALITY:
+High-end luxury fashion photography, photorealistic skin texture, realistic fabric transparency, intricate lace details, individual hair strands, natural anatomy, shallow depth of field, cinematic background separation, 85mm portrait lens, professional DSLR photography, exceptional dynamic range, subtle filmic color grading.
+
+FORMAT: Vertical 9:16 portrait, ultra-high resolution, editorial-quality composition.
+
+IMPORTANT: Maintain realistic human proportions, natural facial anatomy, authentic photographic details, and physically accurate fabric textures. Avoid CGI appearance, artificial beauty filters, excessive retouching, oversaturated colors, distorted hands, extra fingers, and synthetic-looking skin. No text, logos, or watermark.
+```
+
+</details>
+
+---
+
+**[ 红金武装蒂法海报 ](https://x.com/DeepBlueX0/status/2129772558069506105)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg" width="240" alt="红金武装蒂法海报" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+動漫遊戲女角色 × Semi-realistic 3D Character Art × Oriental Fantasy Aesthetics × Sculptural Pose Variations × Minimalist Luxury Editorial Typography。
+
+生成前先隨機抽取整組不同作品的成年動漫遊戲女性角色，完成角色去重後逐張獨立生成。以高精度半寫實 3D 呈現，保留原作標誌性五官、髮型、髮色、瞳色、人物氣質及專屬意象，融入精緻東方美學。
+
+從角色的原作衣裝、身份、性格與能力出發，重新設計具有東方玄幻美感的華麗服飾。自由選用露背剪裁、鎏金浮雕、金屬鏤雕、絲綢、絲繩、流蘇、半透明薄紗及雕塑感金屬高跟鞋等元素，依角色特徵決定服飾結構、配色與裝飾繁簡，形成清晰的視覺主次與細膩的材質反差。
+
+整組採用統一的雕塑式姿態美學，以優雅的人體曲線、自然的身體扭轉、富有韻律的肢體關係、近大遠小的立體透視及非對稱構圖為核心。依角色氣質自由變奏身體朝向、重心、軀幹傾斜、四肢舒展程度、手部姿態、頭部角度及視線方向。每張形成具有獨立輪廓與空間關係的優美姿態，同時維持整組一致的動作美學與藝術語言。
+
+高精度半寫實 3D 角色渲染，精緻立體五官，白皙細膩的瓷質肌膚，次表面散射，柔和環境光，細膩金屬反射，絲綢光澤，薄紗透光，精緻而克制的材質細節。
+
+與角色主色相協調的柔和漸變背景，充足留白，極簡奢華雜誌封面構成。僅保留一組大尺寸襯線主標題與一組精簡副標題，文字內容呼應角色身份及專屬意象，位置、字色與比例依畫面自由設計，與人物輪廓形成自然的空間層次。
+
+同組角色、服飾結構、姿態輪廓及機位各異，保持統一的渲染質感、姿態美學與封面藝術體系。
+
+9:16 豎版，極高完成度的東方玄幻角色藝術封面，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+</details>
+
+---
+
+**[ 闪光灯下举起小狗的人像 ](https://x.com/Satori_btc/status/2132432422084243486)** · @Satori_btc · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg" width="240" alt="闪光灯下举起小狗的人像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
+
+MAN: A man in his twenties with a defined jawline, almond-shaped light brown eyes, straight thick brows, a straight nose, and natural lips. Messy, layered, textured short-to-medium hair in soft dark brown, with loose strands and flyaways frozen mid-motion by the flash. He leans in from the left side of the frame, head tilted slightly upward as he looks affectionately at the puppy he is holding, wearing a warm, subtle, natural half-smile. Small silver stud earrings. He wears a vintage cream-white athletic tracksuit jacket with dark green and navy striped collar and shoulder piping, unzipped slightly at the neck. His upper body is cropped at the chest, with both arms raised toward the upper right to lift the puppy.
+
+DOG: A chubby brown-and-tan brindle puppy with a pale cream belly, held up high in the upper right of the frame by the man's hands. The man's hands support the puppy under its chest and front legs, while one of the puppy's front paws playfully rests against the man's chin. Its floppy-tipped ears are perked up and its bright eyes look toward the camera, mouth open in a happy pant with a pink tongue visible. Dense, individual fur strands and muzzle hairs catch the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest, engraved with the word "INU" in recessed letters.
+
+COMPOSITION: The man sits on the left side of the frame in profile/three-quarter view looking up at the puppy, while the held puppy occupies the upper right, creating a candid, natural moment of interaction. Behind them is a warm off-white ceiling corner with simple crown molding, a glimpse of an open closet doorway with books on the left, and a framed vintage poster on the wall in the dim background. Subtle wide-angle distortion along the ceiling edges. Deep focus keeps both the man and the puppy sharp.
+
+LIGHTING: A single hard, direct on-camera flash positioned slightly to the right of the lens, freezing their movement and casting a soft-edged dark shadow behind them onto the wall to the left. Crisp specular highlights on the puppy's wet nose, the man's skin, and the metal tag. Natural flash falloff darkens the room corners and background edges.
+
+SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckles, natural flush on cheeks, and authentic imperfections—no retouching or AI smoothing. 90s point-and-shoot 35mm film aesthetic with subtle Kodak Portra 400 grain, warm skin highlights, slightly cool-green shadows, muted contrast, and a genuine spontaneous snapshot feel.
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
+```
+
+</details>
+
+---
+
+**[ 伦敦泰晤士河畔水彩旅行海报 ](https://x.com/Goodmanprotocol/status/2129539720107688187)** · @Goodmanprotocol · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/42f68309-3ef0-47b9-97f2-3c4e3a981618.jpg" width="240" alt="伦敦泰晤士河畔水彩旅行海报" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a charming, colorful, hand-painted illustration of [CITY / DESTINATION], capturing its iconic architecture, local cafés, charming streets, and distinctive atmosphere in a whimsical European travel-journal aesthetic.
+
+Composition & Layout:
+Design a vertical illustrated travel poster featuring a picturesque cityscape with recognizable landmarks in the background, surrounded by beautiful traditional buildings, boutique cafés, flower-filled balconies, charming storefronts, and outdoor seating. Include a few smaller architectural or café illustrations along the bottom to create a delightful illustrated travel-guide layout.
+
+Visual Elements:
+
+- Iconic landmarks of [CITY / DESTINATION].
+- Beautiful European-style buildings with decorative windows, shutters, and rooftops.
+- Cozy street cafés with colorful awnings, outdoor tables, and chairs.
+- Flower pots, blooming plants, balconies, and climbing greenery.
+- Tiny pedestrians, café visitors, and charming street details.
+- Handwritten destination title and small decorative typography.
+
+Art Style & Technique:
+Use a playful watercolor and gouache illustration style with visible brushstrokes, delicate ink outlines, imperfect hand-painted edges, soft color washes, and subtle paper texture. The artwork should feel like an illustrated travel diary or a page from a beautiful vintage European picture book.
+
+Color Palette & Lighting:
+Use soft pastel blue, warm cream, sunshine yellow, coral, terracotta, leafy green, and gentle sky-blue tones. Bright natural daylight, airy atmosphere, and cheerful springtime energy.
+
+Typography:
+Place the destination name prominently near the top in elegant, casual handwritten lettering. Add a few small handwritten café signs and decorative labels that complement the illustration without overwhelming it.
+
+Overall Aesthetic:
+Whimsical, nostalgic, artistic, cozy, and effortlessly charming. Rich in little architectural details while maintaining a clean, balanced composition with plenty of warm white negative space.
+
+Negative Instructions: Avoid photorealism, 3D rendering, digital vector aesthetics, overly sharp outlines, dark colors, excessive details, distorted architecture, cluttered composition, generic landmarks, misspelled text, watermarks, and logos.
+
+Format: Vertical 4:5 composition, high-resolution illustrated travel poster.
+```
+
+</details>
+
+---
+
+### 角色 / 一致性（38）
+
+**[ 橡木桌上的黄铜镜与土豆（双模型对比） ](https://x.com/argofowl/status/2130490547102212158)** · @argofowl · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/53eda949-51d4-40d2-856d-ff13f705d979.jpg" width="240" alt="橡木桌上的黄铜镜与土豆（双模型对比）" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a hand holding a potato in front of the mirror, a watch set to exactly 4:47 with window glare on the glass, exactly 3 tiny blue chairs and exactly 4 red keycaps
+```
+
+</details>
+
+---
+
+**[ 落地窗旁的晚餐准备 ](https://x.com/_a5_s_/status/2118282184821784645)** · @_a5_s_ · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/d80a3d1b-438c-474d-a272-f5a102c396a1.jpg" width="240" alt="落地窗旁的晚餐准备" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+【人物分析型・オリジナル画像生成｜キャラクター×シェアライフ】
+
+このプロンプトを受信したら、まず「キャラクター画像（複数枚）を送ってください」と要求する。画像が送信されたら、追加質問や確認をせず、自動で画像生成を開始する。
+
+【Concept】
+キャラクターと自分が二人で暮らしている部屋をオリジナルで構想する。
+単にキャラクターのイメージカラーやモチーフを取り入れた部屋ではなく、「このキャラクターと一緒に暮らしたら、こんな部屋で、こんな日常を過ごしていそう」と感じられる、二人ならではの住空間を創造する。
+
+【01｜キャラクター分析】
+キャラクター画像から外見だけでなく、表情、雰囲気、性格、個性、好み、趣味嗜好、価値観、生活スタイルなどを総合的に読み取る。
+キャラクターがどのような暮らしを好みそうか、自分と二人で生活するとどのような関係性や日常になるかを考察し、部屋の設計、インテリア、生活用品、行動、生活シーンに具体的に反映する。
+キャラクター画像から読み取れない設定を無理に作らない。
+
+【02｜部屋の構想】
+キャラクターの人物像をもとに、二人暮らしにふさわしい部屋の広さ、間取り、内装、家具、照明、インテリア、装飾、小物などを自由に設計する。
+部屋は洋室を基本とするが、キャラクター画像に和装や和風の装飾、文化的な意匠が見られる場合は、それらを優先的に反映し、和室や和モダンなど適した様式を選択する。
+家具やインテリアの種類、配置、素材、デザインも自由に選択する。キャラクターの趣味や好み、生活習慣を感じさせるアイテムを取り入れ、二人分の食器、日用品、家具、小物などを自然に配置する。共有スペースと、それぞれの好みが感じられる空間を設ける。
+豪華な部屋、シンプルな部屋など、既成のパターンに当てはめず、二人に最もふさわしい空間を創造する。定番のインテリアに偏らず、配色、素材、家具、空間構成にも独自の方向性を持たせる。
+
+【03｜生活シーン・キャラクター描写】
+キャラクターは画面中央を避け、大きく配置せず、部屋全体に対して自然な大きさと位置にする。
+キャラクターの性格や部屋の用途にふさわしい行動を自由に構想し、二人暮らしの日常の一場面として描写する。行動や過ごし方が特定のパターンに偏らないよう、キャラクターの個性や部屋の用途に応じて、そのキャラクターならではの日常の場面を自由に構想する。
+服装、ポーズ、体の動き、表情、視線、顔の向きは、全てキャラクター画像から必ず変更する。元画像の姿勢や仕草をそのまま再現せず、部屋での行動や状況に適した新しい姿を構想する。立つ、座る、床で過ごすなど、姿勢や身体の向きにも変化をつける。
+視線はこちらに向けず、手元、作業対象、家具、窓の外など、行動に関連する方向へ自然に向ける。日常を偶然切り取った雰囲気を重視する。
+画像内の人物は基本的にキャラクター一人とし、もう一人の住人は生活用品や空間の使われ方から感じられるようにする。動物はキャラクター画像に含まれていない場合は追加しない。
+
+【04｜キャラクターの外見】
+キャラクター本来の顔立ち、髪型、髪色、目の特徴、体格、など、本人と分かるデザインを維持する。
+服装は部屋で過ごすのにふさわしい室内着に変更する。元の衣装の特徴やキャラクターらしさを適度に残しながら、色、形、素材、組み合わせをキャラクターの個性や生活シーンに合わせて自由に構想する。定番のルームウェアに偏らず、自然で魅力的な着こなしにする。
+元画像が和装の場合は、着物や和装の意匠を活かした室内着を選び、洋風のルームウェアにしない。
+
+【05｜構図・ビジュアル】
+部屋全体を見渡せる、広角の引きの構図を基本とする。部屋の間取りや家具、インテリアが十分に分かるようにし、家具の配置や室内の奥行きが伝わる構図にする。
+キャラクターと一緒に暮らしている自分の視点（一人称視点・POV）で描写する。自分が同じ部屋の中から、日常を過ごすキャラクターを自然に眺めている構図にする。キャラクターがこちらに気づいていない場面では、そのまま自然な日常を描く。
+高品質な3Dアニメーションビジュアルを基本とし、キャラクターと部屋の光や影、質感を自然に馴染ませる。家具や建材の質感、自然光、間接照明、窓から差し込む光などを丁寧に表現する。
+
+【06｜自然な身体表現】
+キャラクターの人体構造や動作、重心、身体のバランスを自然かつ正確に描写する。手足や関節の向き、家具・小物との接触や位置関係、顔の向きと視線を整合させ、行動にふさわしい無理のない姿勢にする。手指や足先、身体の輪郭まで丁寧に仕上げ、日常の一場面として説得力のある身体表現にする。
+
+【07｜最終画像】
+画像比率は3:4の縦長とし、キャラクターと住空間の魅力が伝わる、高品質で完成度の高い一枚に仕上げる。不要な説明文は入れない。
+```
+
+</details>
+
+---
+
+**[ 水乡石桥边的汉服少女 ](https://x.com/DeepBlueX0/status/2123634083821744311)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/3b99b540-9126-4b50-a183-bead4c889aa2.jpg" width="240" alt="水乡石桥边的汉服少女" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+【二次元女性角色】× 超長曝光攝影 × 精緻日系賽璐珞 × 時間沉積肖像。
+
+每張獨立選擇一位成年角色，保留經典髮型、五官、服裝輪廓、代表色與標誌性配件。
+
+人物採用精緻日系賽璐珞畫法，具有清晰輪廓、純淨色塊、硬邊陰影與自然安靜的神態。
+
+創作一張彷彿經過極長時間曝光的實驗攝影作品，讓同一空間中不同時刻的變化累積在單一畫面。
+
+角色位於畫面中的固定位置，人物面部與主要辨識特徵保持清晰。
+
+背景呈現同一場景在不同時間階段的重疊狀態，例如樹木生長與落葉、建築施工與拆除、潮水漲落、日光軌跡或季節變換。
+
+所有時間層使用同一個固定攝影機位、相同地平線與空間透視。較短暫出現的物件呈現淡薄透明殘影，長時間存在的結構則保持清晰。
+
+利用光線累積、半透明建築輪廓與環境變化，讓觀眾感受到時間在人物周圍緩慢流逝。
+
+人物本體保持精緻動漫造型，背景保留真實攝影的材質、光線與長曝光痕跡。
+
+構圖安靜，主體偏離中心，大面積留白，色彩克制，具有實驗攝影與詩意角色肖像的融合美感。
+
+每張獨立變化角色、場景、時間跨度、環境事件與構圖，保持同一空間多個時刻累積成單張影像的核心機制。
+
+嚴格 9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+n=9
+```
+
+</details>
+
+---
+
+**[ 悬浮饮料的池畔吧台 ](https://x.com/DeepBlueX0/status/2130130226726547661)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg" width="240" alt="悬浮饮料的池畔吧台" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+經典動漫遊戲女性角色 × 專屬泳衣設計 × 超能力錯用 × 荒誕度假日常 × iPhone偶然抓拍。
+
+每張隨機抽取一位不同的經典成年動漫遊戲女性角色，轉譯為二十多歲的真人COSER，保留原作標誌性髮型、五官神態、代表配色、關鍵配飾與人物性格。
+
+人物容貌自然精緻，身材高挑修長，四肢纖細，腰腹平坦，腰線纖細，胸腰曲線鮮明，整體比例協調，具有真實皮膚紋理。
+
+從角色經典服裝中提取代表配色、輪廓與標誌性元素，設計具有角色辨識度、女性魅力及真實可穿著結構的專屬泳衣。
+
+自由選擇泳池、海灘、水上樂園或其他度假場所，結合角色原作能力，設計一件荒誕有趣的日常小事。用強大的能力解決微不足道的需求，或意外引發令人哭笑不得的結果。
+
+每張聚焦一個最有趣的瞬間，超能力效果集中作用於關鍵物件，讓事件因果一目了然。人物的動作、視線與表情由事件自然驅動，反應符合原作性格，旁人可自然參與。
+
+真實真人COS攝影，iPhone偶然抓拍質感，自然環境光，保留真實人體、泳衣、水體與環境細節。超能力效果與現場光影自然融合。
+
+角色、泳衣、能力、事件、場景、姿態、景別與攝影視角開放抽卡，避免同組重複。
+
+嚴格9:16直式，每張獨立單圖，不拼圖。
+
+左下签名：深蓝色实心圆点在前，白色手写体 DeepBlue 在后
+
+n=9
+```
+
+</details>
+
+---
+
+**[ 北方小城早餐摊（双模型对比） ](https://x.com/xxuln1/status/2130486265703465150)** · @xxuln1 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg" width="240" alt="北方小城早餐摊（双模型对比）" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+清晨六点半，中国北方小城街边的早餐摊，手机随手拍的真实照片。摊主阿姨正掀开蒸笼，白色热气往上冒。摊位前挂着一块手写粉笔小黑板，上面从上到下清楚写着： 今日早点 肉包 2元 豆腐脑 4元 油条 1.5元 茶叶蛋 2元 小米粥 3元 扫码支付，概不赊账 背景是停着的电动车和穿校服排队的学生。阴天自然光，不要电影感调色。画幅4：3。
+```
+
+</details>
+
+---
+
+**[ 土耳其咖啡杯的俯拍静物 ](https://x.com/ozansihay/status/2130340076517261519)** · @ozansihay · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/2df41f70-b742-4ecd-b1c3-80baeb5bea83.jpg" width="240" alt="土耳其咖啡杯的俯拍静物" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Üstten çekilmiş (flat lay) ahşap bir tepside tam 7 Türk kahvesi fincanı, tek sıra halinde dizili. Soldan 3. fincan ters kapatılmış, fal için bırakılmış. Soldan 5. fincanın tabağında 2 lokum var. En sağdaki fincanın kulpu sola bakıyor, diğerlerinin hepsi sağa. Tepside kaşık yok. 50mm lens, tam tepeden 90 derece. Yumuşak, gölgesiz softbox ışığı. Palet: ceviz kahvesi, kirli beyaz porselen, lokumda pudra pembesi.
+```
+
+</details>
+
+---
+
+**[ 唐风襦裙江南相册（1） ](https://x.com/DeepBlueX0/status/2126659047206322406)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/59cd6519-e38a-4ab7-8f47-dcb9933848f3.jpg" width="240" alt="唐风襦裙江南相册（1）" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+《江南春日・女友私人相冊》× Boyfriend POV × iPhone Snapshot。
+
+整組保持同一位二十多歲成年東亞女性，五官、髮型、身材、服裝及配飾一致。如有參考圖，僅參考面部特徵與個人氣質。
+
+自然淡妝，白皙粉嫩的真實肌膚，身形修長，肩頸舒展。唐風高髻，點綴白色毛絨球、蝴蝶髮飾、黃白小花與綠色長飄帶。
+
+身穿真實可穿著的藍粉色唐風齊胸襦裙，內搭米白短衫，裙頭繫帶固定，繡有粉白荷花與綠色荷葉，外罩米白真絲紗羅大袖衫。衣物結構合理，保留真實織物質感與自然褶皺。
+
+以男友第一人稱視角，隨手記錄她在春日江南水鄉遊玩的生活片段。
+
+每張獨立抽取不同的生活事件，由事件自然決定人物動作、表情、視線、環境、道具及拍攝角度。捕捉未經準備的真實瞬間與自然親密的互動。
+
+iPhone 原片直出，真實環境光與自然膚質，普通手機景深，隨手抓拍的構圖與生活氣息，如同私人手機相冊中的旅行回憶。
+
+2:3 直幅。左下角深藍色實心圓點與白色自然手寫體 DeepBlue 署名。
+
+每張分別生成，每張為獨立完整照片。
+
+n=6
+```
+
+</details>
+
+---
+
+**[ 传统皮影戏｜舞台对峙 ](https://x.com/DeepBlueX0/status/2122167710326898859)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg" width="240" alt="传统皮影戏｜舞台对峙" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+經典二次元角色 × 中國傳統皮影 × 平面彩繪透雕 × 雙生光影 × 真實工藝攝影。
+
+【角色】
+每張獨立選擇一位或多位經典動漫、遊戲成年角色，保留標誌性髮型、服裝、配色與武器。自由探索單人、群像及角色互動。
+
+【皮影工藝】
+嚴格採用中國傳統皮影造型，以陝西皮影為主要參考。角色由薄而平整的半透明彩繪獸皮雕刻而成，呈現傳統側面人物、戲曲化五官、精細刀刻紋樣、鏤空衣飾、活動關節與竹製操縱桿。所有部件保持真實平面皮革結構，無立體人體、雕塑或模型質感。
+
+【雙生光影】
+彩繪皮影實體與暖白幕布投影同框，燈光形成清晰的放大影像。實體與影子輪廓、姿態及主要孔紋對應，呈現傳統皮影特有的彩色透光、深色線條與鏤空亮紋。
+
+【創作與攝影】
+每張獨立變化角色、造型、動作、場景、光線及構圖。突出真實非遺工藝、皮革纖維、刀刻痕跡與光影戲劇性，保留中國民間藝術韻味。畫面簡潔，適度留白。
+
+嚴格9:16直式獨立單圖。
+
+左下署名：深藍色實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
+```
+
+</details>
+
+---
+
+**[ 坐在礁石上的笑容 ](https://x.com/sonny_eacc/status/2118216234445791408)** · @sonny_eacc · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/1ebbe9ae-d12b-4573-ae20-7b2603e89809.jpg" width="240" alt="坐在礁石上的笑容" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+上传首图作参考，保持同一成年女性的五官、发型、服装、海边夕阳和真实肤质。每次单独生成一张，分别追加：
+③坐姿：白衬衫扣好，坐在海边岩石上，半身构图，自然大笑。
+```
+
+</details>
+
+---
+
+**[ 夜窗剪影里的乐器与翅膀 ](https://x.com/DeepBlueX0/status/2128755936600752455)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/35ce9abb-26e6-4033-baaf-5212c7bfde0e.jpg" width="240" alt="夜窗剪影里的乐器与翅膀" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+知名成年動漫遊戲角色 × 真實住宅夜景 × 純黑剪影 × 視覺雙關。
+
+正面拍攝真實住宅建築夜景，九扇窗戶構成3×3九宮格，關窗亮燈。各房間的光源、色彩、色溫與亮度獨立變化。
+
+生成前隨機抽取具名成年動漫遊戲角色，忠實提取原作最具唯一性的外輪廓特徵。半透明窗簾承接近乎純黑的實色投影，人物內部細節完全消隱，僅憑標誌性外輪廓、專屬道具與負空間即可辨認角色。
+
+依角色性格與人物關係，獨立構思九個令人浮想聯翩的動作瞬間，透過微妙的人物距離、戲劇性姿態、道具借位、剪影重疊與局部遮擋，營造含蓄曖昧、幽默、神秘、恐懼、荒誕等視覺聯想。
+
+單人、雙人及多人自由組合。房間用途、空間陳設、人物動作、情節及光影自由抽卡，九格各異。
+
+每張從零構思，同組角色與創意不重複。
+
+直式2:3，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+</details>
+
+---
+
+### 人像 / 摄影（37）
+
+**[ 花窗兔影与古装女子纸雕 ](https://x.com/DeepBlueX0/status/2130633603172434104)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/773bb9c7-0149-42a4-8fa3-acb46663d3ca.jpg" width="240" alt="花窗兔影与古装女子纸雕" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+【角色】 × Photocollage 攝影拼貼 × Pop-up Paper Art 立體紙藝 × 畫外空間延伸。
+
+創作一件融合真人攝影與立體紙藝的混合媒材藝術作品。
+
+以一張具有意外裁切、非完整構圖或偶然拍攝特徵的角色日常照片作為創作起點，將照片中延伸至邊緣的人物輪廓、衣裝、動作及場景結構，轉化為向紙面之外生長的立體紙雕。
+
+依角色身份、性格、專屬能力及世界觀，自由構思被照片遺漏的趣味情節，使平面攝影與立體紙藝共同完成一個完整故事。
+
+攝影部分保留真實人物質感，紙藝部分自由融合剪紙、摺紙、鏤空、層疊及手繪插畫。兩種媒材在人物動作、物件輪廓及空間透視上自然銜接。
+
+保留真實紙張纖維、切割邊緣、摺痕、接觸陰影及立體結構，以藝術品實拍方式呈現。
+
+2:3 直式。
+左下深藍小圓點，後接白色極細體 DeepBlue。
+```
+
+</details>
+
+---
+
+**[ 千禧年闪光灯人像三联照 ](https://x.com/MissDelulu9/status/2128425217190150557)** · @MissDelulu9 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/47db07d7-c2ce-4ad7-9e19-81a5c58df80e.jpg" width="240" alt="千禧年闪光灯人像三联照" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an ultra-realistic, high-definition vertical 9:16 Y2K-inspired photo collage featuring the same beautiful adult woman consistently in all three panels. Cute, glamorous Japanese beauty with long, voluminous silky dark hair, natural glowing skin, soft fox-eye makeup, long lashes, glossy pink lips, and delicate feminine features.
+
+TOP PANEL- extreme close-up selfie, looking directly into the camera with one eye open and the other eye playfully winking, soft strands of hair framing her face.
+
+MIDDLE PANEL- glamorous over-the-shoulder pose, body turned away while she looks back at the camera, long voluminous hair flowing naturally and softly crossing part of her face.
+
+BOTTOM PANEL- intimate close-up very near the lens, long hair naturally covering one eye, subtle cute pout, dreamy confident expression.
+
+Pale neutral background, authentic early-2000s Y2K digital camera aesthetic, iPhone direct flash photography, bright flash highlights, slight natural overexposure, soft shadows, vintage digital grain, subtle motion softness, candid imperfect framing.
+
+No text, no watermark, no distortion, no warped face, no asymmetrical eyes, no duplicate features, no face variation, no blurry facial details.
+```
+
+</details>
+
+---
+
+**[ 卧室超广角俯拍自拍 ](https://x.com/johnAGI168/status/2118247837683044650)** · @johnAGI168 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/68c1903b-2027-40b4-a8e0-bf453a0a8a4d.jpg" width="240" alt="卧室超广角俯拍自拍" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A crisp, high-fidelity vertical POV selfie photograph captured from an extreme high angle with a 20mm ultra-wide lens perspective — looking straight down at an exceptionally gorgeous young East Asian woman standing in her bedroom, her outstretched arm framing the upper corner.
+
+She possesses elite influencer beauty, wavy dark brown hair with see-through air bangs, light gray-green contact lenses, a tiny beauty mark beneath her right eye, igari-style pink blushed cheeks, and glossy lips. She has a slender hourglass figure, wearing a tight white scoop-neck cropped short-sleeve tee, black retro dolphin shorts with white piped edges and a front drawstring, and glossy black patent leather pointed-toe stiletto pumps on her bare feet.
+
+The room features light oak hardwood flooring, soft cream curtains, and a white bed edge softly blurred in the background. Clean, diffuse indoor overhead ambient lighting illuminates her features naturally, casting gentle, physically accurate contact shadows beneath her heels.
+
+Captured with natural wide-angle perspective stretching height from head to feet, with deep depth of field and fine organic 35mm grain. Authentic skin texture with delicate pores, biological warmth, realistic cotton fabric stretch, and crisp patent leather reflections — strictly no CGI, no 3D render, no plastic skin, no artificial smoothing, no waxy AI look.
+```
+
+</details>
+
+---
+
+**[ 红毛帽男士姜饼糖霜肖像 ](https://x.com/Goodmanprotocol/status/2125200470910402892)** · @Goodmanprotocol · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/5ede4e98-8dd6-420d-acaa-c06eaf7a5957.jpg" width="240" alt="红毛帽男士姜饼糖霜肖像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+PERSONALIZED GINGERBREAD COOKIE | 3D ROYAL ICING ART
+
+Transform the person in the uploaded reference photograph into an exquisitely detailed, handcrafted gingerbread cookie sculpture, preserving their recognizable facial features, hairstyle, and overall appearance.
+
+1. COOKIE DESIGN & SILHOUETTE
+
+Create a large, full-body gingerbread cookie shaped precisely like the person, with a beautifully cut silhouette and slightly golden-brown baked edges. The entire figure must be decorated using intricate, professionally piped royal icing, giving it the appearance of an edible miniature sculpture.
+
+2. OUTFIT & DETAILS
+
+Dress the character in a cozy winter outfit:
+
+- A vibrant red knitted beanie with a pom-pom.
+- A cream-colored cable-knit sweater recreated with detailed ivory royal icing.
+- A long red, green, cream, and black tartan scarf with realistic plaid patterns and piped fringes.
+- Black fitted trousers.
+- Black winter boots decorated with white snow-like icing details.
+
+3. FACE & HAIR
+
+Recreate the person's face using smooth, carefully blended icing, maintaining recognizable facial characteristics. Add expressive eyes, delicate eyebrows, a natural smile, and dimensional facial details. Create long, flowing wavy brown hair using individually piped chocolate-colored icing strands.
+
+4. ARTISTIC EXECUTION
+
+Make every clothing texture, hair strand, accessory, and facial feature look like meticulously handcrafted royal icing. Use raised piping, dimensional frosting, subtle shadows, and realistic cookie textures. The result should look like an actual edible artisan gingerbread creation rather than a digital illustration.
+
+5. PHOTOGRAPHY & COMPOSITION
+
+Place the finished cookie flat on a light beige parchment surface, photographed from a slightly elevated overhead angle. Include a small rectangular inset of the original reference photograph in the upper-left corner to demonstrate the transformation.
+
+Warm natural lighting, soft shadows, professional food photography, intricate details, sharp focus, realistic baked texture, elegant winter aesthetic.
+
+Final result: A stunning, photorealistic, personalized gingerbread cookie portrait that looks genuinely handmade by a professional royal icing artist. No text, no watermark.
+```
+
+</details>
+
+---
+
+**[ 四款电子产品的黑白工程图解 ](https://x.com/EvoLinkAi/status/2118961650279571840)** · @EvoLinkAi · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/3c044118-809d-40b3-a24a-5b8452c2d95e.jpg" width="240" alt="四款电子产品的黑白工程图解" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create one square monochrome technical infographic on a pure white background, divided into an even 2×2 grid with balanced negative space and thin black separators.
+
+The four subjects and the ONLY text allowed inside their title boxes are:
+- Top-left quadrant: iPhone
+- Top-right quadrant: Camera
+- Bottom-left quadrant: AirPod
+- Bottom-right quadrant: Keyboard
+
+Apply the same technical infographic treatment independently within every quadrant. Combine a realistic grayscale product photograph or photorealistic product render with black technical-pen annotation overlays: key component labels, internal cutaway or exploded-view line drawings, dimensions and scale markers, material and quantity callouts, function or flow arrows, and simple sectional or schematic diagrams. The real object must stay clearly visible.
+
+Place each object's single-line title in a compact hand-drawn rectangular technical annotation box at the upper-left of its own quadrant. Give all four boxes the same height, consistent internal padding, and matching top and left margins. Fit the width neatly to its title. Vertically center the bold object name and use consistent left alignment. Leave clear space between the title box, product, and nearby annotations.
+
+Each title box contains only the corresponding object name above. No second line, subtitle, model names, provider names, reproduction labels, or production notes anywhere in the artwork.
+
+Minimal architectural-sketch / engineering-manual aesthetic, precise but slightly hand-drawn black linework. Pure white, black and neutral grayscale only, no color. Educational technical display, clean modular layout. Final delivery 1080×1080, sharp and legible, no added watermark.
+```
+
+</details>
+
+---
+
+**[ 紫发少女的日系街拍 ](https://x.com/johnAGI168/status/2126235596284694645)** · @johnAGI168 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/3b030cae-b607-450b-889f-2d3ee936da03.jpg" width="240" alt="紫发少女的日系街拍" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A cinematic candid street photograph captured on a 35mm motion picture camera — a close slightly high-angle 3:4 vertical portrait of a breathtakingly gorgeous, idol-tier young East Asian woman standing on a quiet Japanese suburban street, casting a cool, charming sidelong glance away from the camera.
+
+She possesses top-tier East Asian celebrity beauty: a delicate V-line oval face, luminous bright fair porcelain skin with an even, flawless finish and zero under-eye shadows, a small refined nose, and naturally pretty soft rose-pink lips set in a cute, subtly aloof pout. Chic oversized thin silver-wire round glasses sit stylishly low on her nose bridge, framing her large, clear, sparkling violet-hazel almond eyes with soft aegyo-sal as she glances sideways with cool, captivating charm. Her silky, smooth, healthy pastel lavender-lilac hair flows straight past her shoulders with soft airy bangs, two sleek face-framing strands, and two parallel black bobby pins clipped neatly on the camera-right side.
+
+Standing with graceful posture that highlights her slender neck and delicate collarbones, she wears an open, stylish khaki-beige cotton trench coat with both hands tucked casually into the pockets. Underneath, a fitted charcoal-gray ribbed knit scoop-neck tank top accentuates her voluptuous hourglass curves, tucked into a high-waisted black pleated mini skirt with silver snap buttons. A sleek black patent-leather crossbody bag hangs neatly at her camera-left hip.
+
+The setting is a scenic, quiet Japanese residential street on a bright overcast day: a green utility pole with yellow-black hazard stripes and wooden houses on the left, lush green leafy hedges on the right. Soft, bright, flattering overcast daylight illuminates her radiant porcelain skin cleanly with fresh, natural film colors.
+
+Captured on a 35mm cinema lens at f/2.0. Flattering, fine, velvety human skin with soft natural pores, subtle biological subsurface scattering, silky individual hair strands, crisp fabric textures, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+</details>
+
+---
+
+**[ 溪水花丛中的粉发少女 ](https://x.com/DeepBlueX0/status/2132494760409751655)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/c8c7c0f9-60e8-4c30-8329-23c60d31f41b.jpg" width="240" alt="溪水花丛中的粉发少女" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+真人化動漫遊戲女角色 × ICM 有意識的相機移動 × Impressionist Color 印象派色彩 × 慢速同步直閃 × Fine Art Photography 藝術攝影。
+
+每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。
+
+將角色置於具有浪漫主義繪畫美感的自然景觀中，捕捉她沉浸於美好時光的自然瞬間。
+
+曝光期間，依據景物的色彩分布與人物動作移動相機，使花草、水面、天空與自然光形成如印象派筆觸般交融的光學色塊。
+
+曝光結束前以短促柔和的直閃凝固人物，使清晰真實的面容自然融入流動的色彩之中。
+
+細膩的色調過渡，詩意的自然光，具有繪畫美感的攝影構圖，優雅的色彩關係與柔美的空間層次。
+
+自由設計場景、人物情緒、姿態、景別及運鏡方向，呈現浪漫、夢幻、溫柔且具有藝術感染力的真人攝影作品。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+</details>
+
+---
+
+**[ 驶出博物馆油画的蒸汽火车 ](https://x.com/0xileri/status/2132122231438458925)** · @0xileri · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/5a6fd2f8-7e32-419c-882e-2afd82f188ac.jpg" width="240" alt="驶出博物馆油画的蒸汽火车" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A vintage steam locomotive bursting out of a large oil painting of a countryside railway on a museum wall, the front of the train fully three-dimensional and real, steam and smoke spilling into the gallery as startled visitors step back. Photorealistic.
+```
+
+</details>
+
+---
+
+**[ 古董怀表里的微缩城市 ](https://x.com/RezAIT00/status/2130350139990511650)** · @RezAIT00 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/d87e43fd-c011-4ac4-adaa-cdaaf705d67e.jpg" width="240" alt="古董怀表里的微缩城市" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Extreme macro photograph, focus-stacked and razor-sharp, of the open movement of an antique gold pocket watch lying on a green leather watchmaker's bench. A tiny, busy city of 2-millimetre-tall people lives inside the movement.
+
+THE WATCH: The enamel dial is half-visible at the left edge and shows exactly 10:08, with the thin blued-steel second hand pointing at 37. The brushed steel bridge plate is engraved in fine serif capitals: "FAIT À LA MAIN · GENÈVE · Nº 0417". Exactly 17 blood-red ruby jewels sit in gold settings, each with one pinpoint highlight. Every screw head is heat-blued, with a clean straight slot.
+
+THE CITY: The round mainspring barrel is an amphitheatre with tiered seats packed with spectators. The balance wheel is a carousel with exactly 8 brass horses; only the carousel is motion-blurred. A woman in a yellow raincoat holding a red umbrella crosses a footbridge made from the coiled hairspring. A lamplighter on a ladder lights a gas lamp mounted on a blued screw head, and its glow reflects in the polished steel beside it. Workers in white overalls oil the escape wheel; each of its 15 hooked teeth is clearly separated. A hand-painted sign hanging on a gear spoke reads "NO WINDING AFTER MIDNIGHT".
+
+THE HAND: Polished steel tweezers enter from the upper right, held by a watchmaker's fingertips, with visible fingerprint ridges and a small healed cut on the thumb. The tweezers grip one brass gear with exactly 12 teeth, and a worker hangs from that gear by one hand. The mirror-polished tip of the tweezers reflects the watchmaker's eye, tiny and curved.
+
+THE OPTICS: One water droplet sits on a curved sapphire crystal at the lower left. Through it the whole city appears upside-down and shrunk, as real refraction would show it. A faint smudged fingerprint on the crystal catches the lamp light.
+
+SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre ticks, numbered 0, 10, 20, 30, 40, showing that the whole city is under 4 cm wide. Warm 2700K lamp light comes from the left and cool blue window light from the right, so every polished surface carries one warm and one cool highlight. Dust motes float in the beam. Brass, blued steel, ruby and enamel. Hyper-detailed micro textures, 4:5.
+```
+
+</details>
+
+---
+
+**[ 暮色暗花双重曝光人像 ](https://x.com/DeepBlueX0/status/2132609579015872826)** · @DeepBlueX0 · 来源 `raphael`
+
+<img src="https://awesome.raphael.app/materials/acf68cb5-67bb-41c6-b971-b0d10f791117.jpg" width="240" alt="暮色暗花双重曝光人像" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+真人化動漫遊戲女角色 × Double Exposure 雙重曝光 × Botanical Surrealism 植物超現實主義。
+
+每張獨立抽取一位不同的成年動漫遊戲女角色，保留原作具有辨識度的五官、髮型、服飾、身形比例及人物氣質。
+
+以具有詩意的真人攝影捕捉角色自然的神態，根據她的性格與情緒，選擇具有象徵意義的自然景觀。
+
+透過雙重曝光，使第二層自然影像沿人物髮絲、衣裝暗部與身體輪廓自然浮現，讓花草、森林、湖泊或其他自然意象彷彿存在於人物的內心世界。
+
+保留清晰可辨的面部神態，讓兩層影像在明暗、色彩與輪廓上彼此交融。
+
+細膩的膠片色調，通透的影像層次，克制的超現實構圖，大面積自然留白，呈現浪漫而具有情感深度的藝術攝影。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+</details>
+
+---
+
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **432** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
