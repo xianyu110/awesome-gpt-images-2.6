@@ -1,0 +1,47 @@
+# Source registry for awesome-gpt-images-2.6
+# Every source is a public GitHub repository of GPT Image 2.6 prompts / cases.
+# mode:
+#   full      - prompt text + attribution copied into the synced dataset
+#   link-only - title + link only (prompt not copied)
+# Licenses were read from each repo's LICENSE file on 2026-12-20.
+# Third-party prompts stay with their original authors; attribution is kept per case.
+
+- id: raphael
+  repo: RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: raphael
+  note: 1000+ curated cases, one README per case under cases/<id>/; prompt, author and source are inside.
+
+- id: evolink
+  repo: Evolink-AI/awesome-gpt-image-2-6-prompts-and-api
+  branch: codex/gpt-image-2-5-prompts
+  license: CC-BY-4.0
+  mode: full
+  parser: evolink
+  note: 15 GPT Image 2.6 cases in cases/gpt-image-2-6.md plus category files; CC BY 4.0, attribution kept.
+
+- id: wuyoscar
+  repo: wuyoscar/GPT-Image2-Skill
+  branch: main
+  license: MIT
+  mode: full
+  parser: wuyoscar
+  note: Structured docs/community-prompt-picks.json with prompt, source_url, category and author.
+
+- id: zerolu
+  repo: ZeroLu/awesome-gpt-image
+  branch: main
+  license: MIT
+  mode: full
+  parser: zerolu
+  note: README with ### case headings, **Prompt:** code blocks and **Source:** lines.
+
+- id: vane
+  repo: VaneAi888/vane-gpt-image-skills
+  branch: main
+  license: MIT
+  mode: link-only
+  parser: vane
+  note: Mostly skill docs; linked as a related resource, prompts mostly narrative descriptions.

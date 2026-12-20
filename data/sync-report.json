@@ -1,0 +1,31 @@
+{
+ "added": 432,
+ "total": 432,
+ "sources": {
+  "raphael": {
+   "status": "ok",
+   "parsed": 1007,
+   "mode": "full"
+  },
+  "evolink": {
+   "status": "ok",
+   "parsed": 265,
+   "mode": "full"
+  },
+  "wuyoscar": {
+   "status": "ok",
+   "parsed": 17,
+   "mode": "full"
+  },
+  "zerolu": {
+   "status": "ok",
+   "parsed": 75,
+   "mode": "full"
+  },
+  "vane": {
+   "status": "ok",
+   "parsed": 1,
+   "mode": "link-only"
+  }
+ }
+}

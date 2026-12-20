@@ -1,0 +1,478 @@
+# 自动同步案例库（GPT Image 2.6）
+
+> 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
+> 共 **432** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+
+## 来源统计
+
+| 来源仓库 | 许可 | 完整提示词 | 仅链接 |
+|---|---|---:|---:|
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 | 0 |
+| [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
+| [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
+| [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |
+| [vane](https://github.com/VaneAi888/vane-gpt-image-skills) | MIT | 0 | 1 |
+
+## 案例目录
+
+### 3D / 插画（2）
+
+- [Paper-cut championship scene: complexity comparison](https://developers.openai.com/api/docs/guides/image-prompting#compare-complexity) · 来源 `raphael`
+- [Transfer a pixel-art style](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 来源 `raphael`
+
+### GIF / 动画（87）
+
+- [Pelican riding a bicycle](https://x.com/SSHCodes/status/2118127375481504100) · 来源 `raphael`
+- [Arcade claw victory](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-claw-victory/README.md) · 来源 `raphael`
+- [维港夜景阳台自拍（Seedream 5.5）](https://x.com/VibeEverything/status/2120470049672826952) — VibeEverything · 来源 `raphael`
+- [Six Miss Malfoid mood sticker loops](https://x.com/Mayz1169/status/2118355858208010412) · 来源 `raphael`
+- [Observatory through four skies](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-observatory-weather-cycle/README.md) · 来源 `raphael`
+- [Tanjiro pixel-art water-slash loop](https://x.com/Mayz1169/status/2118245929505669260) · 来源 `raphael`
+- [Moon jelly aquarium](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-moon-jelly-aquarium/README.md) · 来源 `raphael`
+- [Pixel courier ride cycle](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-courier-cycle/README.md) · 来源 `raphael`
+- [Pocket dragon snooze](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pocket-dragon-snooze/README.md) · 来源 `raphael`
+- [Hummingbird and kingfisher animation variants](https://x.com/Dheepanratnam/status/2118138765487100027) · 来源 `raphael`
+- [Heron umbrella mishap](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-heron-umbrella-mishap/README.md) · 来源 `raphael`
+- [Character waving and laughing](https://x.com/okan_aitool/status/2118201578406772887) · 来源 `raphael`
+- [Clay orange cat typing](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [Chibi cheongsam girl performs a cute jump sequence](https://x.com/shinshin86/status/2118225428976705908) · 来源 `raphael`
+- [White Shirt Waterfall Portrait](https://x.com/imGopalTiwari/status/2108650680684839381) — imGopalTiwari · 来源 `evolink`
+- [彩绘玻璃风格的运河钟楼](https://x.com/churvikv/status/2122700397856834038) — churvikv · 来源 `raphael`
+- [Rain at the bus shelter](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-raindrops-bus-shelter/README.md) · 来源 `raphael`
+- [青蛙帽和彩虹毛衣珐琅徽章](https://x.com/Ziha_ai/status/2131052806853611969) — Ziha_ai · 来源 `raphael`
+- [紫藤下的银发精灵](https://x.com/taoartc/status/2122624587926233202) — taoartc · 来源 `raphael`
+- [Pixel♡Love: swimming-character animation contact sheet](https://note.com/temae/n/n5b9b365d8c99) · 来源 `raphael`
+- [Sea lion ball save](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sea-lion-ball-save/README.md) · 来源 `raphael`
+- [Paper plane loader](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-paper-plane-loader/README.md) · 来源 `raphael`
+- [Four-panel pet comic](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 来源 `raphael`
+- [复古圣诞影棚肖像](https://x.com/johnAGI168/status/2126350587281490132) — johnAGI168 · 来源 `raphael`
+- [Owl sketch to animation](https://openai.com/index/introducing-images-2-6/) · 来源 `raphael`
+- [Cartoon bee posts to X for daily check-in](https://x.com/MrGafish/status/2118217749680025722) · 来源 `raphael`
+- [Mailbox hello](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-mailbox-hello/README.md) · 来源 `raphael`
+- [Monty typing indicator animation](https://openai.com/index/introducing-images-2-6/) · 来源 `raphael`
+- [Raccoon fixes the radio](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-raccoon-radio-repair/README.md) · 来源 `raphael`
+- [Ginger tea steam](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ginger-tea-steam/README.md) · 来源 `raphael`
+- [Popeye and Olive Oyl Character Sheet](https://x.com/TechieBySA/status/2108576537561751626) — TechieBySA · 来源 `evolink`
+- [Images 2.6 brings GIF(T)S :D](https://www.reddit.com/r/ChatGPT/comments/1xo6c69/images_26_brings_gifts_d/) · 来源 `raphael`
+- [Ceramic octopus stretch](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ceramic-octopus-stretch/README.md) · 来源 `raphael`
+- [Late-night print room](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-late-night-print-room/README.md) · 来源 `raphael`
+- [Gray Blender hallway camera draft](https://x.com/cocktailpeanut/status/2118408795026043260) · 来源 `raphael`
+- [Robin cat wink and falling name hat](https://x.com/ozansihay/status/2118238946412953985) · 来源 `raphael`
+- [Flip phone shows Heisei decomail animation in Tokyo street](https://x.com/rem_rev/status/2118252486360498485) · 来源 `raphael`
+- [Greenhouse from dawn through night](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-greenhouse-day-to-night/README.md) · 来源 `raphael`
+- [Rosebud animation](https://x.com/Michaelzsguo/status/2118134837357744435) · 来源 `raphael`
+- [Paper boat bobbing on water](https://x.com/thinkszyg/status/2118166234495947044) · 来源 `raphael`
+- [Osaka Castle construction loop](https://x.com/jammaru_lab/status/2118153279821787623) · 来源 `raphael`
+- [Dreamlike Miniature City](https://x.com/Goodmanprotocol/status/2121291447706255657) — Goodmanprotocol · 来源 `raphael`
+- [日本风景拍立得旅行手账](https://x.com/Naiknelofar788/status/2129458766630490500) — Naiknelofar788 · 来源 `raphael`
+- [Ten parody web-ad GIFs: a Japanese creator test](https://note.com/akikito/n/ne6232185c3c4) · 来源 `raphael`
+- [Laundromat at blue hour](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-laundromat-cinemagraph/README.md) · 来源 `raphael`
+- [深夜厨房的钨丝灯人像](https://x.com/ozansihay/status/2130337478460469424) — ozansihay · 来源 `raphael`
+- [Sketchbook bicycle comes alive](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sketchbook-bicycle/README.md) · 来源 `raphael`
+- [复古拍立得旅行拼贴（二）](https://x.com/Naiknelofar788/status/2128720834676359525) — Naiknelofar788 · 来源 `raphael`
+- [Summer character illustration animation](https://www.reddit.com/r/mAIfoid/comments/1xo9cd2/a_little_summer_malfoid_animation/) · 来源 `raphael`
+- [Sunglasses cat dancing in a purple room](https://x.com/SSSS_CRYPTOMAN/status/2118144429848748108) · 来源 `raphael`
+- [粉色冬装雪山九宫格人像](https://x.com/Ziha_ai/status/2121227240994427316) — Ziha_ai · 来源 `raphael`
+- [Lantern-carrying monkey loop](https://developers.openai.com/api/docs/guides/image-prompting#generate-a-looping-gif) · 来源 `raphael`
+- [Pixel starlight shield](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-starlight-shield-loop/README.md) · 来源 `raphael`
+- [千禧年闪光自拍三联照](https://x.com/mehvishs25/status/2128496854652654044) — mehvishs25 · 来源 `raphael`
+- [触碰全息界面的银发军官](https://x.com/DeepBlueX0/status/2132322229224702464) — DeepBlueX0 · 来源 `raphael`
+- [Falling apple GIF frame-count comparison](https://x.com/rei_aitech/status/2118245102409908571) · 来源 `raphael`
+- [Standing backflip at three complexity levels](https://x.com/gabrielchua/status/2118135343354720648) · 来源 `raphael`
+- [Pixel greenhouse sprinkler](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-greenhouse-sprinkler/README.md) · 来源 `raphael`
+- [Desk photograph cleanup and animation](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [闪光灯下跃起的虎斑猫（Nano Banana 3）](https://x.com/VibeEverything/status/2132040258556694547) — VibeEverything · 来源 `raphael`
+- [Clockwork crab walk](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-clockwork-crab-walk/README.md) · 来源 `raphael`
+- [Meerkat double take](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-meerkat-double-take/README.md) · 来源 `raphael`
+- [Arcade start lights](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-start-light/README.md) · 来源 `raphael`
+- [Pixel mushroom guardian](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-mushroom-guardian/README.md) · 来源 `raphael`
+- [Pixel character scattering bolts with purple lightning](https://x.com/YaReYaRu30Life/status/2118167174053597233) · 来源 `raphael`
+- [Spinning cat GIF](https://x.com/xikhar/status/2118407355859878352) · 来源 `raphael`
+- [Red train in morning fog](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-red-train-in-fog/README.md) · 来源 `raphael`
+- [Basketball storyboard-to-GIF workflow](https://x.com/crayon1267/status/2118186300339892472) · 来源 `raphael`
+- [Otter flips a pancake](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-otter-pancake-flip/README.md) · 来源 `raphael`
+- [Elderly man chopping wood in a snowy yard](https://x.com/koe_ai414/status/2118153765094351279) · 来源 `raphael`
+- [16 帧像素精灵图循环动画提示词（GPT Image 2.5）](https://x.com/higgsfield/status/2097501257581965739) — higgsfield · 来源 `raphael`
+- [暖灯下的棒球帽针织人像](https://x.com/johnAGI168/status/2132807176695509460) — johnAGI168 · 来源 `raphael`
+- [Confetti stamp feedback](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-confetti-stamp-feedback/README.md) · 来源 `raphael`
+- [举手机的圆眼镜 3D 肖像](https://x.com/oggii_0/status/2122186361193341356) — oggii_0 · 来源 `raphael`
+- [坐在黄车引擎盖上的青年](https://x.com/harboriis/status/2129607123021803842) — harboriis · 来源 `raphael`
+- [Pixel hero swinging a glowing sword](https://x.com/YaReYaRu30Life/status/2118166505603153922) · 来源 `raphael`
+- [同一人物的六格生活写真](https://x.com/john_my07/status/2122708731809173839) — john_my07 · 来源 `raphael`
+- [Boxing tiger animation](https://x.com/baiji57165/status/2118176730079007145) · 来源 `raphael`
+- [Ink-wash crane bows](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ink-crane-bows/README.md) · 来源 `raphael`
+- [夜街闪光灯下的车旁人像](https://x.com/mehvishs25/status/2122701314350277015) — mehvishs25 · 来源 `raphael`
+- [Moth sends a moon](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-moth-moon-postcard/README.md) · 来源 `raphael`
+- [雪夜阳台上的圣诞拥抱](https://x.com/johnAGI168/status/2127427026042728874) — johnAGI168 · 来源 `raphael`
+- [Line-art dog with a floating heart](https://x.com/CalosLaw/status/2118199125707547102) · 来源 `raphael`
+- [Red character in a music-video-style animation](https://x.com/Ayu_AI_0912/status/2118138025024839939) · 来源 `raphael`
+- [Compass needle settles](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-compass-needle-reset/README.md) · 来源 `raphael`
+- [Moonlit magical-girl dance](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [Camera exploded-view animation](https://x.com/aiwarts/status/2119435411667980473) · 来源 `raphael`
+
+### SVG / 图标（6）
+
+- [90 年代闪光灯卧室肖像](https://x.com/AIwithSarah_/status/2118202866448077182) — AIwithSarah_ · 来源 `raphael`
+- [四个艰难年代的黑白线描字标](https://x.com/Gdgtify/status/2130985880764743781) — Gdgtify · 来源 `raphael`
+- [Living-room markup edit](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) · 来源 `raphael`
+- [剧场里的紫电千手法相](https://x.com/DeepBlueX0/status/2129721800850374918) — DeepBlueX0 · 来源 `raphael`
+- [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) · 来源 `raphael`
+- [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 来源 `raphael`
+
+### 人像 / 摄影（47）
+
+- [Reference-led courtyard photo board](https://x.com/ai_artworkgen/status/2118235673727500369) · 来源 `raphael`
+- [花窗兔影与古装女子纸雕](https://x.com/DeepBlueX0/status/2130633603172434104) — DeepBlueX0 · 来源 `raphael`
+- [千禧年闪光灯人像三联照](https://x.com/MissDelulu9/status/2128425217190150557) — MissDelulu9 · 来源 `raphael`
+- [卧室超广角俯拍自拍](https://x.com/johnAGI168/status/2118247837683044650) — johnAGI168 · 来源 `raphael`
+- [红毛帽男士姜饼糖霜肖像](https://x.com/Goodmanprotocol/status/2125200470910402892) — Goodmanprotocol · 来源 `raphael`
+- [四款电子产品的黑白工程图解](https://x.com/EvoLinkAi/status/2118961650279571840) — EvoLinkAi · 来源 `raphael`
+- [Replace chairs in an interior](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) · 来源 `raphael`
+- [紫发少女的日系街拍](https://x.com/johnAGI168/status/2126235596284694645) — johnAGI168 · 来源 `raphael`
+- [溪水花丛中的粉发少女](https://x.com/DeepBlueX0/status/2132494760409751655) — DeepBlueX0 · 来源 `raphael`
+- [驶出博物馆油画的蒸汽火车](https://x.com/0xileri/status/2132122231438458925) — 0xileri · 来源 `raphael`
+- [古董怀表里的微缩城市](https://x.com/RezAIT00/status/2130350139990511650) — RezAIT00 · 来源 `raphael`
+- [暮色暗花双重曝光人像](https://x.com/DeepBlueX0/status/2132609579015872826) — DeepBlueX0 · 来源 `raphael`
+- [白帽绿耳机街拍](https://x.com/johnAGI168/status/2118581030781382805) — johnAGI168 · 来源 `raphael`
+- [冰箱门上的微缩人物](https://x.com/Fujimoto_hina/status/2131664247692329389) — Fujimoto_hina · 来源 `raphael`
+- [雪林里抱狗的霜晶肖像](https://x.com/Goodmanprotocol/status/2125477759329943922) — Goodmanprotocol · 来源 `raphael`
+- [霓虹美式餐厅里的卡通角色](https://x.com/Hlivliver/status/2130939138467913828) — Hlivliver · 来源 `raphael`
+- [街角汽车修理铺微缩模型](https://x.com/Goodmanprotocol/status/2120926383442735351) — Goodmanprotocol · 来源 `raphael`
+- [约尔·福杰字形肖像](https://x.com/DeepBlueX0/status/2126130876665012704) — DeepBlueX0 · 来源 `raphael`
+- [Mushroom-lit fashion portrait](https://x.com/ai_artworkgen/status/2118235684217692275) · 来源 `raphael`
+- [江南春日胶片肖像（6）](https://x.com/DeepBlueX0/status/2126596132361089448) — DeepBlueX0 · 来源 `raphael`
+- [水晶雪景球中的漆艺时装](https://x.com/TGBA2023/status/2127383213865664933) — TGBA2023 · 来源 `raphael`
+- [撞色涂鸦街头穿搭](https://x.com/Xaroon_x/status/2055513132643303935) — Xaroon_x · 来源 `raphael`
+- [黑白照相亭拼贴](https://x.com/Naiknelofar788/status/2120134373630722228) — Naiknelofar788 · 来源 `raphael`
+- [青蓝光诗的赛博人像](https://x.com/iamsofiaijaz/status/2118561513879507399) — iamsofiaijaz · 来源 `raphael`
+- [雪夜圣诞市集人像对比](https://x.com/andreysuperior/status/2130641793716822352) — andreysuperior · 来源 `raphael`
+- [浅景深电影感人像](https://x.com/Naiknelofar788/status/2128350572583813383) — Naiknelofar788 · 来源 `raphael`
+- [千禧年光碟与银色穿搭人像](https://x.com/DeepBlueX0/status/2133818913037361503) — DeepBlueX0 · 来源 `raphael`
+- [冰川裂缝维修工地](https://x.com/DeepBlueX0/status/2130899754175639916) — DeepBlueX0 · 来源 `raphael`
+- [镜面电梯里的黑衣人像](https://x.com/tadasgedgaudas/status/2118284291381875124) — tadasgedgaudas · 来源 `raphael`
+- [Recolor a marked vase](https://developers.openai.com/api/docs/guides/image-prompting#guide-an-edit-with-markup) · 来源 `raphael`
+- [异星生物的 35 毫米纪实肖像](https://x.com/ozansihay/status/2125309364755997043) — ozansihay · 来源 `raphael`
+- [Realistic fishing-boat sailor portrait](https://developers.openai.com/api/docs/guides/image-prompting#control-style-and-lighting) · 来源 `raphael`
+- [夕照中回眸的洛神](https://x.com/DeepBlueX0/status/2121230469882871858) — DeepBlueX0 · 来源 `raphael`
+- [1969 historical crowd scene](https://developers.openai.com/api/docs/guides/image-prompting#use-historical-and-real-world-context) · 来源 `raphael`
+- [酒店泳池边的正午人像](https://x.com/Livvux/status/2130253321751441659) — Livvux · 来源 `raphael`
+- [玳瑁眼镜与紫色手机的镜前自拍](https://x.com/mehvishs25/status/2131032489967988942) — mehvishs25 · 来源 `raphael`
+- [Watchmaker underwater macro test](https://news.ycombinator.com/item?id=50373686) · 来源 `raphael`
+- [翠鸟入水捕猎](https://x.com/NovaXCode/status/2118381855166881928) — NovaXCode · 来源 `raphael`
+- [Night-market vendor portrait · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-night-market-vendor/README.md) · 来源 `raphael`
+- [Turn a sketch into a realistic scene](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) · 来源 `raphael`
+- [Japanese office snapshots with short prompts](https://x.com/buusk4/status/2118543259257712714) · 来源 `raphael`
+- [云海天宫与悬空石桥](https://x.com/DeepBlueX0/status/2133852278964760666) — DeepBlueX0 · 来源 `raphael`
+- [都市夜色中的露台侧影](https://x.com/johnAGI168/status/2125792403743297654) — johnAGI168 · 来源 `raphael`
+- [霓虹游戏室里的金发女玩家](https://x.com/Goodmanprotocol/status/2123326305576096025) — Goodmanprotocol · 来源 `raphael`
+- [红墙前的情侣肩上合影](https://x.com/johnAGI168/status/2125994239326830643) — johnAGI168 · 来源 `raphael`
+- [Old House Miniature Model](https://x.com/MrGafish/status/2108382775191757286) — MrGafish · 来源 `evolink`
+- [1970s Vintage Slide Portrait](https://x.com/Naiknelofar788/status/2124000845410730443) — Naiknelofar788 · 来源 `raphael`
+
+### 信息图 / UI（2）
+
+- [Coffee-machine process diagram](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 来源 `raphael`
+- [Translate an infographic into Spanish](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) · 来源 `raphael`
+
+### 其他案例（34）
+
+- [Robot pouring coffee](https://x.com/sousoccer6/status/2118210705585537226) · 来源 `raphael`
+- [Two friends in a record-store listening booth · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-record-listening-booth/README.md) · 来源 `raphael`
+- [Ferry at blue hour · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-blue-hour-ferry/README.md) · 来源 `raphael`
+- [Paper-cut forest cabin · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-paper-cut-forest-cabin/README.md) · 来源 `raphael`
+- [Birthday cake without extra slogan cards](https://x.com/DesignArena/status/2118124381155303918) · 来源 `raphael`
+- [Desk plant workday stickers](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-desk-plant-workday/README.md) · 来源 `raphael`
+- [Snowy mountain greenhouse · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-snowy-greenhouse/README.md) · 来源 `raphael`
+- [Sunburst courtyard comparison](https://x.com/ai_artworkgen/status/2118235678328893803) · 来源 `raphael`
+- [Dusty warehouse prompt-detail comparison](https://x.com/DesignArena/status/2118124393843106154) · 来源 `raphael`
+- [门禁对讲屏里的和服肖像](https://x.com/kabumira862571/status/2118220107487051883) — kabumira862571 · 来源 `raphael`
+- [Hare under the aurora](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-hare-under-aurora/README.md) · 来源 `raphael`
+- [Oaken Mile coffee-bag label · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-oaken-mile-coffee-label/README.md) · 来源 `raphael`
+- [Sunburst calico cat by a window](https://note.com/kokone_ailab/n/n58ea583f8d45) · 来源 `raphael`
+- [Dumpling takeaway box · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-dumpling-takeaway-box/README.md) · 来源 `raphael`
+- [Monarch butterfly life cycle · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-monarch-life-cycle/README.md) · 来源 `raphael`
+- [Webinar date replacement comparison](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
+- [Stained-glass whale](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) · 来源 `raphael`
+- [End-of-season bicycle sale ad · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-bicycle-season-sale-ad/README.md) · 来源 `raphael`
+- [Teapot reaction stickers](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-teapot-reactions/README.md) · 来源 `raphael`
+- [Noodle-stall lightbox menu · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-noodle-lightbox-menu/README.md) · 来源 `raphael`
+- [Dense Japanese business cover comparison](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
+- [Pale-green espresso-cup still life · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-espresso-cup-still-life/README.md) · 来源 `raphael`
+- [Blue-haired maid dialogue prototype](https://x.com/mirochill/status/2118328887348191491) · 来源 `raphael`
+- [Combine pets across images](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) · 来源 `raphael`
+- [Dancing cartoon frog in a top hat](https://x.com/princess414141/status/2118144125354877152) · 来源 `raphael`
+- [Ram Altman memory-stick parody](https://x.com/mirochill/status/2118267971025944955) · 来源 `raphael`
+- [Six-stall night-market map · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-night-market-map/README.md) · 来源 `raphael`
+- [Spring Health Fair 2027 flyer comparison](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
+- [AFTER HOURS record sleeve · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-after-hours-record-sleeve/README.md) · 来源 `raphael`
+- [Vinyl stylus macro · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-vinyl-stylus-macro/README.md) · 来源 `raphael`
+- [Travel visual generation speed comparison](https://openai.com/index/introducing-images-2-6/) · 来源 `raphael`
+- [Celebrity in real life](https://x.com/flowersslop/status/2044334054380552438) — @flowersslop · 来源 `zerolu`
+- [Vane GPT Image Skills（开源玩法合集）](https://github.com/VaneAi888/vane-gpt-image-skills) · 来源 `vane` · 仅链接
+- [Sunburst six-style sample gallery](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
+
+### 海报 / 排版（202）
+
+- [千禧年卧室闪光灯三联照](https://x.com/john_my07/status/2129223165868167490) — john_my07 · 来源 `raphael`
+- [红伞蘑菇的云朵倒影](https://x.com/Just_sharon7/status/2124744066021925290) — Just_sharon7 · 来源 `raphael`
+- [日光下的泳池边人像](https://x.com/sammgrowth/status/2130212662076424472) — sammgrowth · 来源 `raphael`
+- [红眼短发动漫角色三视图](https://x.com/youci290897/status/2118931015490314403) — youci290897 · 来源 `raphael`
+- [木纹底紫发女子绕线肖像](https://x.com/DeepBlueX0/status/2127419437469008153) — DeepBlueX0 · 来源 `raphael`
+- [Roadside shampoo billboard](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 来源 `raphael`
+- [粉色花束撕纸拼贴](https://x.com/Goodmanprotocol/status/2122624949466923407) — Goodmanprotocol · 来源 `raphael`
+- [冰瀑旁的白蕾丝礼服肖像](https://x.com/Goodmanprotocol/status/2126681800462459224) — Goodmanprotocol · 来源 `raphael`
+- [红金武装蒂法海报](https://x.com/DeepBlueX0/status/2129772558069506105) — DeepBlueX0 · 来源 `raphael`
+- [闪光灯下举起小狗的人像](https://x.com/Satori_btc/status/2132432422084243486) — Satori_btc · 来源 `raphael`
+- [伦敦泰晤士河畔水彩旅行海报](https://x.com/Goodmanprotocol/status/2129539720107688187) — Goodmanprotocol · 来源 `raphael`
+- [Sound garden in motion](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sound-garden-risograph/README.md) · 来源 `raphael`
+- [热带网球场上的浅粉裙换色](https://x.com/filipugc/status/2130136904914096455) — filipugc · 来源 `raphael`
+- [Farmers market mobile interface](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview) · 来源 `raphael`
+- [悬浮邮票上的巴黎旅人](https://x.com/Goodmanprotocol/status/2121466614814220385) — Goodmanprotocol · 来源 `raphael`
+- [紫金配色的日式美容精华广告](https://x.com/tas_buppan/status/2130676710354059674) — tas_buppan · 来源 `raphael`
+- [Citrus macro rhythm](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-citrus-macro-rhythm/README.md) · 来源 `raphael`
+- [雨后月洞门](https://x.com/DeepBlueX0/status/2134131506511774071) — DeepBlueX0 · 来源 `raphael`
+- [伦敦大字风景旅行海报](https://x.com/Goodmanprotocol/status/2127347338096378074) — Goodmanprotocol · 来源 `raphael`
+- [阿尔卑斯雪坡近景｜白衣滑雪者](https://x.com/Goodmanprotocol/status/2129166741637083563) — Goodmanprotocol · 来源 `raphael`
+- [VALA 赛博朋克角色设定图](https://x.com/itsPixieVerse/status/2118978209832435758) — itsPixieVerse · 来源 `raphael`
+- [粉色茶会的九宫格双联海报](https://x.com/Just_sharon7/status/2126295921642397833) — Just_sharon7 · 来源 `raphael`
+- [爱彼皇家橡树镂空腕表微距](https://x.com/maxxmalist/status/2130378622100009461) — maxxmalist · 来源 `raphael`
+- [现实照片与想象世界](https://x.com/Goodmanprotocol/status/2122379105413013674) — Goodmanprotocol · 来源 `raphael`
+- [街角行人照片与极简插画海报](https://x.com/Maercihh/status/2127394792141476137) — Maercihh · 来源 `raphael`
+- [罪恶城霓虹下的微笑男子](https://x.com/Goodmanprotocol/status/2123829307579785405) — Goodmanprotocol · 来源 `raphael`
+- [Summer garden water-gun animation](https://x.com/nima2qisi2/status/2118150226330734787) · 来源 `raphael`
+- [瓦尔帕莱索复古缆车海报](https://x.com/Andy4aicreate/status/2126019163009286328) — Andy4aicreate · 来源 `raphael`
+- [手工微缩城市](https://x.com/Goodmanprotocol/status/2120887954801635549) — Goodmanprotocol · 来源 `raphael`
+- [圣诞雪景里的红玫瑰纸雕礼裙](https://x.com/Goodmanprotocol/status/2129914817301643375) — Goodmanprotocol · 来源 `raphael`
+- [玻璃物件里的微型世界（1）](https://x.com/MrLarus/status/2119088172433109353) — MrLarus · 来源 `raphael`
+- [Streetwear advertisement typography](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text) · 来源 `raphael`
+- [蕨芽生长螺旋海报](https://x.com/Just_sharon7/status/2129456256448692273) — Just_sharon7 · 来源 `raphael`
+- [Colosseum gouache travel-poster loop](https://x.com/devteamdrew/status/2118308538564989025) · 来源 `raphael`
+- [咖啡馆里的浅色镂空针织套装](https://x.com/DeepBlueX0/status/2129373255353901487) — DeepBlueX0 · 来源 `raphael`
+- [红色跑车的玻璃折射海报](https://x.com/sipteaandcoffee/status/2129472697986089275) — sipteaandcoffee · 来源 `raphael`
+- [雪松林里的蓝毛衣肖像](https://x.com/Goodmanprotocol/status/2126237467150028807) — Goodmanprotocol · 来源 `raphael`
+- [Transparent bakery raster logo](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) · 来源 `raphael`
+- [香蕉树的象征解剖海报](https://x.com/Just_sharon7/status/2124546208442069073) — Just_sharon7 · 来源 `raphael`
+- [白衬衫与花枝水彩人像](https://x.com/mehvishs25/status/2129234535674191932) — mehvishs25 · 来源 `raphael`
+- [四位数学家的黑白徽章](https://x.com/Gdgtify/status/2131667879271559437) — Gdgtify · 来源 `raphael`
+- [伦敦秋日三色丝网印刷海报](https://x.com/Goodmanprotocol/status/2126526376518033542) — Goodmanprotocol · 来源 `raphael`
+- [米白翻领复古喷气时代制服](https://x.com/DeepBlueX0/status/2129600870274986221) — DeepBlueX0 · 来源 `raphael`
+- [湖畔老人和猫头鹰的复古插画](https://x.com/Maercihh/status/2132452692194930777) — Maercihh · 来源 `raphael`
+- [伊斯坦布尔复古渡轮海报](https://x.com/Alyssa4aicreate/status/2131546099340955935) — Alyssa4aicreate · 来源 `raphael`
+- [蕾丝头纱新娘写真（5）](https://x.com/sereinworld/status/2126705700353331674) — sereinworld · 来源 `raphael`
+- [孟买街头的 Ola 出行海报](https://x.com/Diplomeme/status/2119302158936146170) — Diplomeme · 来源 `raphael`
+- [Sheep napping in a cabin](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sheep-in-a-cabin/README.md) · 来源 `raphael`
+- [Ultra-Realistic Cinematic Fashion Portrait](https://x.com/saniaspeaks_/status/2119391748426469769) — saniaspeaks_ · 来源 `raphael`
+- [街头亲吻的情侣涂鸦对照海报](https://x.com/Ziha_ai/status/2127654112305218038) — Ziha_ai · 来源 `raphael`
+- [走向光亮的指纹隧道斑马](https://x.com/churvikv/status/2123819465796206817) — churvikv · 来源 `raphael`
+- [Miniature brand product world](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) · 来源 `raphael`
+- [东京霓虹赛车海报](https://x.com/Goodmanprotocol/status/2124534963249009058) — Goodmanprotocol · 来源 `raphael`
+- [彩色麦片字母与飞溅牛奶](https://x.com/Goodmanprotocol/status/2129835366270321079) — Goodmanprotocol · 来源 `raphael`
+- [绣球花园手绘贴纸卡](https://x.com/Just_sharon7/status/2124824781715624023) — Just_sharon7 · 来源 `raphael`
+- [雪林公路上的黑毛皮大衣肖像](https://x.com/Goodmanprotocol/status/2126176487686787167) — Goodmanprotocol · 来源 `raphael`
+- [纽约手绘旅行拼贴海报](https://x.com/Goodmanprotocol/status/2127293164205821998) — Goodmanprotocol · 来源 `raphael`
+- [浅色水墨花纹短旗袍](https://x.com/DeepBlueX0/status/2128883527047688598) — DeepBlueX0 · 来源 `raphael`
+- [金色丝带侧脸](https://x.com/DeepBlueX0/status/2133758005485490634) — DeepBlueX0 · 来源 `raphael`
+- [复古圣诞明信片｜羊羔绒外套与红围巾](https://x.com/Goodmanprotocol/status/2129082233818595672) — Goodmanprotocol · 来源 `raphael`
+- [樱花与晴空塔的东京水彩旅行画](https://x.com/Goodmanprotocol/status/2120818170114330768) — Goodmanprotocol · 来源 `raphael`
+- [葡萄牙球员手绘圣诞贺卡](https://x.com/Goodmanprotocol/status/2118562099987398753) — Goodmanprotocol · 来源 `raphael`
+- [梅紫色针织衫时尚三联照](https://x.com/imMivra/status/2130604493524115940) — imMivra · 来源 `raphael`
+- [黑马复古网点海报](https://x.com/Just_sharon7/status/2129176345209123215) — Just_sharon7 · 来源 `raphael`
+- [冬日驯鹿几何海报](https://x.com/Just_sharon7/status/2125520256022216961) — Just_sharon7 · 来源 `raphael`
+- [巨型舒适拖鞋广告海报](https://x.com/ZDuo_MoreAi/status/2126621875061031055) — ZDuo_MoreAi · 来源 `raphael`
+- [匈牙利国会大厦几何海报](https://x.com/ZaraIrahh/status/2124087683983257695) — ZaraIrahh · 来源 `raphael`
+- [意式辣香肠披萨网点印刷海报](https://x.com/Goodmanprotocol/status/2122564692199764282) — Goodmanprotocol · 来源 `raphael`
+- [AI evolution poster revised to Image 2.6](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [曼妥思蓝白街头服饰广告海报](https://x.com/Goodmanprotocol/status/2121957609263739112) — Goodmanprotocol · 来源 `raphael`
+- [青花瓷山水展览海报](https://x.com/MrLarus/status/2127816582684709094) — MrLarus · 来源 `raphael`
+- [童话雪城插画（一）](https://x.com/Goodmanprotocol/status/2128802440434852109) — Goodmanprotocol · 来源 `raphael`
+- [雪地里挥手的男子与姜饼人](https://x.com/Goodmanprotocol/status/2127718451368354161) — Goodmanprotocol · 来源 `raphael`
+- [柠檬女孩微缩积木海报](https://x.com/sipteaandcoffee/status/2124732867549053196) — sipteaandcoffee · 来源 `raphael`
+- [旅行明信片](https://x.com/Naiknelofar788/status/2124723328414048351) — Naiknelofar788 · 来源 `raphael`
+- [Sea salt soap launch loop](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-soap-launch-loop/README.md) · 来源 `raphael`
+- [棕榈树下的热带度假自拍](https://x.com/filipugc/status/2129855856632291786) — filipugc · 来源 `raphael`
+- [金色流体环绕的面部精华广告](https://x.com/Goodmanprotocol/status/2128373584649478603) — Goodmanprotocol · 来源 `raphael`
+- [深蓝背景的金色香蕉图层海报](https://x.com/SUPARLUXI/status/2130370260339675551) — SUPARLUXI · 来源 `raphael`
+- [午后公园里的短发自拍](https://x.com/mehvishs25/status/2129955081797927286) — mehvishs25 · 来源 `raphael`
+- [向光而行：晴空下的纸鹤海报](https://x.com/liyue_ai/status/2118229801660264527) — liyue_ai · 来源 `raphael`
+- [夏日时尚大片](https://x.com/Goodmanprotocol/status/2124189756578033684) — Goodmanprotocol · 来源 `raphael`
+- [巨型茶杯里的茶歇](https://x.com/MrLarus/status/2121993960289886675) — MrLarus · 来源 `raphael`
+- [海边露台的琥珀色墨镜自拍](https://x.com/filipugc/status/2129563862693474520) — filipugc · 来源 `raphael`
+- [暖阳下的橘猫诗意海报](https://x.com/Goodmanprotocol/status/2118690776637161759) — Goodmanprotocol · 来源 `raphael`
+- [伦敦圣诞市集复古海报](https://x.com/Naiknelofar788/status/2129790917641187490) — Naiknelofar788 · 来源 `raphael`
+- [巨型弹簧上的微型工程队](https://x.com/MrLarus/status/2119822756347036091) — MrLarus · 来源 `raphael`
+- [复古影棚人像](https://x.com/mehvishs25/status/2123408161449418956) — mehvishs25 · 来源 `raphael`
+- [红衣与花径纸雕海报](https://x.com/Just_sharon7/status/2131602577074577627) — Just_sharon7 · 来源 `raphael`
+- [硬闪光下的午夜假面人像](https://x.com/iamdomprompt/status/2130935872350466549) — iamdomprompt · 来源 `raphael`
+- [折纸角色海报·清冷山林](https://x.com/DeepBlueX0/status/2127697732022464562) — DeepBlueX0 · 来源 `raphael`
+- [蓝蝶环绕的日式夜庭肖像](https://x.com/Goodmanprotocol/status/2125874450914795819) — Goodmanprotocol · 来源 `raphael`
+- [Opera pufferfish](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-opera-pufferfish/README.md) · 来源 `raphael`
+- [经纬：东方织锦](https://x.com/MrLarus/status/2125257923131773007) — MrLarus · 来源 `raphael`
+- [Fanta Orange Winter Beverage Poster](https://x.com/Goodmanprotocol/status/2125636346048053529) — Goodmanprotocol · 来源 `raphael`
+- [角色的另一种存在（2）](https://x.com/DeepBlueX0/status/2125797925695684995) — DeepBlueX0 · 来源 `raphael`
+- [巴黎红篷街景炭笔海报](https://x.com/Ziha_ai/status/2127241926969872799) — Ziha_ai · 来源 `raphael`
+- [山谷徒步几何拼贴海报](https://x.com/Ziha_ai/status/2122922665958899970) — Ziha_ai · 来源 `raphael`
+- [中国传统色卡｜靛青](https://x.com/DeepBlueX0/status/2121884156808642797) — DeepBlueX0 · 来源 `raphael`
+- [红色手写光影下的连帽衫肖像](https://x.com/Goodmanprotocol/status/2126611993826353619) — Goodmanprotocol · 来源 `raphael`
+- [荧光黄笔触冬季街装海报](https://x.com/abs_crea8or/status/2129981136222695575) — abs_crea8or · 来源 `raphael`
+- [百事可乐胶囊广告](https://x.com/Goodmanprotocol/status/2121138764651356560) — Goodmanprotocol · 来源 `raphael`
+- [海湾船梯上的浮潜人像](https://x.com/sammgrowth/status/2130289560726946163) — sammgrowth · 来源 `raphael`
+- [黑外套男士的复古圣诞邮票](https://x.com/Goodmanprotocol/status/2127984355532583405) — Goodmanprotocol · 来源 `raphael`
+- [白沙滩上的度假人像](https://x.com/filipugc/status/2130337165032948190) — filipugc · 来源 `raphael`
+- [甘雨水镜乐园海报](https://x.com/DeepBlueX0/status/2130689458702041140) — DeepBlueX0 · 来源 `raphael`
+- [ÉLORA 时装杂志封面](https://x.com/Goodmanprotocol/status/2120744115751260312) — Goodmanprotocol · 来源 `raphael`
+- [商务舱里的粉色眼膜自拍](https://x.com/filipugc/status/2129509352398889350) — filipugc · 来源 `raphael`
+- [白枕自拍的酒红衣装换色](https://x.com/filipugc/status/2129047775140778422) — filipugc · 来源 `raphael`
+- [Pottery open-studio banner · independent generation](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/recreated-pottery-open-studio-banner/README.md) · 来源 `raphael`
+- [Landmark Behind a Zipper](https://x.com/Naiknelofar788/status/2108558447663071286) — Naiknelofar788 · 来源 `evolink`
+- [Market-size presentation slide](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 来源 `raphael`
+- [莫斯科红场雪夜时装肖像](https://x.com/Goodmanprotocol/status/2126303668983238817) — Goodmanprotocol · 来源 `raphael`
+- [四叶草女孩搪胶挂件海报](https://x.com/sipteaandcoffee/status/2125916156494262704) — sipteaandcoffee · 来源 `raphael`
+- [Nostalgic holiday card](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) · 来源 `raphael`
+- [上海三色套印版画](https://x.com/Goodmanprotocol/status/2121540203324019137) — Goodmanprotocol · 来源 `raphael`
+- [光之诗｜白马与透明玻璃](https://x.com/Just_sharon7/status/2129546275297132827) — Just_sharon7 · 来源 `raphael`
+- [新世纪福音战士旧墙海报](https://x.com/DeepBlueX0/status/2118602386172465509) — DeepBlueX0 · 来源 `raphael`
+- [冰晶法杖与雪花海报](https://x.com/DeepBlueX0/status/2131384346611466362) — DeepBlueX0 · 来源 `raphael`
+- [红丝绒圣诞装女子与驯鹿](https://x.com/Goodmanprotocol/status/2127658354726346846) — Goodmanprotocol · 来源 `raphael`
+- [Heartbeat dance modes: source poster](https://x.com/Mayz1169/status/2118241781074862569) · 来源 `raphael`
+- [Sensitive-skin lotion advertisement comparison](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
+- [天鹅绒本能：黑豹美妆封面](https://x.com/sipteaandcoffee/status/2124234296877809889) — sipteaandcoffee · 来源 `raphael`
+- [鹦鹉螺双联海报｜自然的几何](https://x.com/sipteaandcoffee/status/2127108231008850187) — sipteaandcoffee · 来源 `raphael`
+- [魏晋风交领衫裙旅拍（2）](https://x.com/DeepBlueX0/status/2127585252004806717) — DeepBlueX0 · 来源 `raphael`
+- [埃菲尔铁塔字母建筑海报](https://x.com/Aiwithkami/status/2125476933056217417) — Aiwithkami · 来源 `raphael`
+- [外滩与东方明珠的上海水彩明信片](https://x.com/Goodmanprotocol/status/2120574272011993514) — Goodmanprotocol · 来源 `raphael`
+- [月相怀表与红色折线海报](https://x.com/DeepBlueX0/status/2127305953813176754) — DeepBlueX0 · 来源 `raphael`
+- [Office character: falling stock GIF](https://openai.com/index/introducing-images-2-6/) · 来源 `raphael`
+- [Code Lightning vector logo](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [巴黎铁塔现代主义旅行海报](https://x.com/Ziha_ai/status/2131729953397834055) — Ziha_ai · 来源 `raphael`
+- [Japanese Watercolor Fashion Illustration](https://x.com/Goodmanprotocol/status/2125586366348345532) — Goodmanprotocol · 来源 `raphael`
+- [枝头蜜桃复古植物海报](https://x.com/Maercihh/status/2125580413108371664) — Maercihh · 来源 `raphael`
+- [夕照莲池汉服肖像](https://x.com/fengnian_ai/status/2118386725676552194) — fengnian_ai · 来源 `raphael`
+- [雪团与毛线手套的暖意海报](https://x.com/Alyssa4aicreate/status/2131181395523358921) — Alyssa4aicreate · 来源 `raphael`
+- [两人共围一条黄色针织围巾](https://x.com/MrLarus/status/2120192333148987761) — MrLarus · 来源 `raphael`
+- [韩纸微缩景观里的复古相机](https://x.com/Goodmanprotocol/status/2121831462337188327) — Goodmanprotocol · 来源 `raphael`
+- [月夜湖畔汉服肖像](https://x.com/sandmrk/status/2118269430014599535) — sandmrk · 来源 `raphael`
+- [雪山湖畔孤树的复古摄影海报](https://x.com/Taaruk_/status/2124358326486269975) — Taaruk_ · 来源 `raphael`
+- [折耳根高级料理海报](https://x.com/DeepBlueX0/status/2130295686243713476) — DeepBlueX0 · 来源 `raphael`
+- [水果冰茶广告海报（1）](https://x.com/Maercihh/status/2128117483643252890) — Maercihh · 来源 `raphael`
+- [电梯镜面全身自拍（Seedream 5.5）](https://x.com/simonecanciello/status/2120189335194706023) — simonecanciello · 来源 `raphael`
+- [FIZZIO 滑板橙味汽水广告海报](https://x.com/MrLarus/status/2122332095347601468) — MrLarus · 来源 `raphael`
+- [四种灭绝级事件的几何图解](https://x.com/Gdgtify/status/2128860124328628695) — Gdgtify · 来源 `raphael`
+- [巨型羽毛球运动时装海报](https://x.com/Goodmanprotocol/status/2124756790143488011) — Goodmanprotocol · 来源 `raphael`
+- [虹彩泡泡里的微型旅人](https://x.com/MrLarus/status/2120183974912036870) — MrLarus · 来源 `raphael`
+- [暖橙线描的老街漫步](https://x.com/Ziha_ai/status/2129160973215006800) — Ziha_ai · 来源 `raphael`
+- [生活照与日系波点双联海报（2）](https://x.com/Ziha_ai/status/2125972504040943855) — Ziha_ai · 来源 `raphael`
+- [东京鸢尾花田与木栈道](https://x.com/Ziha_ai/status/2129466819824202110) — Ziha_ai · 来源 `raphael`
+- [鼠尾草绿落肩短眠衣](https://x.com/DeepBlueX0/status/2129185520194662419) — DeepBlueX0 · 来源 `raphael`
+- [拱门里的纽约自由女神像](https://x.com/Naiknelofar788/status/2122546769049624715) — Naiknelofar788 · 来源 `raphael`
+- [杭州石桥秋景丝网印刷海报](https://x.com/kingofdairyque/status/2126555220906062282) — kingofdairyque · 来源 `raphael`
+- [罗伯特·帕丁森的罪恶城角色海报](https://x.com/Just_sharon7/status/2123499286222741652) — Just_sharon7 · 来源 `raphael`
+- [深蓝运动泳装真人角色三视图](https://x.com/youci290897/status/2118906367369155018) — youci290897 · 来源 `raphael`
+- [飞檐楼阁的复古旅行插画](https://x.com/Ziha_ai/status/2130169918880674250) — Ziha_ai · 来源 `raphael`
+- [湖畔雪山露营复古海报](https://x.com/Maercihh/status/2123762035490222216) — Maercihh · 来源 `raphael`
+- [Trail bottle colorways](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-trail-bottle-colorways/README.md) · 来源 `raphael`
+- [嘉义老店门前](https://x.com/kingofdairyque/status/2128003126351527955) — kingofdairyque · 来源 `raphael`
+- [靛蓝海浪展览海报](https://x.com/MrLarus/status/2125241180086763976) — MrLarus · 来源 `raphael`
+- [大斯莫克的复古手绘角色图鉴](https://x.com/Just_sharon7/status/2123822959085412744) — Just_sharon7 · 来源 `raphael`
+- [常春藤石阶上的婚纱肖像](https://x.com/Goodmanprotocol/status/2127036404207407253) — Goodmanprotocol · 来源 `raphael`
+- [Change clothing while preserving identity](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing) · 来源 `raphael`
+- [雪中扶帽的粉色大衣肖像](https://x.com/AaqibVx/status/2128477103716978927) — AaqibVx · 来源 `raphael`
+- [复古欧洲城市旅行海报（二）](https://x.com/Goodmanprotocol/status/2128870427217039678) — Goodmanprotocol · 来源 `raphael`
+- [长尾夹车站](https://x.com/MrLarus/status/2119426684848107773) — MrLarus · 来源 `raphael`
+- [上海复古建筑线描旅行海报](https://x.com/Goodmanprotocol/status/2124373286272602432) — Goodmanprotocol · 来源 `raphael`
+- [纽约复古邮票海报](https://x.com/Goodmanprotocol/status/2127427574695624786) — Goodmanprotocol · 来源 `raphael`
+- [十二月彩色气球字母人像](https://x.com/sada_ai/status/2119008121196884364) — sada_ai · 来源 `raphael`
+- [海滩巨型香水瓶双联海报](https://x.com/Just_sharon7/status/2129602487602872478) — Just_sharon7 · 来源 `raphael`
+- [大本钟与红色巴士水彩街景](https://x.com/Goodmanprotocol/status/2130250683136020741) — Goodmanprotocol · 来源 `raphael`
+- [Baroque Winter Gallery Posters](https://x.com/Goodmanprotocol/status/2118193088128745875) — Goodmanprotocol · 来源 `evolink`
+- [上海电车与天际线复古海报](https://x.com/Goodmanprotocol/status/2126986743920373807) — Goodmanprotocol · 来源 `raphael`
+- [薄荷绿机车水彩](https://x.com/Maercihh/status/2124501062627598678) — Maercihh · 来源 `raphael`
+- [红发女子的厚涂油画肖像](https://x.com/Goodmanprotocol/status/2126932244648616243) — Goodmanprotocol · 来源 `raphael`
+- [吉他手的复古瓷砖海报](https://x.com/Maercihh/status/2122671563837436361) — Maercihh · 来源 `raphael`
+- [酒红针织与棕皮夹克的 Y2K 三联画](https://x.com/john_my07/status/2132835570527395973) — john_my07 · 来源 `raphael`
+- [红裙女孩与柯基徽记海报](https://x.com/Ziha_ai/status/2129816542179443076) — Ziha_ai · 来源 `raphael`
+- [金色亮片回眸时尚人像](https://x.com/mehvishs25/status/2127771926378742095) — mehvishs25 · 来源 `raphael`
+- [纽约布鲁克林大桥秋日动画插画](https://x.com/Goodmanprotocol/status/2126005633980014821) — Goodmanprotocol · 来源 `raphael`
+- [退潮后沿海滩慢走](https://x.com/MrLarus/status/2122349313770856909) — MrLarus · 来源 `raphael`
+- [唐代诃子服饰海报](https://x.com/DeepBlueX0/status/2126508537883037710) — DeepBlueX0 · 来源 `raphael`
+- [Place a person into a camping escape scene](https://developers.openai.com/api/docs/guides/image-prompting#insert-a-person-into-a-scene) · 来源 `raphael`
+- [Food Photography and Ingredient Journal](https://x.com/Goodmanprotocol/status/2108555814604812483) — Goodmanprotocol · 来源 `evolink`
+- [瓶插郁金香积木海报](https://x.com/sipteaandcoffee/status/2127748910110404659) — sipteaandcoffee · 来源 `raphael`
+- [阳光少女搪胶收藏卡](https://x.com/Ziha_ai/status/2130228257241096650) — Ziha_ai · 来源 `raphael`
+- [冬日玫瑰时装杂志封面](https://x.com/Goodmanprotocol/status/2125825694693564441) — Goodmanprotocol · 来源 `raphael`
+- [Office character: rising stock GIF](https://openai.com/index/introducing-images-2-6/) · 来源 `raphael`
+- [Toy airplane packaging](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 来源 `raphael`
+- [草地上的黑白牛仔人像](https://x.com/divahere_ngl/status/2127445499171205200) — divahere_ngl · 来源 `raphael`
+- [夜色扶梯时装肖像（2）](https://x.com/jzaib4269/status/2063672709213737393) — jzaib4269 · 来源 `raphael`
+- [海边草帽人像蜡笔海报](https://x.com/Just_sharon7/status/2132889308520657049) — Just_sharon7 · 来源 `raphael`
+- [青柠与花朵的复古字母海报](https://x.com/sipteaandcoffee/status/2129245249939611938) — sipteaandcoffee · 来源 `raphael`
+- [纽约滨水复古纸艺插画](https://x.com/Goodmanprotocol/status/2121607404844617957) — Goodmanprotocol · 来源 `raphael`
+- [棱镜色散角色肖像（1）](https://x.com/DeepBlueX0/status/2126253744048554148) — DeepBlueX0 · 来源 `raphael`
+- [AURORA orange perfume product image](https://tianqi.csdn.net/6aebfbae40858c2d8818a1fd.html#devmenu4) · 来源 `raphael`
+- [Landscape Photo Travel Art Poster](https://x.com/weiinberg/status/2108471613536739652) — weiinberg · 来源 `evolink`
+- [霓虹街头的棕发女子加载海报](https://x.com/Goodmanprotocol/status/2123104862523306337) — Goodmanprotocol · 来源 `raphael`
+- [烛光下的红蕾丝圣诞肖像](https://x.com/Goodmanprotocol/status/2127770335189643515) — Goodmanprotocol · 来源 `raphael`
+- [斑马纹裹身裙时装肖像](https://x.com/mehvishs25/status/2128141772257931590) — mehvishs25 · 来源 `raphael`
+- [照片与动漫插画剪贴簿（一）](https://x.com/Goodmanprotocol/status/2128733725215392128) — Goodmanprotocol · 来源 `raphael`
+- [飘雪街头的复古闪光灯肖像](https://x.com/Goodmanprotocol/status/2120377546667946032) — Goodmanprotocol · 来源 `raphael`
+- [Visual DNA Wild Strawberry Botanical Poster](https://x.com/Just_sharon7/status/2124201696830386391) — Just_sharon7 · 来源 `raphael`
+
+### 电商 / 产品（6）
+
+- [暗光中的黑曜石装甲肖像](https://x.com/ZondarkAI/status/2130381504899666001) — ZondarkAI · 来源 `raphael`
+- [复古像素风的空教堂](https://x.com/javilopen/status/2130974831050891358) — javilopen · 来源 `raphael`
+- [丛林遗迹考古现场的像素插画](https://x.com/javilopen/status/2130978833486499879) — javilopen · 来源 `raphael`
+- [镜面房间里的破碎蓝椅（双模型对比）](https://x.com/argofowl/status/2130490559324442892) — argofowl · 来源 `raphael`
+- [土耳其老茶馆的斟茶瞬间](https://x.com/ozansihay/status/2130335900798222386) — ozansihay · 来源 `raphael`
+- [复古像素风冒险游戏场景](https://x.com/javilopen/status/2130805762167644368) — javilopen · 来源 `raphael`
+
+### 编辑 / 局部修改（4）
+
+- [Rabbit storybook day-to-dusk edit](https://x.com/DesignArena/status/2118124387639693686) · 来源 `raphael`
+- [Knight scene and clothing edit sequence](https://openai.com/index/introducing-images-2-6/#more-ways-to-create-and-edit-in-the-api) · 来源 `raphael`
+- [Transparent product cutout](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 来源 `raphael`
+- [马蹄莲的彩色 X 光](https://x.com/DeepBlueX0/status/2119956797301923945) — DeepBlueX0 · 来源 `raphael`
+
+### 角色 / 一致性（42）
+
+- [Anime character controlling a floating orb](https://x.com/MiraMusic_AI/status/2118513591490163168) · 来源 `raphael`
+- [橡木桌上的黄铜镜与土豆（双模型对比）](https://x.com/argofowl/status/2130490547102212158) — argofowl · 来源 `raphael`
+- [落地窗旁的晚餐准备](https://x.com/_a5_s_/status/2118282184821784645) — _a5_s_ · 来源 `raphael`
+- [水乡石桥边的汉服少女](https://x.com/DeepBlueX0/status/2123634083821744311) — DeepBlueX0 · 来源 `raphael`
+- [悬浮饮料的池畔吧台](https://x.com/DeepBlueX0/status/2130130226726547661) — DeepBlueX0 · 来源 `raphael`
+- [北方小城早餐摊（双模型对比）](https://x.com/xxuln1/status/2130486265703465150) — xxuln1 · 来源 `raphael`
+- [土耳其咖啡杯的俯拍静物](https://x.com/ozansihay/status/2130340076517261519) — ozansihay · 来源 `raphael`
+- [唐风襦裙江南相册（1）](https://x.com/DeepBlueX0/status/2126659047206322406) — DeepBlueX0 · 来源 `raphael`
+- [传统皮影戏｜舞台对峙](https://x.com/DeepBlueX0/status/2122167710326898859) — DeepBlueX0 · 来源 `raphael`
+- [坐在礁石上的笑容](https://x.com/sonny_eacc/status/2118216234445791408) — sonny_eacc · 来源 `raphael`
+- [夜窗剪影里的乐器与翅膀](https://x.com/DeepBlueX0/status/2128755936600752455) — DeepBlueX0 · 来源 `raphael`
+- [红衣短发女子浮雕肖像](https://x.com/DeepBlueX0/status/2119613412812701929) — DeepBlueX0 · 来源 `raphael`
+- [洛可可纸雕·飞鸟与掀幕人](https://x.com/DeepBlueX0/status/2132116122682212571) — DeepBlueX0 · 来源 `raphael`
+- [Continue the same character’s story](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story) · 来源 `raphael`
+- [比萨斜塔手绘建筑信息图](https://x.com/AIwithJessica/status/2125507957970678015) — AIwithJessica · 来源 `raphael`
+- [蓝紫飞溅颜料背景的持剑角色](https://x.com/glum_ai/status/2126242376851300706) — glum_ai · 来源 `raphael`
+- [Retro Japanese town pixel RPG](https://www.reddit.com/r/midjourney/comments/1kozn4u/retro_video_games_in_japan_prompts_included/) — @reddit · 来源 `wuyoscar`
+- [吾妻的扇影透射肖像](https://x.com/DeepBlueX0/status/2120557414756106269) — DeepBlueX0 · 来源 `raphael`
+- [灰色尘面上的透明囊状生物](https://x.com/DeepBlueX0/status/2130546988450230523) — DeepBlueX0 · 来源 `raphael`
+- [金玫瑰与长剑螺钿肖像](https://x.com/DeepBlueX0/status/2125198496110432657) — DeepBlueX0 · 来源 `raphael`
+- [戴透明护目镜的土豆吉祥物（双模型对比）](https://x.com/argofowl/status/2130490563577434391) — argofowl · 来源 `raphael`
+- [同一角色的多套服装参考板](https://x.com/1banana2546/status/2119627454767829342) — 1banana2546 · 来源 `raphael`
+- [红衣角色与三角网格投影](https://x.com/DeepBlueX0/status/2124306030658191555) — DeepBlueX0 · 来源 `raphael`
+- [紫冠女子的没骨水墨肖像](https://x.com/DeepBlueX0/status/2128126395348091059) — DeepBlueX0 · 来源 `raphael`
+- [烧杯里的半颗土豆（双模型对比）](https://x.com/argofowl/status/2130490543255998889) — argofowl · 来源 `raphael`
+- [冰蓝晶石双针发簪](https://x.com/DeepBlueX0/status/2129059175481372718) — DeepBlueX0 · 来源 `raphael`
+- [紫发女枪手的单线插画](https://x.com/DeepBlueX0/status/2131423244553183599) — DeepBlueX0 · 来源 `raphael`
+- [Establish a storybook character](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character) · 来源 `raphael`
+- [绯衣女子与紫蛇的没骨水墨](https://x.com/DeepBlueX0/status/2128046900716995040) — DeepBlueX0 · 来源 `raphael`
+- [橘猫打工人的十二款表情](https://x.com/karanwithai/status/2118156092865994837) — karanwithai · 来源 `raphael`
+- [蓝发水手服少女角色设定图](https://x.com/moltikuji/status/2118154925654131146) — moltikuji · 来源 `raphael`
+- [Sixteen-Panel Character Dance Poses](https://x.com/Mayz1169/status/2104568538694611150) — Mayz1169 · 来源 `evolink`
+- [立体纸雕戏台｜梁祝·十八相送](https://x.com/DeepBlueX0/status/2132743200632950895) — DeepBlueX0 · 来源 `raphael`
+- [黑底特写：切开的汉堡](https://x.com/Angaisb_/status/2127505872947400930) — Angaisb_ · 来源 `raphael`
+- [朱红轨迹的几何麒麟](https://x.com/Andy4aicreate/status/2131500516353991014) — Andy4aicreate · 来源 `raphael`
+- [红围巾女孩掀开飘雪礼盒](https://x.com/DeepBlueX0/status/2131938797822804067) — DeepBlueX0 · 来源 `raphael`
+- [达芬奇风格的像素图书馆夜景](https://x.com/javilopen/status/2130979978086916595) — javilopen · 来源 `raphael`
+- [开心又害羞的眨眼表情](https://x.com/DeepBlueX0/status/2118276577322750086) — DeepBlueX0 · 来源 `raphael`
+- [火龙果博物志图鉴](https://x.com/sipteaandcoffee/status/2123882892279349442) — sipteaandcoffee · 来源 `raphael`
+- [耳机幻化的蓝紫光鲸](https://x.com/DeepBlueX0/status/2118527529208455403) — DeepBlueX0 · 来源 `raphael`
+- [凌晨闪光灯下的眼镜土豆（双模型对比）](https://x.com/argofowl/status/2130490555352432713) — argofowl · 来源 `raphael`
+- [展柜前的紫衣角色与内心独白](https://x.com/DeepBlueX0/status/2122248306084761860) — DeepBlueX0 · 来源 `raphael`
