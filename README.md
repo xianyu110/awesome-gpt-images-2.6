@@ -38,7 +38,7 @@
 
 ### 海报 / 排版（176）
 
-**[ 千禧年卧室闪光灯三联照 ](https://x.com/john_my07/status/2129223165868167490)** · @john_my07 · 来源 `raphael`
+**[ 千禧年卧室闪光灯三联照 ](https://x.com/john_my07/status/2129223165868167490)** · @john_my07
 
 <img src="https://awesome.raphael.app/materials/97e7e654-1f4a-4369-852e-fdc42c602edb.jpg" width="240" alt="千禧年卧室闪光灯三联照" />
 
@@ -69,7 +69,7 @@ No text, no borders between panels, no watermark, no artificial beauty filters, 
 
 ---
 
-**[ 红伞蘑菇的云朵倒影 ](https://x.com/Just_sharon7/status/2124744066021925290)** · @Just_sharon7 · 来源 `raphael`
+**[ 红伞蘑菇的云朵倒影 ](https://x.com/Just_sharon7/status/2124744066021925290)** · @Just_sharon7
 
 <img src="https://awesome.raphael.app/materials/c892086a-b27a-46aa-b7b7-b5facb0a7fb7.jpg" width="240" alt="红伞蘑菇的云朵倒影" />
 
@@ -95,7 +95,7 @@ SYMBOLIC MESSAGE: Wherever we live, the same atmosphere connects us, reminding u
 
 ---
 
-**[ 日光下的泳池边人像 ](https://x.com/sammgrowth/status/2130212662076424472)** · @sammgrowth · 来源 `raphael`
+**[ 日光下的泳池边人像 ](https://x.com/sammgrowth/status/2130212662076424472)** · @sammgrowth
 
 <img src="https://awesome.raphael.app/materials/92bcd10e-30a5-4ed9-8936-b0a0fe22bdaa.jpg" width="240" alt="日光下的泳池边人像" />
 
@@ -210,7 +210,7 @@ SYMBOLIC MESSAGE: Wherever we live, the same atmosphere connects us, reminding u
 
 ---
 
-**[ 红眼短发动漫角色三视图 ](https://x.com/youci290897/status/2118931015490314403)** · @youci290897 · 来源 `raphael`
+**[ 红眼短发动漫角色三视图 ](https://x.com/youci290897/status/2118931015490314403)** · @youci290897
 
 <img src="https://awesome.raphael.app/materials/20d419e6-665f-4f1b-a8e1-08205599adde.jpg" width="240" alt="红眼短发动漫角色三视图" />
 
@@ -298,7 +298,7 @@ SYMBOLIC MESSAGE: Wherever we live, the same atmosphere connects us, reminding u
 
 ---
 
-**[ 木纹底紫发女子绕线肖像 ](https://x.com/DeepBlueX0/status/2127419437469008153)** · @DeepBlueX0 · 来源 `raphael`
+**[ 木纹底紫发女子绕线肖像 ](https://x.com/DeepBlueX0/status/2127419437469008153)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/1fc2cdbc-ef44-488d-8ab1-7da183bf463c.jpg" width="240" alt="木纹底紫发女子绕线肖像" />
 
@@ -324,7 +324,7 @@ n=10
 
 ---
 
-**[ 粉色花束撕纸拼贴 ](https://x.com/Goodmanprotocol/status/2122624949466923407)** · @Goodmanprotocol · 来源 `raphael`
+**[ 粉色花束撕纸拼贴 ](https://x.com/Goodmanprotocol/status/2122624949466923407)** · @Goodmanprotocol
 
 <img src="https://awesome.raphael.app/materials/938b7744-70ae-4160-ae04-d797abdd340a.jpg" width="240" alt="粉色花束撕纸拼贴" />
 
@@ -363,7 +363,7 @@ IMPORTANT: Avoid simply placing the original photograph inside a rectangular fra
 
 ---
 
-**[ 冰瀑旁的白蕾丝礼服肖像 ](https://x.com/Goodmanprotocol/status/2126681800462459224)** · @Goodmanprotocol · 来源 `raphael`
+**[ 冰瀑旁的白蕾丝礼服肖像 ](https://x.com/Goodmanprotocol/status/2126681800462459224)** · @Goodmanprotocol
 
 <img src="https://awesome.raphael.app/materials/1ef6f45d-ccf4-41c9-955f-df877c6fe4f6.jpg" width="240" alt="冰瀑旁的白蕾丝礼服肖像" />
 
@@ -399,7 +399,7 @@ IMPORTANT: Maintain realistic human proportions, natural facial anatomy, authent
 
 ---
 
-**[ 红金武装蒂法海报 ](https://x.com/DeepBlueX0/status/2129772558069506105)** · @DeepBlueX0 · 来源 `raphael`
+**[ 红金武装蒂法海报 ](https://x.com/DeepBlueX0/status/2129772558069506105)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/48873335-d919-4fa4-a3f6-a36af914980b.jpg" width="240" alt="红金武装蒂法海报" />
 
@@ -431,7 +431,7 @@ n=6
 
 ---
 
-**[ 闪光灯下举起小狗的人像 ](https://x.com/Satori_btc/status/2132432422084243486)** · @Satori_btc · 来源 `raphael`
+**[ 闪光灯下举起小狗的人像 ](https://x.com/Satori_btc/status/2132432422084243486)** · @Satori_btc
 
 <img src="https://awesome.raphael.app/materials/8191df58-3800-4c78-bd90-eb8becac372c.jpg" width="240" alt="闪光灯下举起小狗的人像" />
 
@@ -456,7 +456,7 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no water
 
 ---
 
-**[ 伦敦泰晤士河畔水彩旅行海报 ](https://x.com/Goodmanprotocol/status/2129539720107688187)** · @Goodmanprotocol · 来源 `raphael`
+**[ 伦敦泰晤士河畔水彩旅行海报 ](https://x.com/Goodmanprotocol/status/2129539720107688187)** · @Goodmanprotocol
 
 <img src="https://awesome.raphael.app/materials/42f68309-3ef0-47b9-97f2-3c4e3a981618.jpg" width="240" alt="伦敦泰晤士河畔水彩旅行海报" />
 
@@ -500,7 +500,7 @@ Format: Vertical 4:5 composition, high-resolution illustrated travel poster.
 
 ### 角色 / 一致性（38）
 
-**[ 橡木桌上的黄铜镜与土豆（双模型对比） ](https://x.com/argofowl/status/2130490547102212158)** · @argofowl · 来源 `raphael`
+**[ 橡木桌上的黄铜镜与土豆（双模型对比） ](https://x.com/argofowl/status/2130490547102212158)** · @argofowl
 
 <img src="https://awesome.raphael.app/materials/53eda949-51d4-40d2-856d-ff13f705d979.jpg" width="240" alt="橡木桌上的黄铜镜与土豆（双模型对比）" />
 
@@ -514,7 +514,7 @@ an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a
 
 ---
 
-**[ 落地窗旁的晚餐准备 ](https://x.com/_a5_s_/status/2118282184821784645)** · @_a5_s_ · 来源 `raphael`
+**[ 落地窗旁的晚餐准备 ](https://x.com/_a5_s_/status/2118282184821784645)** · @_a5_s_
 
 <img src="https://awesome.raphael.app/materials/d80a3d1b-438c-474d-a272-f5a102c396a1.jpg" width="240" alt="落地窗旁的晚餐准备" />
 
@@ -568,7 +568,7 @@ an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a
 
 ---
 
-**[ 水乡石桥边的汉服少女 ](https://x.com/DeepBlueX0/status/2123634083821744311)** · @DeepBlueX0 · 来源 `raphael`
+**[ 水乡石桥边的汉服少女 ](https://x.com/DeepBlueX0/status/2123634083821744311)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/3b99b540-9126-4b50-a183-bead4c889aa2.jpg" width="240" alt="水乡石桥边的汉服少女" />
 
@@ -605,7 +605,7 @@ n=9
 
 ---
 
-**[ 悬浮饮料的池畔吧台 ](https://x.com/DeepBlueX0/status/2130130226726547661)** · @DeepBlueX0 · 来源 `raphael`
+**[ 悬浮饮料的池畔吧台 ](https://x.com/DeepBlueX0/status/2130130226726547661)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/6cac1318-5a05-43cd-b3f4-627898f7fe12.jpg" width="240" alt="悬浮饮料的池畔吧台" />
 
@@ -639,7 +639,7 @@ n=9
 
 ---
 
-**[ 北方小城早餐摊（双模型对比） ](https://x.com/xxuln1/status/2130486265703465150)** · @xxuln1 · 来源 `raphael`
+**[ 北方小城早餐摊（双模型对比） ](https://x.com/xxuln1/status/2130486265703465150)** · @xxuln1
 
 <img src="https://awesome.raphael.app/materials/a1e84833-ad3d-462b-81b4-77016cff433b.jpg" width="240" alt="北方小城早餐摊（双模型对比）" />
 
@@ -653,7 +653,7 @@ n=9
 
 ---
 
-**[ 土耳其咖啡杯的俯拍静物 ](https://x.com/ozansihay/status/2130340076517261519)** · @ozansihay · 来源 `raphael`
+**[ 土耳其咖啡杯的俯拍静物 ](https://x.com/ozansihay/status/2130340076517261519)** · @ozansihay
 
 <img src="https://awesome.raphael.app/materials/2df41f70-b742-4ecd-b1c3-80baeb5bea83.jpg" width="240" alt="土耳其咖啡杯的俯拍静物" />
 
@@ -667,7 +667,7 @@ n=9
 
 ---
 
-**[ 唐风襦裙江南相册（1） ](https://x.com/DeepBlueX0/status/2126659047206322406)** · @DeepBlueX0 · 来源 `raphael`
+**[ 唐风襦裙江南相册（1） ](https://x.com/DeepBlueX0/status/2126659047206322406)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/59cd6519-e38a-4ab7-8f47-dcb9933848f3.jpg" width="240" alt="唐风襦裙江南相册（1）" />
 
@@ -699,7 +699,7 @@ n=6
 
 ---
 
-**[ 传统皮影戏｜舞台对峙 ](https://x.com/DeepBlueX0/status/2122167710326898859)** · @DeepBlueX0 · 来源 `raphael`
+**[ 传统皮影戏｜舞台对峙 ](https://x.com/DeepBlueX0/status/2122167710326898859)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/074b580e-a671-4839-8ab9-13f6b7ed21ed.jpg" width="240" alt="传统皮影戏｜舞台对峙" />
 
@@ -731,7 +731,7 @@ n=9
 
 ---
 
-**[ 坐在礁石上的笑容 ](https://x.com/sonny_eacc/status/2118216234445791408)** · @sonny_eacc · 来源 `raphael`
+**[ 坐在礁石上的笑容 ](https://x.com/sonny_eacc/status/2118216234445791408)** · @sonny_eacc
 
 <img src="https://awesome.raphael.app/materials/1ebbe9ae-d12b-4573-ae20-7b2603e89809.jpg" width="240" alt="坐在礁石上的笑容" />
 
@@ -746,7 +746,7 @@ n=9
 
 ---
 
-**[ 夜窗剪影里的乐器与翅膀 ](https://x.com/DeepBlueX0/status/2128755936600752455)** · @DeepBlueX0 · 来源 `raphael`
+**[ 夜窗剪影里的乐器与翅膀 ](https://x.com/DeepBlueX0/status/2128755936600752455)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/35ce9abb-26e6-4033-baaf-5212c7bfde0e.jpg" width="240" alt="夜窗剪影里的乐器与翅膀" />
 
@@ -778,7 +778,7 @@ n=6
 
 ### 人像 / 摄影（37）
 
-**[ 花窗兔影与古装女子纸雕 ](https://x.com/DeepBlueX0/status/2130633603172434104)** · @DeepBlueX0 · 来源 `raphael`
+**[ 花窗兔影与古装女子纸雕 ](https://x.com/DeepBlueX0/status/2130633603172434104)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/773bb9c7-0149-42a4-8fa3-acb46663d3ca.jpg" width="240" alt="花窗兔影与古装女子纸雕" />
 
@@ -805,7 +805,7 @@ n=6
 
 ---
 
-**[ 千禧年闪光灯人像三联照 ](https://x.com/MissDelulu9/status/2128425217190150557)** · @MissDelulu9 · 来源 `raphael`
+**[ 千禧年闪光灯人像三联照 ](https://x.com/MissDelulu9/status/2128425217190150557)** · @MissDelulu9
 
 <img src="https://awesome.raphael.app/materials/47db07d7-c2ce-4ad7-9e19-81a5c58df80e.jpg" width="240" alt="千禧年闪光灯人像三联照" />
 
@@ -829,7 +829,7 @@ No text, no watermark, no distortion, no warped face, no asymmetrical eyes, no d
 
 ---
 
-**[ 卧室超广角俯拍自拍 ](https://x.com/johnAGI168/status/2118247837683044650)** · @johnAGI168 · 来源 `raphael`
+**[ 卧室超广角俯拍自拍 ](https://x.com/johnAGI168/status/2118247837683044650)** · @johnAGI168
 
 <img src="https://awesome.raphael.app/materials/68c1903b-2027-40b4-a8e0-bf453a0a8a4d.jpg" width="240" alt="卧室超广角俯拍自拍" />
 
@@ -849,7 +849,7 @@ Captured with natural wide-angle perspective stretching height from head to feet
 
 ---
 
-**[ 红毛帽男士姜饼糖霜肖像 ](https://x.com/Goodmanprotocol/status/2125200470910402892)** · @Goodmanprotocol · 来源 `raphael`
+**[ 红毛帽男士姜饼糖霜肖像 ](https://x.com/Goodmanprotocol/status/2125200470910402892)** · @Goodmanprotocol
 
 <img src="https://awesome.raphael.app/materials/5ede4e98-8dd6-420d-acaa-c06eaf7a5957.jpg" width="240" alt="红毛帽男士姜饼糖霜肖像" />
 
@@ -895,7 +895,7 @@ Final result: A stunning, photorealistic, personalized gingerbread cookie portra
 
 ---
 
-**[ 四款电子产品的黑白工程图解 ](https://x.com/EvoLinkAi/status/2118961650279571840)** · @EvoLinkAi · 来源 `raphael`
+**[ 四款电子产品的黑白工程图解 ](https://x.com/EvoLinkAi/status/2118961650279571840)** · @EvoLinkAi
 
 <img src="https://awesome.raphael.app/materials/3c044118-809d-40b3-a24a-5b8452c2d95e.jpg" width="240" alt="四款电子产品的黑白工程图解" />
 
@@ -923,7 +923,7 @@ Minimal architectural-sketch / engineering-manual aesthetic, precise but slightl
 
 ---
 
-**[ 紫发少女的日系街拍 ](https://x.com/johnAGI168/status/2126235596284694645)** · @johnAGI168 · 来源 `raphael`
+**[ 紫发少女的日系街拍 ](https://x.com/johnAGI168/status/2126235596284694645)** · @johnAGI168
 
 <img src="https://awesome.raphael.app/materials/3b030cae-b607-450b-889f-2d3ee936da03.jpg" width="240" alt="紫发少女的日系街拍" />
 
@@ -945,7 +945,7 @@ Captured on a 35mm cinema lens at f/2.0. Flattering, fine, velvety human skin wi
 
 ---
 
-**[ 溪水花丛中的粉发少女 ](https://x.com/DeepBlueX0/status/2132494760409751655)** · @DeepBlueX0 · 来源 `raphael`
+**[ 溪水花丛中的粉发少女 ](https://x.com/DeepBlueX0/status/2132494760409751655)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/c8c7c0f9-60e8-4c30-8329-23c60d31f41b.jpg" width="240" alt="溪水花丛中的粉发少女" />
 
@@ -977,7 +977,7 @@ n=9
 
 ---
 
-**[ 驶出博物馆油画的蒸汽火车 ](https://x.com/0xileri/status/2132122231438458925)** · @0xileri · 来源 `raphael`
+**[ 驶出博物馆油画的蒸汽火车 ](https://x.com/0xileri/status/2132122231438458925)** · @0xileri
 
 <img src="https://awesome.raphael.app/materials/5a6fd2f8-7e32-419c-882e-2afd82f188ac.jpg" width="240" alt="驶出博物馆油画的蒸汽火车" />
 
@@ -991,7 +991,7 @@ A vintage steam locomotive bursting out of a large oil painting of a countryside
 
 ---
 
-**[ 古董怀表里的微缩城市 ](https://x.com/RezAIT00/status/2130350139990511650)** · @RezAIT00 · 来源 `raphael`
+**[ 古董怀表里的微缩城市 ](https://x.com/RezAIT00/status/2130350139990511650)** · @RezAIT00
 
 <img src="https://awesome.raphael.app/materials/d87e43fd-c011-4ac4-adaa-cdaaf705d67e.jpg" width="240" alt="古董怀表里的微缩城市" />
 
@@ -1015,7 +1015,7 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 
 ---
 
-**[ 暮色暗花双重曝光人像 ](https://x.com/DeepBlueX0/status/2132609579015872826)** · @DeepBlueX0 · 来源 `raphael`
+**[ 暮色暗花双重曝光人像 ](https://x.com/DeepBlueX0/status/2132609579015872826)** · @DeepBlueX0
 
 <img src="https://awesome.raphael.app/materials/acf68cb5-67bb-41c6-b971-b0d10f791117.jpg" width="240" alt="暮色暗花双重曝光人像" />
 
