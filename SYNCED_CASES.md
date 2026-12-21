@@ -1,7 +1,7 @@
 # 自动同步案例库（GPT Image 2.6）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **432** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+> 共 **440** 条案例，最后同步：**2026-12-21**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -109,7 +109,7 @@
 - [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) · 来源 `raphael`
 - [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 来源 `raphael`
 
-### 人像 / 摄影（47）
+### 人像 / 摄影（49）
 
 - [Reference-led courtyard photo board](https://x.com/ai_artworkgen/status/2118235673727500369) · 来源 `raphael`
 - [花窗兔影与古装女子纸雕](https://x.com/DeepBlueX0/status/2130633603172434104) — DeepBlueX0 · 来源 `raphael`
@@ -158,6 +158,8 @@
 - [红墙前的情侣肩上合影](https://x.com/johnAGI168/status/2125994239326830643) — johnAGI168 · 来源 `raphael`
 - [Old House Miniature Model](https://x.com/MrGafish/status/2108382775191757286) — MrGafish · 来源 `evolink`
 - [1970s Vintage Slide Portrait](https://x.com/Naiknelofar788/status/2124000845410730443) — Naiknelofar788 · 来源 `raphael`
+- [金色水面上的翠鸟俯冲（图2）](https://x.com/Bhavani_00007/status/2130347222781091920) — Bhavani_00007 · 来源 `raphael`
+- [暖光车厢里的夜间人像](https://x.com/xiasan532/status/2118307702657159331) — xiasan532 · 来源 `raphael`
 
 ### 信息图 / UI（2）
 
@@ -201,7 +203,7 @@
 - [Vane GPT Image Skills（开源玩法合集）](https://github.com/VaneAi888/vane-gpt-image-skills) · 来源 `vane` · 仅链接
 - [Sunburst six-style sample gallery](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
 
-### 海报 / 排版（202）
+### 海报 / 排版（205）
 
 - [千禧年卧室闪光灯三联照](https://x.com/john_my07/status/2129223165868167490) — john_my07 · 来源 `raphael`
 - [红伞蘑菇的云朵倒影](https://x.com/Just_sharon7/status/2124744066021925290) — Just_sharon7 · 来源 `raphael`
@@ -405,6 +407,9 @@
 - [照片与动漫插画剪贴簿（一）](https://x.com/Goodmanprotocol/status/2128733725215392128) — Goodmanprotocol · 来源 `raphael`
 - [飘雪街头的复古闪光灯肖像](https://x.com/Goodmanprotocol/status/2120377546667946032) — Goodmanprotocol · 来源 `raphael`
 - [Visual DNA Wild Strawberry Botanical Poster](https://x.com/Just_sharon7/status/2124201696830386391) — Just_sharon7 · 来源 `raphael`
+- [末班车｜车窗流光](https://x.com/MrLarus/status/2131038572237246512) — MrLarus · 来源 `raphael`
+- [热带风暴前的稻田人像](https://x.com/iamdomprompt/status/2132147876285260040) — iamdomprompt · 来源 `raphael`
+- [深灰影棚三栏角色参考图](https://x.com/VibeEverything/status/2133179304234398081) — VibeEverything · 来源 `raphael`
 
 ### 电商 / 产品（6）
 
@@ -422,7 +427,7 @@
 - [Transparent product cutout](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 来源 `raphael`
 - [马蹄莲的彩色 X 光](https://x.com/DeepBlueX0/status/2119956797301923945) — DeepBlueX0 · 来源 `raphael`
 
-### 角色 / 一致性（42）
+### 角色 / 一致性（45）
 
 - [Anime character controlling a floating orb](https://x.com/MiraMusic_AI/status/2118513591490163168) · 来源 `raphael`
 - [橡木桌上的黄铜镜与土豆（双模型对比）](https://x.com/argofowl/status/2130490547102212158) — argofowl · 来源 `raphael`
@@ -466,12 +471,15 @@
 - [耳机幻化的蓝紫光鲸](https://x.com/DeepBlueX0/status/2118527529208455403) — DeepBlueX0 · 来源 `raphael`
 - [凌晨闪光灯下的眼镜土豆（双模型对比）](https://x.com/argofowl/status/2130490555352432713) — argofowl · 来源 `raphael`
 - [展柜前的紫衣角色与内心独白](https://x.com/DeepBlueX0/status/2122248306084761860) — DeepBlueX0 · 来源 `raphael`
+- [雨夜霓虹街头回眸](https://x.com/DeepBlueX0/status/2118262391301636429) — DeepBlueX0 · 来源 `raphael`
+- [踏着发光滑板的绿发少年](https://x.com/MrDasCreates/status/2118962873431154933) — MrDasCreates · 来源 `raphael`
+- [石板路上的黑靴夜景街拍](https://x.com/CyberTotal2026/status/2130576936535805986) — CyberTotal2026 · 来源 `raphael`
 
 ## 来源统计
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 421 | 0 |
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 429 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
 | [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
 | [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |
