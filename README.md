@@ -40,11 +40,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 448 条案例**（2026-12-22 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 456 条案例**（2026-12-23 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 海报 / 排版（183）
+### 海报 / 排版（186）
 
 **[ 千禧年卧室闪光灯三联照 ](https://x.com/john_my07/status/2129223165868167490)** · @john_my07
 
@@ -506,7 +506,7 @@ Format: Vertical 4:5 composition, high-resolution illustrated travel poster.
 
 ---
 
-### 角色 / 一致性（44）
+### 角色 / 一致性（48）
 
 **[ 橡木桌上的黄铜镜与土豆（双模型对比） ](https://x.com/argofowl/status/2130490547102212158)** · @argofowl
 
@@ -784,7 +784,7 @@ n=6
 
 ---
 
-### 人像 / 摄影（40）
+### 人像 / 摄影（41）
 
 **[ 花窗兔影与古装女子纸雕 ](https://x.com/DeepBlueX0/status/2130633603172434104)** · @DeepBlueX0
 
@@ -1053,7 +1053,7 @@ n=6
 
 ---
 
-> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **448** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **456** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
