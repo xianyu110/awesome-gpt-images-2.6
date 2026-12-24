@@ -1,10 +1,10 @@
 {
- "added": 8,
- "total": 456,
+ "added": 7,
+ "total": 463,
  "sources": {
   "raphael": {
    "status": "ok",
-   "parsed": 1073,
+   "parsed": 1103,
    "mode": "full"
   },
   "evolink": {

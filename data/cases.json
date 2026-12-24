@@ -1,8 +1,8 @@
 {
  "name": "awesome-gpt-images-2.6",
  "model": "gpt-image-2.6 (Flare / Sunburst)",
- "updated_at": "2026-12-23",
- "count": 456,
+ "updated_at": "2026-12-24",
+ "count": 463,
  "sources": [
   {
    "id": "raphael",
@@ -52,7 +52,7 @@
  ],
  "source_counts": {
   "raphael": {
-   "full": 445,
+   "full": 452,
    "link-only": 0
   },
   "evolink": {
@@ -10337,6 +10337,9 @@
     "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-9057dd31/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-afa68eac/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-c0d2e01e/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-c55b2e82/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-e2e96e26/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-efe0fa27/README.md",
     "x:2124373286272602432",
     "x:2124401464932184540"
    ],
@@ -13152,6 +13155,208 @@
    "original_url": "https://x.com/alanblogsooooo/status/2132310422888067409",
    "image": "https://awesome.raphael.app/materials/81be15b2-ee3d-4e82-a5c3-5c7b67ca0c94.jpg",
    "category": "人像 / 摄影",
+   "also_in": []
+  },
+  {
+   "id": "09ee11a52d",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:102675a087d1255d",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-9e108492/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-cc333d3a/README.md",
+    "x:2135191726281433577"
+   ],
+   "mode": "full",
+   "prompt": "光之子（Sky Kid） × Botanical Skeleton Art 植物葉脈藝術 × Transmitted Light 透射光藝術 × Miniature Art 微縮藝術。\n\n每張獨立抽取一種具有獨特葉脈結構的植物，將巨大的半透明葉片轉化為光之子所處的微縮世界。\n\n保留植物葉脈真實的分岔、交錯與疏密變化，使其自然形成道路、橋樑、山谷或庇護所。\n\n一名或兩名光之子沿著葉脈探索，微小的白髮、面具與翼形斗篷形成鮮明的尺度對比。\n\n光線穿過葉片的薄膜與纖維，在人物周圍形成柔和的透射色彩。局部葉脈因光線照射而呈現細微亮度變化。\n\n根據植物的天然形態自由構思構圖、色域及人物活動，具有植物標本的精緻感與童話世界的空靈意境。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=3",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-9e108492/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "叶脉微缩世界｜金光下的叶脉桥",
+   "original_url": "https://x.com/DeepBlueX0/status/2135191726281433577",
+   "image": "https://awesome.raphael.app/materials/b1f1ce34-500a-4551-97c1-911c890de962.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "16f1f7f5ac",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:fca05520263e350f",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-188126b7/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-1a8454a3/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-351a9d3f/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-4c57b9b6/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-9deec76b/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-b0592a82/README.md",
+    "x:2135393146884481295"
+   ],
+   "mode": "full",
+   "prompt": "動漫遊戲女角色 × Everyday Poetics 日常詩學 × Intimate Photography 親密紀實攝影 × High Key Photography 高調攝影。\n\n每張獨立抽取一位不同的成年動漫遊戲女角色，將其真人化，保留具有辨識度的五官、髮型、代表色及個人氣質。\n\n將角色置於平凡而真實的日常生活中，自由選擇水滴、晨光、植物、昆蟲、食物、透明器皿或其他微小事物作為畫面的詩意線索。\n\n捕捉人物與這些事物自然互動的瞬間，利用近距離視角、淺景深與光線變化，讓細微的生活現象和角色自身的象徵意象產生呼應。\n\n人物與微小事物共同構成畫面的情感重心，保留可辨識的角色特徵。\n\n柔和自然光、通透的高調曝光、細膩的色彩、安靜的留白，呈現具有生命感的日常攝影。\n\n1:1 方形，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-188126b7/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "桌边专注的蓝衣女子",
+   "original_url": "https://x.com/DeepBlueX0/status/2135393146884481295",
+   "image": "https://awesome.raphael.app/materials/a25b247a-5771-4dc2-9bf5-299541f5ab8b.jpg",
+   "category": "人像 / 摄影",
+   "also_in": []
+  },
+  {
+   "id": "29175c6d32",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:32880f0175ee1634",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-28245b0a/README.md",
+    "x:2130514411542696435"
+   ],
+   "mode": "full",
+   "prompt": "Ultra-realistic cinematic fashion portrait of a handsome young man with thick, messy, wavy dark brown hair, a defined jawline, subtle stubble, and a neatly trimmed mustache. He is wearing oversized rectangular dark burgundy sunglasses with translucent red-orange tinted lenses, casting a warm reddish glow across his cheeks. Dressed in a premium black wool blazer layered over a fitted black turtleneck.\n\nShot from a slightly low camera angle, with his chin raised, head facing directly forward, and a confident, serious expression. Perfectly centered, symmetrical chest-up composition against a completely pitch-black studio background.\n\nDramatic low-key studio lighting with a soft, warm overhead key light illuminating his face, highlighting natural skin texture, facial contours, and individual hair strands. Deep shadows around the neck and shoulders, with the black outfit gradually blending into the background. Subtle rectangular softbox reflections visible on the sunglasses.\n\nLuxury fashion editorial photography, mysterious and sophisticated aesthetic, cinematic color grading, rich blacks, warm skin tones, high contrast, photorealistic details, sharp facial focus, natural skin imperfections, professional studio photography, 85mm portrait lens, f/2.8, 8K resolution, vertical 3:4 aspect ratio. No text, no watermark, no distracting elements.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-28245b0a/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "rovvmut_",
+    "url": "https://x.com/rovvmut_"
+   },
+   "title": "红色墨镜暗调棚拍人像",
+   "original_url": "https://x.com/rovvmut_/status/2130514411542696435",
+   "image": "https://awesome.raphael.app/materials/971d3337-4c28-4db4-bc4c-c9cd06b37968.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "626af25bee",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:87d84f4fa6fcd8f0",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-27a9e4e3/README.md",
+    "x:2130342931278291325"
+   ],
+   "mode": "full",
+   "prompt": "Screenshot of Minecraft",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-27a9e4e3/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "Angaisb_",
+    "url": "https://x.com/Angaisb_"
+   },
+   "title": "《我的世界》方块世界截图",
+   "original_url": "https://x.com/Angaisb_/status/2130342931278291325",
+   "image": "https://awesome.raphael.app/materials/a949d704-7d2c-4f9b-a059-b89a6bb4bf64.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "90b066e11e",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:317e2226df6cad5c",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0de24ba5/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-19ac9171/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-4ac1b207/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-51d5a90b/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-7b18a14f/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-97204210/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-a7ab16a9/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-be247cb9/README.md",
+    "x:2122850410411221406"
+   ],
+   "mode": "full",
+   "prompt": "千禧年经典动漫档案 × 递归复印失真 × 先锋字体实验 × 艺术出版海报。\n\n一张仿佛从2003年日本动漫杂志中发现、又经过多轮数字加工的实验海报。\n\n画面主体为一位具有鲜明辨识度的成年动漫女性角色肖像。保留角色的经典发色、眼睛、发饰和局部服装特征。\n\n人物面部局部经过重复放大、复印、扫描和轻微液化变形，形成三层逐渐失真的视觉残影。\n\n一组粗体日文字形沿着人物面部轮廓弯曲延伸，部分文字产生光学扭曲，但主要文字仍可辨识。\n\n采用高反差深蓝、粉红与暖白色，真实旧杂志印刷颗粒、扫描纹理、油墨套印误差与数字喷绘渐变。\n\n主体偏离中心，保留大面积不规则留白。图像层次丰富但不堆积，具有独立音乐封面与先锋艺术出版气质。\n\n真实实体印刷质感，低AI感，严格9:16竖版独立单图。\n\n左下極細白色 DeepBlue，順時針旋轉90°，D內腔填深藍色#0B3D91，外輪廓保持白色。\n\nn=9",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0de24ba5/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "残像的记录｜红衣动漫海报",
+   "original_url": "https://x.com/DeepBlueX0/status/2122850410411221406",
+   "image": "https://awesome.raphael.app/materials/58cb435f-6c11-4077-a7ad-5b2546ecc52d.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "ab5ee3f3ef",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:eaa2b326555705e9",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0c373e5b/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-16e4bd44/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-aa373202/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-b41f2fba/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-ff92e147/README.md",
+    "x:2135285260913193067"
+   ],
+   "mode": "full",
+   "prompt": "中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。\n\n中國傳統節氣：冬至。\n\n以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。\n\n以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫與自然紋樣相互延伸，形成疏密有致的東方構圖。\n\n保留宋錦細密的經緯結構、含蓄的絲線光澤與雅致設色，利用大片未施紋樣的素絹形成留白。\n\n自由設計文字形態、錦紋分布及節氣色盤，具有宋式美學的清雅、節慶的溫情與獨立藝術封面的設計感。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0c373e5b/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "冬至宋锦海报｜雪松与初阳",
+   "original_url": "https://x.com/DeepBlueX0/status/2135285260913193067",
+   "image": "https://awesome.raphael.app/materials/b7640db5-3b3c-4683-a4e7-9f2d5e891c0c.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "baf41cb07e",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:3056b3298377e51a",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0245b155/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-7491c3ae/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-9af62e49/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-fd2e8ed1/README.md",
+    "x:2127333312297378099"
+   ],
+   "mode": "full",
+   "prompt": "熱門動漫遊戲女性角色 × 開片青瓷 × 鏤空陶塑 × 裂紋疏密漸變。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，優先跨作品選取，保留其標誌性髮型、五官神態、服裝輪廓、代表色與配件。\n\n將角色重塑為一具具有真實手工質感的開片青瓷胸像。根據角色的造型、身份與氣質，從其原有結構中發掘適合鏤空的部位，使開口形態與人物輪廓自然融合。透過鏤空可見陶體厚度、內壁釉面與後方空間。\n\n細密的釉面開片從鏤空邊緣向相鄰陶體曲面延伸，由密至疏，逐漸過渡至完整光潔的釉面，形成富有節奏感的材質變化。\n\n以溫潤青瓷為主要材質，結合角色代表色自由設計釉色與局部彩釉，呈現細膩的釉面光澤、陶胎質感與手工燒製痕跡。\n\n採用高級陶瓷藝術品實物攝影，光線、背景、展示底座、拍攝角度與構圖依作品自由變化，突出陶塑的立體結構、材質美感與空間關係，四周保留適度留白。\n\n每張重新構思陶塑造型、鏤空位置、開口形態與裂紋走向，形成各具特色的獨立藝術作品。\n\n原生直式 2:3，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-0245b155/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "黑色眼罩的开片青瓷胸像",
+   "original_url": "https://x.com/DeepBlueX0/status/2127333312297378099",
+   "image": "https://awesome.raphael.app/materials/2fd48599-cf0c-47e5-9dc7-778b956e64c4.jpg",
+   "category": "角色 / 一致性",
    "also_in": []
   }
  ]

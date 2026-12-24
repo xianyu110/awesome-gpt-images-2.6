@@ -1,7 +1,7 @@
 # 自动同步案例库（GPT Image 2.6）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **456** 条案例，最后同步：**2026-12-23**。结构化数据见 `data/cases.json`。
+> 共 **463** 条案例，最后同步：**2026-12-24**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -109,7 +109,7 @@
 - [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) · 来源 `raphael`
 - [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 来源 `raphael`
 
-### 人像 / 摄影（51）
+### 人像 / 摄影（52）
 
 - [Reference-led courtyard photo board](https://x.com/ai_artworkgen/status/2118235673727500369) · 来源 `raphael`
 - [花窗兔影与古装女子纸雕](https://x.com/DeepBlueX0/status/2130633603172434104) — DeepBlueX0 · 来源 `raphael`
@@ -162,6 +162,7 @@
 - [暖光车厢里的夜间人像](https://x.com/xiasan532/status/2118307702657159331) — xiasan532 · 来源 `raphael`
 - [温室棱镜中的虹彩人像](https://x.com/DeepBlueX0/status/2132785549182464511) — DeepBlueX0 · 来源 `raphael`
 - [午后阳光下的薄荷绿卫衣人像](https://x.com/alanblogsooooo/status/2132310422888067409) — alanblogsooooo · 来源 `raphael`
+- [桌边专注的蓝衣女子](https://x.com/DeepBlueX0/status/2135393146884481295) — DeepBlueX0 · 来源 `raphael`
 
 ### 信息图 / UI（2）
 
@@ -205,7 +206,7 @@
 - [Vane GPT Image Skills（开源玩法合集）](https://github.com/VaneAi888/vane-gpt-image-skills) · 来源 `vane` · 仅链接
 - [Sunburst six-style sample gallery](https://note.com/content_studio/n/ndd9ab49a6dea) · 来源 `raphael`
 
-### 海报 / 排版（212）
+### 海报 / 排版（215）
 
 - [千禧年卧室闪光灯三联照](https://x.com/john_my07/status/2129223165868167490) — john_my07 · 来源 `raphael`
 - [红伞蘑菇的云朵倒影](https://x.com/Just_sharon7/status/2124744066021925290) — Just_sharon7 · 来源 `raphael`
@@ -419,6 +420,9 @@
 - [红楼美食图鉴｜烤鹿肉](https://x.com/DeepBlueX0/status/2134279764160774435) — DeepBlueX0 · 来源 `raphael`
 - [浪花边的深绿泳装人像](https://x.com/sammgrowth/status/2129829698389823912) — sammgrowth · 来源 `raphael`
 - [雷电将军的几何切片波普海报](https://x.com/spark_chenlin/status/2134287651046097087) — spark_chenlin · 来源 `raphael`
+- [红色墨镜暗调棚拍人像](https://x.com/rovvmut_/status/2130514411542696435) — rovvmut_ · 来源 `raphael`
+- [残像的记录｜红衣动漫海报](https://x.com/DeepBlueX0/status/2122850410411221406) — DeepBlueX0 · 来源 `raphael`
+- [冬至宋锦海报｜雪松与初阳](https://x.com/DeepBlueX0/status/2135285260913193067) — DeepBlueX0 · 来源 `raphael`
 
 ### 电商 / 产品（6）
 
@@ -436,7 +440,7 @@
 - [Transparent product cutout](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 来源 `raphael`
 - [马蹄莲的彩色 X 光](https://x.com/DeepBlueX0/status/2119956797301923945) — DeepBlueX0 · 来源 `raphael`
 
-### 角色 / 一致性（52）
+### 角色 / 一致性（55）
 
 - [Anime character controlling a floating orb](https://x.com/MiraMusic_AI/status/2118513591490163168) · 来源 `raphael`
 - [橡木桌上的黄铜镜与土豆（双模型对比）](https://x.com/argofowl/status/2130490547102212158) — argofowl · 来源 `raphael`
@@ -490,12 +494,15 @@
 - [半Q版搪胶手办 · 图 6](https://x.com/DeepBlueX0/status/2129450298100121802) — DeepBlueX0 · 来源 `raphael`
 - [三种材质无缝过渡的超现实雕塑](https://x.com/DeepBlueX0/status/2134475786984067142) — DeepBlueX0 · 来源 `raphael`
 - [搪瓷日用品角色印花 · 图 2](https://x.com/DeepBlueX0/status/2127733435414515983) — DeepBlueX0 · 来源 `raphael`
+- [叶脉微缩世界｜金光下的叶脉桥](https://x.com/DeepBlueX0/status/2135191726281433577) — DeepBlueX0 · 来源 `raphael`
+- [《我的世界》方块世界截图](https://x.com/Angaisb_/status/2130342931278291325) — Angaisb_ · 来源 `raphael`
+- [黑色眼罩的开片青瓷胸像](https://x.com/DeepBlueX0/status/2127333312297378099) — DeepBlueX0 · 来源 `raphael`
 
 ## 来源统计
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 445 | 0 |
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 452 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
 | [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
 | [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |
