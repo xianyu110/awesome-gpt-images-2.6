@@ -1,8 +1,8 @@
 {
  "name": "awesome-gpt-images-2.6",
  "model": "gpt-image-2.6 (Flare / Sunburst)",
- "updated_at": "2026-12-24",
- "count": 463,
+ "updated_at": "2026-12-25",
+ "count": 475,
  "sources": [
   {
    "id": "raphael",
@@ -52,7 +52,7 @@
  ],
  "source_counts": {
   "raphael": {
-   "full": 452,
+   "full": 464,
    "link-only": 0
   },
   "evolink": {
@@ -13357,6 +13357,329 @@
    "original_url": "https://x.com/DeepBlueX0/status/2127333312297378099",
    "image": "https://awesome.raphael.app/materials/2fd48599-cf0c-47e5-9dc7-778b956e64c4.jpg",
    "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "0295400887",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:b28d243b16b85a6d",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-b35523cc/README.md",
+    "x:2135926455817433130"
+   ],
+   "mode": "full",
+   "prompt": "娜美（Nami，《航海王》，成年版） × 河網垂直航拍 × Cloisonné 掐絲琺瑯 × 近世日本錦繪。\n\n保留角色辨識度，橙髮、經典海洋色彩與航海員氣質。根據角色背景與代表色，自由構思河流、沙洲、湖泊及水網地貌。\n\n垂直俯瞰廣闊地景，局部河岸線逐漸隆起為纖細金屬掐絲，原有水域與陸地色塊自然轉化為具有厚度與光澤的琺瑯釉面。角色以精緻小立像沿河岸行走或觸碰轉化界線。\n\n保留河道走向與掐絲輪廓的連續關係，有限色盤、乾淨的金屬細線、柔和釉光及大面積留白。\n\n2:3 直式，獨立單圖。\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=4",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-b35523cc/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "娜美与掐丝珐琅河网",
+   "original_url": "https://x.com/DeepBlueX0/status/2135926455817433130",
+   "image": "https://awesome.raphael.app/materials/30341b74-3c24-42e6-b4ee-10906da70272.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "0d4f952fe1",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:aa191320548d004c",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-f1e6fbf9/README.md",
+    "x:2135558000316174404"
+   ],
+   "mode": "full",
+   "prompt": "exploded view poster of a 35mm film camera. every part floats apart along one diagonal axis, in the order it is assembled: lens glass, aperture ring, body shell, shutter, gears, screws.\ndark navy background, one soft studio light from the top left.\nthin white lines with short labels next to 8 main parts, no other text.\nreal metal, glass and leather, photographed look, 4:5",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-f1e6fbf9/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "necrophosalpha",
+    "url": "https://x.com/necrophosalpha"
+   },
+   "title": "35 毫米胶片相机零件分解海报",
+   "original_url": "https://x.com/necrophosalpha/status/2135558000316174404",
+   "image": "https://awesome.raphael.app/materials/4cf32588-423a-43d2-8431-2258b369c372.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "179b0d7bc7",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:0e600be9d5542012",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-ff85256a/README.md",
+    "x:2127799697054027825"
+   ],
+   "mode": "full",
+   "prompt": "An intimate, luminous thigh-up cinema still photograph captured at eye level inside a warmly glowing luxury walk-in dressing room, framing a breathtakingly beautiful young East Asian woman standing centered in soft golden vanity light, reaching one hand gracefully toward the camera in a captivating, dreamy invitation.\n\nShe has a delicate, youthful oval-heart face with harmonious short midface proportions, softly rounded cheeks with a tender peachy-rose blush, a small dainty nose, soft plump rose-pink lips slightly parted, and large, bright, captivating almond-shaped lavender-violet eyes with vivid catchlights and a tiny dark beauty mark beneath the outer corner of her left eye. Her rich, silky deep indigo-violet hair shines softly under the warm overhead light, styled with airy wispy bangs, soft face-framing strands, and a thick loose braid resting forward over her shoulder on the left side of the frame, finished with a small antique gold hairpin clasp. On the left side of the frame her right arm hangs relaxed by her hip, while on the right side of the frame her left arm extends forward toward the lens, palm up with slender fingers gracefully curled.\n\nShe wears a fitted powder-blue fine-gauge cashmere-ribbed cropped cardigan with long sleeves, a deep plunging V-neckline, and three antique brass buttons down the front, softly parted above her bare waist. On her hips sits a crisp pearl-ivory satin-twill pleated mini skirt with brass snap tabs at the waist and double side slits laced through brass eyelets with crisscrossed ivory ribbons and tiny brass tips.\n\nBehind her stretches a warm, richly atmospheric dark walnut walk-in closet with shallow depth separation — warm interior shelf lighting illuminating rows of white and black tailored shirts on wooden hangers, white storage boxes above, black leather boots on the lower left, a tufted deep emerald-teal velvet ottoman with a brass base on the lower right, and a soft woven rug underfoot. Warm golden-amber cove lighting from the ornate cream coffered ceiling wraps gently over her crown, shoulders, and hair strands, creating a luminous halo and rich warm contrast against the shadowy walnut wood.\n\nCaptured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, rendering creamy optical bokeh across the softly glowing closet racks, delicate highlight halation, warm radiant subsurface scattering on her fair skin, fine natural pores and subtle peach fuzz catching the golden light, silky hair sheen, tactile cashmere and satin-twill weaves, and fine 35mm film grain. Real photographic frame captured on a real cinema camera, real human subject, real luxury wardrobe and warm interior atmosphere — no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy or dull skin.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-ff85256a/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "title": "金色衣帽间里的电影感人像",
+   "original_url": "https://x.com/johnAGI168/status/2127799697054027825",
+   "image": "https://awesome.raphael.app/materials/aa115675-b352-4ebc-a974-7bb73f16464b.jpg",
+   "category": "GIF / 动画",
+   "also_in": []
+  },
+  {
+   "id": "25ef7c4633",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:ec5a733f838ae12b",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-1840dc80/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-4e98a9a8/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-61a6c6cb/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-a4f4eb1e/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-bbde5db3/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-cbaa18d6/README.md",
+    "x:2126311879857549543"
+   ],
+   "mode": "full",
+   "prompt": "熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。\n\n每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到她。\n\n把角色畫成瓷盤主紋章裡的手繪釉彩，保留標誌性造型、神情與姿態。用一個清楚的接點，讓她的手勢、道具或輪廓與立體的真食物或餐具接合。真物在接點附近留下看得見的結果，例如被扯緊的麵條、被拖歪的水果、被頂起的食物，或與動作方向吻合的痕跡。抓住事情正在發生的一瞬，讓表情補上最後一拍。\n\n讓角色、接點和結果落在同一條容易追蹤的視線上。縮成手機預覽，仍能看懂發生了什麼。認出角色後，能再讀出一層原作趣味。盤面以一個主紋章為焦點，邊飾疏朗。自由變化器形、釉彩、拍攝角度與構圖，同組的角色、食物和笑點各不相同。自然餐桌攝影，平面釉彩貼合瓷面，真食物保有立體質感與自然陰影。\n\n 9:16 直式，按原生畫幅構圖。每張分別生成，逐張輸出獨立單圖。左下放純色深藍實心圓點，後接白色自然手寫體「DeepBlue」。\n\nn=9",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-1840dc80/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "瓷盘上的拳套与馅饼",
+   "original_url": "https://x.com/DeepBlueX0/status/2126311879857549543",
+   "image": "https://awesome.raphael.app/materials/17a22e1f-b4bf-4e57-a4ca-27146ce00276.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "2c2be94331",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:6e7a1c283f27d199",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-08a397f9/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-621bcb79/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-8ba153aa/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-cebf6c9b/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-eba50848/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-edfec0e5/README.md",
+    "x:2132464622372581551"
+   ],
+   "mode": "full",
+   "prompt": "真人化動漫遊戲女角色 × 走錯經典名場面 × 跨作品情境重演 × Live Action Film Still 真人電影截幀。\n\n每張獨立抽取一位不同的成年動漫遊戲女角色，依據原作進行真人選角與造型還原，保留其經典容貌、髮型、主體服裝、身形比例及人物氣質，呈現真實的五官、皮膚與服裝材質。\n\n將她置於另一部知名動漫、遊戲或電影的代表性名場面之中，提取該場面的標誌性構圖、空間關係、關鍵道具及動作特徵，重新演繹具有辨識度的經典瞬間。\n\n根據主角自身的性格與能力，自然改寫她在這個場面中的行為、表情及反應，形成意料之外又符合人物特點的趣味情節。\n\n每張只出現一位主角，以真人電影實拍的方式呈現人物與場景，根據名場面的特點自由選擇攝影機位、鏡頭、光線及電影色調，保留必要的場景線索，突出角色與名場面之間的反差。\n\n六張角色與名場面組合不重複，構圖、景別及敘事獨立變化。\n\n9:16 直式，六張獨立單圖，分別生成，不拼圖、不分屏。左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=9",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-08a397f9/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "从电视屏幕爬出的粉发角色",
+   "original_url": "https://x.com/DeepBlueX0/status/2132464622372581551",
+   "image": "https://awesome.raphael.app/materials/42a66087-4a00-4712-84a0-a6a5e19cbadc.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "366cebaeaf",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:b260873780de46db",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-02ac36be/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-c226672d/README.md",
+    "x:2132065423478981035"
+   ],
+   "mode": "full",
+   "prompt": "# THE TROPICAL ICON — ULTRA-PREMIUM 8K CINEMATIC WALLPAPER\n\nTransform the man in the reference photograph into an extraordinary, iconic luxury fashion editorial portrait. The final image must look like a breathtaking 8K professional photograph captured for an elite international fashion magazine.\n\n### 1. FACE & IDENTITY — ABSOLUTE PRIORITY\nPreserve the exact original facial identity of the man. Maintain his natural facial proportions, eyes, nose, lips, jawline, skin tone and recognizable features. No face replacement, no artificial beautification, no exaggerated facial modifications. Keep realistic skin texture and natural details.\n\n### 2. HAIRSTYLE & GROOMING\nMaintain his naturally thick, dark, voluminous curly hairstyle, but refine it into a perfectly styled, effortlessly attractive look. Keep his original beard identity with clean, realistic grooming.\n\n### 3. FASHION — SIGNATURE LUXURY\nReplace the bright orange tropical shirt with a sophisticated premium deep burgundy open-collar designer shirt, featuring subtle luxury detailing and a beautifully tailored fit. Pair it with elegant black tailored trousers. Add premium gold-frame sunglasses with realistic dark lenses. Every clothing detail should look exceptionally realistic and expensive.\n\n### 4. POSE & ATTITUDE\nCreate a confident, effortlessly stylish editorial pose. Slightly angled shoulders, relaxed posture, one hand casually positioned near the pocket. His head should be naturally straight, with a subtle confident expression. The overall attitude should communicate timeless confidence, elegance and star power.\n\n### 5. BACKGROUND & ENVIRONMENT\nCreate a stunning minimalist architectural background featuring a rich deep emerald-green textured wall with subtle natural shadows and sophisticated visual depth. Add a soft cinematic sunlight gradient for a premium editorial atmosphere. Keep the background clean, uncluttered and visually striking.\n\n### 6. CINEMATIC LIGHTING\nProfessional luxury fashion photography lighting, beautifully controlled highlights, realistic shadows, natural skin tones, subtle golden rim lighting, exceptional contrast and sophisticated colour grading.\n\n### 7. PHOTOGRAPHIC QUALITY\nUltra-photorealistic, true 8K UHD quality, extremely detailed facial features, realistic hair strands, visible fabric texture, premium lens rendering, sharp subject focus, professional colour science, high dynamic range, cinematic depth, flawless composition.\n\n### 8. WALLPAPER COMPOSITION\nVertical 9:16 composition, perfectly balanced framing, subject positioned elegantly in the frame, beautiful negative space, premium smartphone wallpaper aesthetics. The image must remain crisp, detailed and visually impressive even on a large 8K display.\n\n**FINAL VISION:** An unforgettable luxury fashion icon portrait — sophisticated, masculine, stylish, cinematic, timeless and extraordinarily realistic. No cartoon appearance, no CGI look, no plastic skin, no distorted anatomy, no text, no watermark. Create a genuine photographic masterpiece.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-02ac36be/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "AaqibVx",
+    "url": "https://x.com/AaqibVx"
+   },
+   "title": "酒红衬衫时尚人像",
+   "original_url": "https://x.com/AaqibVx/status/2132065423478981035",
+   "image": "https://awesome.raphael.app/materials/b20f9b36-5455-44f9-a137-85630cc3ee34.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "6cb962d8e7",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:9b616b9868cb1f32",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-67c786e2/README.md",
+    "x:2135291346781184096"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-photorealistic, candid lifestyle photograph of a beautiful young East Asian woman sitting at a wooden table inside a cozy Japanese ramen café.\n\nSubject & Appearance:\nA naturally beautiful young woman with long, thick, dark brown-black hair, soft wispy bangs falling across her forehead, delicate facial features, natural lips, and realistic skin texture. She is wearing an oversized black sweater. Her expression is calm, slightly dreamy and effortlessly attractive. She rests her left cheek gently against her left hand while holding wooden chopsticks in her right hand.\n\nPose & Action:\nShe is casually sitting at the table, looking directly into the camera with a relaxed, slightly sleepy expression. A freshly served bowl of hot ramen sits in front of her, with visible noodles, broth and delicate steam rising naturally. Her chopsticks are held loosely above the bowl, as if she has paused midway through eating.\n\nEnvironment:\nA warm, intimate Japanese-style restaurant with wooden furniture, framed artwork on cream-coloured walls, large windows and a few customers sitting in the softly blurred background. A transparent water bottle sits on the front-left side of the table.\n\nLighting & Photography:\nBeautiful late-afternoon golden sunlight streaming through the windows from the left, creating warm highlights on her hair and face. Soft natural shadows, subtle atmospheric haze, authentic film grain, slightly faded warm colour grading, muted golden-brown tones and shallow depth of field.\n\nCamera & Composition:\nVertical 9:16 portrait photograph, medium shot, eye-level camera angle, subject positioned centrally, with the ramen bowl and water bottle visible in the foreground. Natural handheld photography aesthetic, 50mm lens, f/1.8, soft background bokeh, realistic photographic imperfections.\n\nOverall Aesthetic:\nAuthentic candid Instagram lifestyle photography, nostalgic Japanese café atmosphere, warm analogue film aesthetic, effortlessly beautiful subject, intimate everyday moment, natural human proportions, exceptional photorealism.\n\nIMPORTANT: Avoid artificial beauty filters, excessive skin smoothing, exaggerated facial features, studio lighting, over-saturated colours, CGI appearance, artificial poses, watermarks and text overlays. The final image should look like a genuine photograph captured spontaneously on a premium camera.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-67c786e2/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "title": "拉面馆窗边的暖光人像",
+   "original_url": "https://x.com/Goodmanprotocol/status/2135291346781184096",
+   "image": "https://awesome.raphael.app/materials/93c406e4-a5b0-40a2-8664-479de403a8e7.jpg",
+   "category": "GIF / 动画",
+   "also_in": []
+  },
+  {
+   "id": "737afb491a",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:c48324138dcb4040",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-048b7831/README.md",
+    "x:2127773728037900658"
+   ],
+   "mode": "full",
+   "prompt": "Use the uploaded reference image as the primary facial identity reference. Create an ultra-realistic, beautiful portrait of the same girl, preserving her exact facial features, face shape, skin tone, eyes, nose, lips, and natural appearance.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-048b7831/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "PromptUniverse7",
+    "url": "https://x.com/PromptUniverse7"
+   },
+   "title": "花墙旁的紫衣写实人像",
+   "original_url": "https://x.com/PromptUniverse7/status/2127773728037900658",
+   "image": "https://awesome.raphael.app/materials/e97c726e-254b-4002-88d0-d4e8951b4e33.jpg",
+   "category": "人像 / 摄影",
+   "also_in": []
+  },
+  {
+   "id": "8888ef08d4",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:1d3ae129ab5a4bd9",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-eca928c1/README.md",
+    "x:2135886169317712202"
+   ],
+   "mode": "full",
+   "prompt": "動漫遊戲成年女主角 × 近代種子型錄 × 剪枝壓花 × 廣告立體照相 × 蜂巢紙雕 × 花邊結繩。\n\n每張獨立抽取一位不同的成年動漫遊戲女主角，保留角色辨識度。\n\n根據角色的背景世界、代表色與象徵意象，自由選擇植物種類，設計具有復古美感的早期種子型錄，以無字格線、植物小圖標及天然壓花枝葉構成平面圖案。\n\n型錄局部紙頁折起並展開成具有真實厚度的蜂巢紙雕，形成微縮家具、植物或空間結構。壓花枝葉的天然線條沿蜂巢紙雕表面自然延伸，花邊結繩連接平面與立體結構，形成連續而巧妙的材質轉化。\n\n角色以近代廣告立體照相中精緻的小立像呈現，根據紙雕形態自由構思人物活動、姿態及與景物的互動。\n\n自由實驗觀看角度、型錄版式、紙雕結構、復古色盤及構圖，保留天然壓花、紙張纖維、蜂巢摺面、花邊編織與乾淨柔和的立體投影，具有古董收藏品與微縮手工藝術的美感，疏密有致，畫內沒有其他文字。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=3",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-eca928c1/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "复古种子图鉴与蜂巢纸雕",
+   "original_url": "https://x.com/DeepBlueX0/status/2135886169317712202",
+   "image": "https://awesome.raphael.app/materials/e7c46aed-66de-48c1-9077-054236d961ee.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "c5f1a3c6fa",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:b8155aa39bcf3241",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-7ebc0238/README.md",
+    "x:2135720610223489444"
+   ],
+   "mode": "full",
+   "prompt": "動漫遊戲成年女主角 × Silhouette Art 剪影藝術 × Impossible Reflection 不可能倒影 × Mirror Symmetry 鏡像對稱構圖。\n\n每張獨立抽取一位不同的成年動漫遊戲女主角，提取具有辨識度的髮型、側臉、經典衣裝輪廓及標誌性配件。\n\n根據角色的背景世界、象徵意象與個人氣質，自由設計具有詩意的月夜水域及人物姿態。\n\n以平靜水面作為畫面正中央的水平鏡像軸。\n\n水面上方，身穿完整經典衣裝的角色以巨大的滿月為背景，呈現具有角色辨識度與藝術美感的深色剪影。\n\n水中倒影呈現同一角色不帶衣裝線條的高度抽象人體藝術剪影，內部保持純暗色，不呈現私密部位及解剖細節。\n\n上下人物的髮型、頭部朝向、姿態、尺度及空間位置嚴格遵循上下翻轉的鏡像關係，唯有衣裝在倒影中消失。\n\n完整的滿月與月亮倒影分別位於上下空間，與人物剪影形成鮮明的明暗對比。\n\n利用巨月逆光、流暢剪影、細微漣漪、細膩色階與留白，營造空靈、神秘、含蓄而富有詩意的超現實藝術意境。\n\n1:3 極窄直式畫幅，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=3",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-7ebc0238/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "title": "满月水域的镜像剪影",
+   "original_url": "https://x.com/DeepBlueX0/status/2135720610223489444",
+   "image": "https://awesome.raphael.app/materials/c65eb44a-c6af-42eb-a131-526293258e5d.jpg",
+   "category": "角色 / 一致性",
+   "also_in": []
+  },
+  {
+   "id": "f65e4e8740",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:3de17027f3a4808d",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-f92f111a/README.md",
+    "x:2134563957553676708"
+   ],
+   "mode": "full",
+   "prompt": "Centered in a full-length posed stance, a young handsome man leans lightly against a low stone ledge at a 45-degree angle with relaxed hands tucked in his coat pockets, wearing an all-black oversized layered shirt, double-breasted jacket, overcoat, wide-leg trousers, and glossy loafers, his head turned in a serious left-profile gaze with closed lips and a matte dark brown-black short wavy crop showing uneven curls and minor flyaways reaching mid-ear and above the brows. He stands on curved charcoal-gray and reddish-brown granite cobblestones along a European street, asymmetrically framed by an ornate black cast-iron lamppost on a left plinth, a glossy black Porsche 911 on the right, a center-right globe lamp, and a cropped pedestrian exiting right, backed by a weathered matte cream-beige rusticated limestone facade with cool gray undertones, rain streaks, sash windows, chestnut-brown wooden double doors, a small security dome, and an upper-left boxwood-and-ivy planter. Soft overcast overhead daylight with stone ambient fill casts short soft-edged gray shadows and specular highlights across the car, ironwork, loafers, and cheekbones, shaping a desaturated, high-contrast neutral palette of limestone beige, jet black, cobble gray, and chestnut brown with a calm, sophisticated mood. Shot straight-on as a tack-sharp street-editorial digital photograph on a 35mm lens at f/5.6, 1/250s, and ISO 200 with deep focus, low noise, and cool-neutral grading featuring deepened blacks and subtle clarity, the image is framed in a 3:4 vertical portrait aspect ratio.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-f92f111a/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "title": "鹅卵石街道上的黑大衣人像",
+   "original_url": "https://x.com/pictsbyai/status/2134563957553676708",
+   "image": "https://awesome.raphael.app/materials/f5a8f489-73a1-41c8-8005-b0771f315789.jpg",
+   "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "fc375e147c",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:97f1ab350cc373dd",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-6075fe82/README.md",
+    "x:2135288733322596701"
+   ],
+   "mode": "full",
+   "prompt": "A lean man wearing an oversized charcoal-black wool coat, a black collared shirt, and dark rectangular sunglasses sits relaxed at a 45-degree angle on the right side of the frame, his medium-short tousled dark brown wavy hair falling to the tops of his ears with a matte finish, slight flyaways, and an informal off-center part, while his serious, candid expression features relaxed eyebrows, closed neutral lips, and a gaze turned away toward the right. Seated in a lightly worn beige tubular bistro chair at an outdoor European sidewalk cafe, he is positioned behind a foreground black slatted folding table with X-legs holding a pristine clear glass latte with layered foam on a white saucer, a flat black smartphone, and a short water tumbler, all set over muted gray-beige grid-patterned floor tiles against a softly blurred, aged matte warm beige plaster facade with classical recessed paneling, horizontal molding, and a recessed wooden doorway. Soft, low-intensity overcast daylight from the front-left casts diffused ambient fill and short, deep black shadows beneath the table and within his coat folds, catching subtle highlights along his sunglasses, glassware, and table edge across a desaturated, monochromatic palette of charcoal black, warm taupe beige, muted slate gray, and warm amber accents that evokes a quiet, sophisticated urban mood. Captured straight-on in the style of minimalist European street editorial photography with an 85mm lens at f/2.8, ISO 400, and 1/250s, the realistic digital photograph features medium depth of field, slightly soft sharpness, lifted matte blacks, cool-neutral shadows, and light film grain, framed in a 3:4 vertical portrait aspect ratio.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-6075fe82/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "title": "露天咖啡馆里的黑大衣人像",
+   "original_url": "https://x.com/pictsbyai/status/2135288733322596701",
+   "image": "https://awesome.raphael.app/materials/d218f362-24fe-431e-88e8-8ef6d2794a24.jpg",
+   "category": "海报 / 排版",
    "also_in": []
   }
  ]
