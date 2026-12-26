@@ -1,7 +1,7 @@
 # 自动同步案例库（GPT Image 2.6）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **475** 条案例，最后同步：**2026-12-25**。结构化数据见 `data/cases.json`。
+> 共 **478** 条案例，最后同步：**2026-12-26**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -10,7 +10,7 @@
 - [Paper-cut championship scene: complexity comparison](https://developers.openai.com/api/docs/guides/image-prompting#compare-complexity) · 来源 `raphael`
 - [Transfer a pixel-art style](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 来源 `raphael`
 
-### GIF / 动画（89）
+### GIF / 动画（91）
 
 - [Pelican riding a bicycle](https://x.com/SSHCodes/status/2118127375481504100) · 来源 `raphael`
 - [Arcade claw victory](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-claw-victory/README.md) · 来源 `raphael`
@@ -101,8 +101,10 @@
 - [Camera exploded-view animation](https://x.com/aiwarts/status/2119435411667980473) · 来源 `raphael`
 - [金色衣帽间里的电影感人像](https://x.com/johnAGI168/status/2127799697054027825) — johnAGI168 · 来源 `raphael`
 - [拉面馆窗边的暖光人像](https://x.com/Goodmanprotocol/status/2135291346781184096) — Goodmanprotocol · 来源 `raphael`
+- [红色拳击绷带训练肖像](https://x.com/Xaroon_x/status/2132102061449703759) — Xaroon_x · 来源 `raphael`
+- [《小红伞》定格动画分镜](https://x.com/HeyAbhishek/status/2134986536370455025) — HeyAbhishek · 来源 `raphael`
 
-### SVG / 图标（6）
+### SVG / 图标（7）
 
 - [90 年代闪光灯卧室肖像](https://x.com/AIwithSarah_/status/2118202866448077182) — AIwithSarah_ · 来源 `raphael`
 - [四个艰难年代的黑白线描字标](https://x.com/Gdgtify/status/2130985880764743781) — Gdgtify · 来源 `raphael`
@@ -110,6 +112,7 @@
 - [剧场里的紫电千手法相](https://x.com/DeepBlueX0/status/2129721800850374918) — DeepBlueX0 · 来源 `raphael`
 - [Bear mascot: SVG versus PNG previews](https://x.com/pixexid/status/2118153375464505689) · 来源 `raphael`
 - [Cellular respiration teaching visual](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 来源 `raphael`
+- [星空望远镜旁的卡尔·萨根风格肖像](https://x.com/SethCritchley/status/2119779478654312642) — SethCritchley · 来源 `raphael`
 
 ### 人像 / 摄影（53）
 
@@ -514,7 +517,7 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 464 | 0 |
+| [raphael](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts) | MIT | 467 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api) | CC-BY-4.0 | 8 | 0 |
 | [wuyoscar](https://github.com/wuyoscar/GPT-Image2-Skill) | MIT | 1 | 0 |
 | [zerolu](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 1 | 0 |

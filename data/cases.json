@@ -1,8 +1,8 @@
 {
  "name": "awesome-gpt-images-2.6",
  "model": "gpt-image-2.6 (Flare / Sunburst)",
- "updated_at": "2026-12-25",
- "count": 475,
+ "updated_at": "2026-12-26",
+ "count": 478,
  "sources": [
   {
    "id": "raphael",
@@ -52,7 +52,7 @@
  ],
  "source_counts": {
   "raphael": {
-   "full": 464,
+   "full": 467,
    "link-only": 0
   },
   "evolink": {
@@ -13680,6 +13680,84 @@
    "original_url": "https://x.com/pictsbyai/status/2135288733322596701",
    "image": "https://awesome.raphael.app/materials/d218f362-24fe-431e-88e8-8ef6d2794a24.jpg",
    "category": "海报 / 排版",
+   "also_in": []
+  },
+  {
+   "id": "0c0f52b65b",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:54ca77ff3adc3c81",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-ccf5aba4/README.md",
+    "x:2132102061449703759"
+   ],
+   "mode": "full",
+   "prompt": "CREATE A VERTICAL PORTRAIT OF ME AFTER A WORKOUT. SAVE MY FACE AS ACCURATELY AS POSSIBLE FROM A SEPARATELY UPLOADED PHOTO: FEATURES, PROPORTIONS, AGE, AND NATURAL SKIN TEXTURE, WITHOUT SUBSTITUTION OR EXCESSIVE RETOUCHING.\n\nI SIT BENT FORWARD, LOOKING AT THE CAMERA. ONE HAND IS CLENTED INTO A FIST TO MY MOUTH, THE OTHER LIES LOOSELY ON MY KNEE; BOTH WRISTS ARE WRAPPED TIGHTLY IN BRIGHT RED BOXING GUARDS, MY FINGERS OPEN. I AM WEARING A LIGHT GRAY ZIP-UP HOODIE WITH DRAWS, UNZIPPED OVER MY BARE CHEST, AND BLACK PANTS. MY SHOES ARE NOT VISIBLE. HAIR IS DAMP, DISHED, STRANDS FALL ONTO THE FOREHEAD: DROPS OF SWEAT ARE VISIBLE ON THE SKIN.\n\nA tight frame from the top of the head to the knees, the figure in the center. BEHIND - BLURRED DARK BLUE-BLACK SOFT PANELS, A COOL, MUTED GAMMA WITH A BRIGHT RED ACCENT OF THE BANDAGES.\n\nTHE CAMERA IS DIRECTLY IN FRONT OF ME, ABOUT 1-1.5 METERS, JUST ABOVE EYE LEVEL, AIMED SLIGHTLY DOWN. NATURAL PERSPECTIVE, MODERATELY SHALLOW DEPTH OF FIELD: THE FACE, HANDS, AND FABRIC ARE SHARP, THE BACKGROUND IS SOFT. COOL, DISTORTED LIGHT FROM ABOVE AND SLIGHTLY FROM THE FRONT HIGHLIGHTS THE DAMP HAIR, SHOULDERS, AND THE TEXTURE OF THE SWEATSHIRT; THE EYES AND LOWER FACE REMAIN IN SOFT SHADOW, THE BACKGROUND AND EDGES OF THE FRAME ARE DARKENED, THE CONTRAST IS STRONG, WITHOUT HARD SHADOWS OR OBVIOUS BACKLIGHT.\n\nThe result should look like a realistic photo from a phone's main camera: natural perspective, subtle film-like grain, no color filters or noticeable AI effects.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-ccf5aba4/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "Xaroon_x",
+    "url": "https://x.com/Xaroon_x"
+   },
+   "title": "红色拳击绷带训练肖像",
+   "original_url": "https://x.com/Xaroon_x/status/2132102061449703759",
+   "image": "https://awesome.raphael.app/materials/7559b155-02e9-4703-8879-0623a10d9537.jpg",
+   "category": "GIF / 动画",
+   "also_in": []
+  },
+  {
+   "id": "a0e84c4df9",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:006f1327cf9ddcfa",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-6e263846/README.md",
+    "x:2134986536370455025"
+   ],
+   "mode": "full",
+   "prompt": "Create a single vertical 9:16 professional stop-motion animation development board for an original emotional animated short film titled “The Little Red Umbrella.”\n\nThe output must be ONE combined image containing two sections.\n\n1. Stop-motion character design sheet\n2. Cinematic storyboard with 8 fully rendered frames\n\nCreate completely original characters with unique facial features, silhouettes and personalities.\n\nVISUAL STYLE\n\nPremium handcrafted theatrical stop-motion animation with physically constructed miniature environments, hand-sculpted puppets, needle-felted wool, realistic fabric textures, visible stitching, tiny handmade accessories, practical lighting, subtle imperfections and cinematic macro photography.\n\nEvery element should look physically handcrafted and photographed on a real miniature film set.\n\nCHARACTER DESIGN SHEET\n\nCharacter 1: The Boy\n\nA charming 7-year-old boy with a slightly oversized sculpted head, large expressive brown eyes, round freckled cheeks, messy dark brown wool hair, a mustard-yellow raincoat with tiny buttons, navy shorts and yellow rubber boots.\n\nCharacter 2: The Puppy\n\nAn adorable golden retriever puppy with soft golden needle-felted fur, oversized floppy ears, expressive dark eyes, a glossy black nose, tiny oversized paws and a teal fabric collar.\n\nInclude front, side, three-quarter and rear views of both characters, facial expressions, material details and size comparisons.\n\nInclude a bright crimson handmade fabric umbrella with a curved wooden handle.\n\nENVIRONMENT\n\nA charming miniature European village during a rainy blue-hour evening. Handcrafted cottages, glowing bakery windows, wet cobblestone streets, tiny flower pots, reflective puddles, a weathered wooden bench and warm streetlights.\n\nCINEMATIC STORYBOARD\n\nCreate exactly 8 fully rendered horizontal 16:9 cinematic frames arranged in a clean two-column, four-row grid.\n\nFrame 1: Cinematic medium-wide shot of the little boy sitting on a wooden bench holding a bright red umbrella above himself. His golden retriever puppy sits beside him, just outside the umbrella's coverage, getting wet in the rain.\n\nFrame 2: Close-up of the wet puppy sneezing as a raindrop lands on its nose, its floppy ears bouncing and tiny droplets scattering.\n\nFrame 3: Close-up of the boy turning toward the puppy with a concerned expression.\n\nFrame 4: Side view of the boy extending his arm and moving the umbrella entirely over the puppy, exposing himself to the rain.\n\nFrame 5: Emotional close-up of raindrops falling onto the boy's hair and cheeks as he smiles gently.\n\nFrame 6: The sheltered puppy looks up at the wet boy and curiously tilts its head.\n\nFrame 7: The puppy moves closer across the bench and carefully climbs into the boy's lap.\n\nFrame 8: The boy holds the umbrella above them both and lovingly cuddles the puppy as it licks his cheek. Warm village lights glow behind them.\n\nBOARD DESIGN\n\nCreate a clean, purely visual character design sheet and cinematic storyboard. Use an elegant neutral background with eight fully rendered cinematic images.\n\nKeep every image completely free of text, numbers, labels, badges, arrows, annotations, decorative borders and graphic overlays.\n\nDo not include a visible film title or written production notes.\n\nMaintain a clear chronological visual sequence through the arrangement of images alone.\n\nAvoid glossy CGI, conventional 3D animation, flat illustrations, photorealistic humans and plastic-looking characters.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-6e263846/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "HeyAbhishek",
+    "url": "https://x.com/HeyAbhishek"
+   },
+   "title": "《小红伞》定格动画分镜",
+   "original_url": "https://x.com/HeyAbhishek/status/2134986536370455025",
+   "image": "https://awesome.raphael.app/materials/c3edcf9c-35d2-492c-a660-cedf273e65bd.jpg",
+   "category": "GIF / 动画",
+   "also_in": []
+  },
+  {
+   "id": "b85c5b8a40",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:f3cfb93c51917ab6",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-a1fa9f78/README.md",
+    "x:2119779478654312642"
+   ],
+   "mode": "full",
+   "prompt": "Using the uploaded reference image, transform ANY person, character, avatar, animal, or creature into a spectacular, hyperrealistic 3D CARL SAGAN-inspired caricature. Preserve the subject’s unmistakable identity, facial features, eye color, facial hair, and distinctive characteristics while incorporating Carl Sagan’s iconic appearance and personality.\n\nCHARACTER: Enormous oversized head, exaggerated yet recognizable facial features, expressive eyebrows, prominent nose, warm intelligent eyes, enormous forehead, humorous proportions, compact body, and slightly oversized hands and feet. Iconic thick, dark, wavy 1970s side-parted Carl Sagan hairstyle, naturally adapted to the subject. Curious, enthusiastic, educational expression with a charming, knowing smile, radiating wonder and fascination with the cosmos.\n\nWARDROBE: Classic, cliché 1970s Carl Sagan astronomy-professor outfit: brown corduroy blazer with elbow patches, cream turtleneck sweater, tailored earth-tone trousers, leather belt, and vintage brown dress shoes. Authentic retro academic elegance.\n\nPOSE & SETTING: Full-body, standing beside a magnificent vintage astronomical telescope mounted on a sturdy tripod, one hand resting on the telescope, the other gesturing enthusiastically toward the heavens. Spectacular star-filled night sky, glowing Milky Way, distant galaxies, colorful nebulae, and subtle cosmic illumination. Whimsical, inspiring, cinematic astronomy setting.\n\nRENDERING: Ultra-hyperrealistic 3D caricature, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, lifelike skin shaders, realistic reflective eyes, individually detailed hair strands, high-resolution PBR textures, physically accurate materials, cinematic studio-quality lighting, realistic shadows, atmospheric depth, Octane Render, 8K quality, photorealistic CGI.\n\nCOMPOSITION: Vertical 2:3 portrait, full body visible from head to shoes, telescope fully visible, slightly low-angle cinematic hero shot, sharp character focus, breathtaking cosmic background. Exaggerated caricature proportions without sacrificing the original subject’s recognizable identity. NOT cartoon, illustration, plastic, or toy-like.",
+   "source": {
+    "id": "raphael",
+    "repo": "RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/cms-a1fa9f78/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "SethCritchley",
+    "url": "https://x.com/SethCritchley"
+   },
+   "title": "星空望远镜旁的卡尔·萨根风格肖像",
+   "original_url": "https://x.com/SethCritchley/status/2119779478654312642",
+   "image": "https://awesome.raphael.app/materials/5c96cfeb-ed62-4ac0-ae65-9d73e8af4aad.jpg",
+   "category": "SVG / 图标",
    "also_in": []
   }
  ]
